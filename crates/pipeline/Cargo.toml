@@ -1,0 +1,26 @@
+[package]
+name = "almosttakeoff-pipeline"
+description = "A drawing set read end to end, as the JS engine's readSet reads it: its pages and schedules (setread), its legend, every plan view's devices and duct runs, and what the set's notes and sheets tell (flags)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+almosttakeoff-model = { workspace = true }
+almosttakeoff-setread = { workspace = true }
+almosttakeoff-schedules = { workspace = true }
+almosttakeoff-planread = { workspace = true }
+almosttakeoff-ducts = { workspace = true }
+almosttakeoff-fonts = { workspace = true }
+almosttakeoff-pdfread = { workspace = true }
+almosttakeoff-words = { workspace = true }
+almosttakeoff-sheets = { workspace = true }
+hayro = { workspace = true }
+regex = { workspace = true }
+serde = { workspace = true }
+sha2 = "0.10"
+serde_json = { workspace = true }
+
+[dev-dependencies]
+almosttakeoff-words = { workspace = true }

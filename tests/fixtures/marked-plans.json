@@ -1,0 +1,6592 @@
+{
+ "note": "made by tools/marked-plans.mjs: the classic readSet with sheetPlans, and buildModel of that reading",
+ "root": "jdcad-c129",
+ "cases": [
+  {
+   "set": "sample-set-noscale",
+   "sheetPlans": {
+    "2": [
+     {
+      "box": [
+       60,
+       60,
+       2200,
+       1500
+      ],
+      "ptPerFt": 9,
+      "scale": "1/8\" = 1'-0\"",
+      "title": "HVAC PLAN",
+      "t": "2026-11-30T12:00:00.000Z"
+     }
+    ]
+   },
+   "sheets": [
+    {
+     "n": 1,
+     "number": "M-001",
+     "kind": "legend",
+     "planWhy": "",
+     "views": []
+    },
+    {
+     "n": 2,
+     "number": "M-101",
+     "kind": "plan",
+     "planWhy": "",
+     "views": [
+      {
+       "title": "HVAC PLAN",
+       "scale": "1/8\" = 1'-0\"",
+       "ptPerFt": 9,
+       "manual": true,
+       "box": [
+        60,
+        60,
+        2200,
+        1500
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "number": "M-601",
+     "kind": "schedule",
+     "planWhy": "",
+     "views": []
+    }
+   ],
+   "plans": [
+    {
+     "page": 2,
+     "sheet": "M-101",
+     "view": {
+      "title": "HVAC PLAN",
+      "scale": "1/8\" = 1'-0\"",
+      "manual": true,
+      "box": [
+       60,
+       60,
+       2200,
+       1500
+      ]
+     },
+     "region": [
+      60,
+      60,
+      2200,
+      1500
+     ],
+     "runs": 8,
+     "devices": 5,
+     "rooms": 4,
+     "vavs": 1
+    }
+   ],
+   "flags": [
+    "Read as you marked it (Read a Duct Plan): M-101 HVAC PLAN at 1/8\" = 1'-0\".",
+    "3 sheets had text with no character map: read from the fonts' glyphs."
+   ],
+   "model": {
+    "sheets": [
+     {
+      "n": 1,
+      "number": "M-001",
+      "kindWord": "Legend",
+      "read": true,
+      "chars": {
+       "read": 161,
+       "total": 161
+      }
+     },
+     {
+      "n": 2,
+      "number": "M-101",
+      "kindWord": "Plan",
+      "read": true,
+      "chars": {
+       "read": 174,
+       "total": 174
+      }
+     },
+     {
+      "n": 3,
+      "number": "M-601",
+      "kindWord": "Schedules",
+      "read": true,
+      "chars": {
+       "read": 434,
+       "total": 434
+      }
+     }
+    ],
+    "lists": [
+     {
+      "id": "s0",
+      "group": "schedules",
+      "kind": "air_device",
+      "label": "Diffusers / grilles",
+      "title": "AIR DEVICE SCHEDULE",
+      "unit": "types",
+      "sheets": [
+       "M-601"
+      ],
+      "columns": [
+       "symbol",
+       "type",
+       "face_in",
+       "neck_in",
+       "max_cfm",
+       "service"
+      ],
+      "rows": [
+       {
+        "id": "s0:A",
+        "label": "A",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "symbol": "A",
+         "max_cfm": "190",
+         "service": "SUPPLY",
+         "type": "DIFFUSER",
+         "face_in": "24 x 24",
+         "neck_in": "6\" DIA",
+         "mfr": "ACME",
+         "model": "SQ-1"
+        },
+        "fields": [
+         {
+          "key": "symbol",
+          "type": "text",
+          "rule": "symbol"
+         },
+         {
+          "key": "max_cfm",
+          "type": "num",
+          "rule": "max_cfm"
+         },
+         {
+          "key": "service",
+          "type": "text",
+          "rule": "service"
+         },
+         {
+          "key": "type",
+          "type": "text",
+          "rule": "type"
+         },
+         {
+          "key": "face_in",
+          "type": "size",
+          "rule": "face_in"
+         },
+         {
+          "key": "neck_in",
+          "type": "size",
+          "rule": "neck_in"
+         },
+         {
+          "key": "mfr",
+          "type": "text",
+          "rule": "mfr"
+         },
+         {
+          "key": "model",
+          "type": "text",
+          "rule": "model"
+         }
+        ],
+        "box": [
+         200,
+         1312,
+         750,
+         1334
+        ]
+       },
+       {
+        "id": "s0:B",
+        "label": "B",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "symbol": "B",
+         "max_cfm": "290",
+         "service": "SUPPLY",
+         "type": "DIFFUSER",
+         "face_in": "24 x 24",
+         "neck_in": "8\" DIA",
+         "mfr": "ACME",
+         "model": "SQ-1"
+        },
+        "fields": [
+         {
+          "key": "symbol",
+          "type": "text",
+          "rule": "symbol"
+         },
+         {
+          "key": "max_cfm",
+          "type": "num",
+          "rule": "max_cfm"
+         },
+         {
+          "key": "service",
+          "type": "text",
+          "rule": "service"
+         },
+         {
+          "key": "type",
+          "type": "text",
+          "rule": "type"
+         },
+         {
+          "key": "face_in",
+          "type": "size",
+          "rule": "face_in"
+         },
+         {
+          "key": "neck_in",
+          "type": "size",
+          "rule": "neck_in"
+         },
+         {
+          "key": "mfr",
+          "type": "text",
+          "rule": "mfr"
+         },
+         {
+          "key": "model",
+          "type": "text",
+          "rule": "model"
+         }
+        ],
+        "box": [
+         200,
+         1290,
+         750,
+         1312
+        ]
+       },
+       {
+        "id": "s0:R",
+        "label": "R",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "symbol": "R",
+         "max_cfm": "800",
+         "service": "RETURN",
+         "type": "GRILLE",
+         "face_in": "24 x 24",
+         "neck_in": "22 x 22",
+         "mfr": "ACME",
+         "model": "RG-2"
+        },
+        "fields": [
+         {
+          "key": "symbol",
+          "type": "text",
+          "rule": "symbol"
+         },
+         {
+          "key": "max_cfm",
+          "type": "num",
+          "rule": "max_cfm"
+         },
+         {
+          "key": "service",
+          "type": "text",
+          "rule": "service"
+         },
+         {
+          "key": "type",
+          "type": "text",
+          "rule": "type"
+         },
+         {
+          "key": "face_in",
+          "type": "size",
+          "rule": "face_in"
+         },
+         {
+          "key": "neck_in",
+          "type": "size",
+          "rule": "neck_in"
+         },
+         {
+          "key": "mfr",
+          "type": "text",
+          "rule": "mfr"
+         },
+         {
+          "key": "model",
+          "type": "text",
+          "rule": "model"
+         }
+        ],
+        "box": [
+         200,
+         1268,
+         750,
+         1290
+        ]
+       }
+      ]
+     },
+     {
+      "id": "s1",
+      "group": "schedules",
+      "kind": "fan",
+      "label": "Fans",
+      "title": "EXHAUST FAN SCHEDULE",
+      "unit": "rows",
+      "sheets": [
+       "M-601"
+      ],
+      "columns": [
+       "tag",
+       "cfm",
+       "esp_in_wg",
+       "service",
+       "col5"
+      ],
+      "rows": [
+       {
+        "id": "s1:EF-1",
+        "label": "EF-1",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "EF-1",
+         "service": "EXHAUST",
+         "cfm": "250",
+         "esp_in_wg": "0.25",
+         "col5": "1,200"
+        },
+        "fields": [
+         {
+          "key": "tag",
+          "type": "text",
+          "rule": "tag"
+         },
+         {
+          "key": "service",
+          "type": "text",
+          "rule": "service"
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "esp_in_wg",
+          "type": "num",
+          "rule": "esp_in_wg"
+         },
+         {
+          "key": "col5",
+          "type": "text",
+          "rule": "col5"
+         }
+        ],
+        "box": [
+         900,
+         1334,
+         1220,
+         1356
+        ]
+       }
+      ]
+     },
+     {
+      "id": "s2",
+      "group": "schedules",
+      "kind": "vav",
+      "label": "VAV boxes",
+      "title": "VAV BOX SCHEDULE",
+      "unit": "rows",
+      "sheets": [
+       "M-601"
+      ],
+      "columns": [
+       "tag",
+       "cooling_cfm_max",
+       "cooling_cfm_min",
+       "inlet_dia_in"
+      ],
+      "rows": [
+       {
+        "id": "s2:VAV-1",
+        "label": "VAV-1",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "VAV-1",
+         "space_served": "101 OFFICE",
+         "cooling_cfm_max": "1,000",
+         "cooling_cfm_min": "400",
+         "inlet_dia_in": "10",
+         "notes": "1-3"
+        },
+        "fields": [
+         {
+          "key": "tag",
+          "type": "text",
+          "rule": "tag"
+         },
+         {
+          "key": "space_served",
+          "type": "text",
+          "rule": "space_served"
+         },
+         {
+          "key": "cooling_cfm_max",
+          "type": "num",
+          "rule": "cooling_cfm_max"
+         },
+         {
+          "key": "cooling_cfm_min",
+          "type": "num",
+          "rule": "cooling_cfm_min"
+         },
+         {
+          "key": "inlet_dia_in",
+          "type": "num",
+          "rule": "inlet_dia_in"
+         },
+         {
+          "key": "notes",
+          "type": "text",
+          "rule": "notes"
+         }
+        ],
+        "box": [
+         200,
+         1062,
+         670,
+         1084
+        ]
+       },
+       {
+        "id": "s2:VAV-2",
+        "label": "VAV-2",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "VAV-2",
+         "space_served": "103 CONFERENCE",
+         "cooling_cfm_max": "600",
+         "cooling_cfm_min": "250",
+         "inlet_dia_in": "8",
+         "notes": "1-3"
+        },
+        "fields": [
+         {
+          "key": "tag",
+          "type": "text",
+          "rule": "tag"
+         },
+         {
+          "key": "space_served",
+          "type": "text",
+          "rule": "space_served"
+         },
+         {
+          "key": "cooling_cfm_max",
+          "type": "num",
+          "rule": "cooling_cfm_max"
+         },
+         {
+          "key": "cooling_cfm_min",
+          "type": "num",
+          "rule": "cooling_cfm_min"
+         },
+         {
+          "key": "inlet_dia_in",
+          "type": "num",
+          "rule": "inlet_dia_in"
+         },
+         {
+          "key": "notes",
+          "type": "text",
+          "rule": "notes"
+         }
+        ],
+        "box": [
+         200,
+         1040,
+         670,
+         1062
+        ]
+       }
+      ]
+     },
+     {
+      "id": "devices",
+      "group": "plans",
+      "kind": "devices",
+      "label": "Air devices",
+      "title": "AIR DEVICES ON THE PLANS",
+      "unit": "devices",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "tag",
+       "type",
+       "cfm",
+       "room",
+       "vav",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:t:0",
+        "label": "A-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "A-1",
+         "type": "A",
+         "cfm": "150",
+         "room": "101",
+         "vav": "VAV-1",
+         "sys": "SA",
+         "sheet": "M-101",
+         "neck": "6Ø",
+         "how": "leader"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         591,
+         950,
+         609,
+         968
+        ]
+       },
+       {
+        "id": "p0:t:1",
+        "label": "A-2",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "A-2",
+         "type": "A",
+         "cfm": "150",
+         "room": "102",
+         "vav": "VAV-1",
+         "sys": "SA",
+         "sheet": "M-101",
+         "neck": "6Ø",
+         "how": "leader"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         991,
+         950,
+         1009,
+         968
+        ]
+       },
+       {
+        "id": "p0:t:2",
+        "label": "B-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "B-1",
+         "type": "B",
+         "cfm": "250",
+         "room": "103",
+         "vav": "",
+         "sys": "SA",
+         "sheet": "M-101",
+         "neck": "8Ø",
+         "how": "near"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         1161,
+         1050,
+         1179,
+         1068
+        ]
+       },
+       {
+        "id": "p0:t:3",
+        "label": "B-2",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "B-2",
+         "type": "B",
+         "cfm": "250",
+         "room": "103",
+         "vav": "",
+         "sys": "SA",
+         "sheet": "M-101",
+         "neck": "8Ø",
+         "how": "typ"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         1321,
+         1050,
+         1339,
+         1068
+        ]
+       },
+       {
+        "id": "p0:t:4",
+        "label": "R-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "R-1",
+         "type": "R",
+         "cfm": "400",
+         "room": "",
+         "vav": "",
+         "sys": "RA",
+         "sheet": "M-101",
+         "neck": "",
+         "how": "leader"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         791,
+         711,
+         809,
+         729
+        ]
+       }
+      ]
+     },
+     {
+      "id": "runs",
+      "group": "plans",
+      "kind": "runs",
+      "label": "Duct runs",
+      "title": "DUCT RUNS ON THE PLANS",
+      "unit": "runs",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "id",
+       "sys",
+       "size",
+       "len",
+       "to",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:r:0",
+        "label": "SA-6",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-6",
+         "sys": "SA",
+         "size": "10Ø",
+         "len": "14'-5\"",
+         "from": "open end",
+         "to": "VAV-1 inlet",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         249.99,
+         799.98,
+         380.04,
+         799.98
+        ]
+       },
+       {
+        "id": "p0:r:1",
+        "label": "SA-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-1",
+         "sys": "SA",
+         "size": "16×12",
+         "len": "131'-4\"",
+         "from": "VAV-1 outlet",
+         "to": "end cap",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         410.01,
+         600,
+         1392,
+         799.98
+        ]
+       },
+       {
+        "id": "p0:r:2",
+        "label": "SA-3",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "check",
+        "why": [
+         "size not labeled: taken as drawn (12\" wide, 17'-9\" long)"
+        ],
+        "cells": {
+         "id": "SA-3",
+         "sys": "SA",
+         "size": "12×12",
+         "len": "17'-9\"",
+         "from": "open end",
+         "to": "open end",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         1169.97,
+         1004.46,
+         1329.9900000000002,
+         1004.46
+        ]
+       },
+       {
+        "id": "p0:r:3",
+        "label": "SA-7",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-7",
+         "sys": "SA",
+         "size": "8Ø",
+         "len": "6'-7\"",
+         "from": "open end",
+         "to": "to B-2",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         1329.9900000000002,
+         999.96,
+         1329.9900000000002,
+         1059
+        ]
+       },
+       {
+        "id": "p0:r:4",
+        "label": "SA-2",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-2",
+         "sys": "SA",
+         "size": "12×8",
+         "len": "22'-3\"",
+         "from": "tap on SA-1",
+         "to": "tap on SA-3",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         1249.98,
+         799.98,
+         1249.98,
+         999.96
+        ]
+       },
+       {
+        "id": "p0:r:5",
+        "label": "SA-8",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-8",
+         "sys": "SA",
+         "size": "8Ø",
+         "len": "6'-7\"",
+         "from": "open end",
+         "to": "to B-1",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         1169.97,
+         999.96,
+         1169.97,
+         1059
+        ]
+       },
+       {
+        "id": "p0:r:6",
+        "label": "SA-4",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-4",
+         "sys": "SA",
+         "size": "10×8",
+         "len": "17'-8\"",
+         "from": "tap on SA-1",
+         "to": "to A-2",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         999.96,
+         799.98,
+         999.96,
+         959.01
+        ]
+       },
+       {
+        "id": "p0:r:7",
+        "label": "SA-5",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-5",
+         "sys": "SA",
+         "size": "10×8",
+         "len": "17'-8\"",
+         "from": "tap on SA-1",
+         "to": "to A-1",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         600,
+         799.98,
+         600,
+         959.01
+        ]
+       }
+      ]
+     },
+     {
+      "id": "vavs",
+      "group": "plans",
+      "kind": "vavs",
+      "label": "VAV boxes (plans)",
+      "title": "VAV BOXES ON THE PLANS",
+      "unit": "boxes",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "tag",
+       "max",
+       "min",
+       "inlet",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:v:0",
+        "label": "VAV-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "VAV-1",
+         "max": "1000",
+         "min": "400",
+         "inlet": "10",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "max",
+          "type": "num",
+          "rule": "cooling_cfm_max"
+         },
+         {
+          "key": "min",
+          "type": "num",
+          "rule": "cooling_cfm_min"
+         },
+         {
+          "key": "inlet",
+          "type": "num",
+          "rule": "inlet_dia_in"
+         }
+        ],
+        "box": [
+         372,
+         827.4,
+         408.1,
+         839.3
+        ]
+       }
+      ]
+     },
+     {
+      "id": "rooms",
+      "group": "plans",
+      "kind": "rooms",
+      "label": "Rooms",
+      "title": "ROOMS ON THE PLANS",
+      "unit": "rooms",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "number",
+       "name",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:rm:0",
+        "label": "101",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "number": "101",
+         "name": "OFFICE",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "number",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "name",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         481.5840148925781,
+         1097.005,
+         518.4205148925781,
+         1121.03
+        ]
+       },
+       {
+        "id": "p0:rm:1",
+        "label": "102",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "number": "102",
+         "name": "OFFICE",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "number",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "name",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         881.583984375,
+         1097.005,
+         918.420484375,
+         1121.03
+        ]
+       },
+       {
+        "id": "p0:rm:2",
+        "label": "103",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "number": "103",
+         "name": "CONFERENCE",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "number",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "name",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         1315.748046875,
+         1097.005,
+         1384.248046875,
+         1121.03
+        ]
+       },
+       {
+        "id": "p0:rm:3",
+        "label": "104",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "number": "104",
+         "name": "CORRIDOR",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "number",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "name",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         1423.1390380859375,
+         737.005,
+         1476.8570380859373,
+         761.03
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "set": "sample-set",
+   "sheetPlans": {
+    "2": [
+     {
+      "box": [
+       0,
+       40,
+       2250,
+       1550
+      ],
+      "ptPerFt": 9,
+      "scale": "1/8\" = 1'-0\"",
+      "title": "",
+      "t": "2026-11-30T12:00:00.000Z"
+     }
+    ]
+   },
+   "sheets": [
+    {
+     "n": 1,
+     "number": "M-001",
+     "kind": "legend",
+     "planWhy": "",
+     "views": []
+    },
+    {
+     "n": 2,
+     "number": "M-101",
+     "kind": "plan",
+     "planWhy": "",
+     "views": [
+      {
+       "title": "HVAC - FLOOR PLAN",
+       "scale": "1/8\" = 1'-0\"",
+       "ptPerFt": 9,
+       "manual": true,
+       "box": [
+        0,
+        40,
+        2250,
+        1550
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "number": "M-601",
+     "kind": "schedule",
+     "planWhy": "",
+     "views": []
+    }
+   ],
+   "plans": [
+    {
+     "page": 2,
+     "sheet": "M-101",
+     "view": {
+      "title": "HVAC - FLOOR PLAN",
+      "scale": "1/8\" = 1'-0\"",
+      "manual": true,
+      "box": [
+       0,
+       40,
+       2250,
+       1550
+      ]
+     },
+     "region": [
+      0,
+      40,
+      2250,
+      1550
+     ],
+     "runs": 8,
+     "devices": 5,
+     "rooms": 4,
+     "vavs": 1
+    }
+   ],
+   "flags": [
+    "Read as you marked it (Read a Duct Plan): M-101 HVAC - FLOOR PLAN at 1/8\" = 1'-0\".",
+    "3 sheets had text with no character map: read from the fonts' glyphs."
+   ],
+   "model": {
+    "sheets": [
+     {
+      "n": 1,
+      "number": "M-001",
+      "kindWord": "Legend",
+      "read": true,
+      "chars": {
+       "read": 161,
+       "total": 161
+      }
+     },
+     {
+      "n": 2,
+      "number": "M-101",
+      "kindWord": "Plan",
+      "read": true,
+      "chars": {
+       "read": 195,
+       "total": 195
+      }
+     },
+     {
+      "n": 3,
+      "number": "M-601",
+      "kindWord": "Schedules",
+      "read": true,
+      "chars": {
+       "read": 434,
+       "total": 434
+      }
+     }
+    ],
+    "lists": [
+     {
+      "id": "s0",
+      "group": "schedules",
+      "kind": "air_device",
+      "label": "Diffusers / grilles",
+      "title": "AIR DEVICE SCHEDULE",
+      "unit": "types",
+      "sheets": [
+       "M-601"
+      ],
+      "columns": [
+       "symbol",
+       "type",
+       "face_in",
+       "neck_in",
+       "max_cfm",
+       "service"
+      ],
+      "rows": [
+       {
+        "id": "s0:A",
+        "label": "A",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "symbol": "A",
+         "max_cfm": "190",
+         "service": "SUPPLY",
+         "type": "DIFFUSER",
+         "face_in": "24 x 24",
+         "neck_in": "6\" DIA",
+         "mfr": "ACME",
+         "model": "SQ-1"
+        },
+        "fields": [
+         {
+          "key": "symbol",
+          "type": "text",
+          "rule": "symbol"
+         },
+         {
+          "key": "max_cfm",
+          "type": "num",
+          "rule": "max_cfm"
+         },
+         {
+          "key": "service",
+          "type": "text",
+          "rule": "service"
+         },
+         {
+          "key": "type",
+          "type": "text",
+          "rule": "type"
+         },
+         {
+          "key": "face_in",
+          "type": "size",
+          "rule": "face_in"
+         },
+         {
+          "key": "neck_in",
+          "type": "size",
+          "rule": "neck_in"
+         },
+         {
+          "key": "mfr",
+          "type": "text",
+          "rule": "mfr"
+         },
+         {
+          "key": "model",
+          "type": "text",
+          "rule": "model"
+         }
+        ],
+        "box": [
+         200,
+         1312,
+         750,
+         1334
+        ]
+       },
+       {
+        "id": "s0:B",
+        "label": "B",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "symbol": "B",
+         "max_cfm": "290",
+         "service": "SUPPLY",
+         "type": "DIFFUSER",
+         "face_in": "24 x 24",
+         "neck_in": "8\" DIA",
+         "mfr": "ACME",
+         "model": "SQ-1"
+        },
+        "fields": [
+         {
+          "key": "symbol",
+          "type": "text",
+          "rule": "symbol"
+         },
+         {
+          "key": "max_cfm",
+          "type": "num",
+          "rule": "max_cfm"
+         },
+         {
+          "key": "service",
+          "type": "text",
+          "rule": "service"
+         },
+         {
+          "key": "type",
+          "type": "text",
+          "rule": "type"
+         },
+         {
+          "key": "face_in",
+          "type": "size",
+          "rule": "face_in"
+         },
+         {
+          "key": "neck_in",
+          "type": "size",
+          "rule": "neck_in"
+         },
+         {
+          "key": "mfr",
+          "type": "text",
+          "rule": "mfr"
+         },
+         {
+          "key": "model",
+          "type": "text",
+          "rule": "model"
+         }
+        ],
+        "box": [
+         200,
+         1290,
+         750,
+         1312
+        ]
+       },
+       {
+        "id": "s0:R",
+        "label": "R",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "symbol": "R",
+         "max_cfm": "800",
+         "service": "RETURN",
+         "type": "GRILLE",
+         "face_in": "24 x 24",
+         "neck_in": "22 x 22",
+         "mfr": "ACME",
+         "model": "RG-2"
+        },
+        "fields": [
+         {
+          "key": "symbol",
+          "type": "text",
+          "rule": "symbol"
+         },
+         {
+          "key": "max_cfm",
+          "type": "num",
+          "rule": "max_cfm"
+         },
+         {
+          "key": "service",
+          "type": "text",
+          "rule": "service"
+         },
+         {
+          "key": "type",
+          "type": "text",
+          "rule": "type"
+         },
+         {
+          "key": "face_in",
+          "type": "size",
+          "rule": "face_in"
+         },
+         {
+          "key": "neck_in",
+          "type": "size",
+          "rule": "neck_in"
+         },
+         {
+          "key": "mfr",
+          "type": "text",
+          "rule": "mfr"
+         },
+         {
+          "key": "model",
+          "type": "text",
+          "rule": "model"
+         }
+        ],
+        "box": [
+         200,
+         1268,
+         750,
+         1290
+        ]
+       }
+      ]
+     },
+     {
+      "id": "s1",
+      "group": "schedules",
+      "kind": "fan",
+      "label": "Fans",
+      "title": "EXHAUST FAN SCHEDULE",
+      "unit": "rows",
+      "sheets": [
+       "M-601"
+      ],
+      "columns": [
+       "tag",
+       "cfm",
+       "esp_in_wg",
+       "service",
+       "col5"
+      ],
+      "rows": [
+       {
+        "id": "s1:EF-1",
+        "label": "EF-1",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "EF-1",
+         "service": "EXHAUST",
+         "cfm": "250",
+         "esp_in_wg": "0.25",
+         "col5": "1,200"
+        },
+        "fields": [
+         {
+          "key": "tag",
+          "type": "text",
+          "rule": "tag"
+         },
+         {
+          "key": "service",
+          "type": "text",
+          "rule": "service"
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "esp_in_wg",
+          "type": "num",
+          "rule": "esp_in_wg"
+         },
+         {
+          "key": "col5",
+          "type": "text",
+          "rule": "col5"
+         }
+        ],
+        "box": [
+         900,
+         1334,
+         1220,
+         1356
+        ]
+       }
+      ]
+     },
+     {
+      "id": "s2",
+      "group": "schedules",
+      "kind": "vav",
+      "label": "VAV boxes",
+      "title": "VAV BOX SCHEDULE",
+      "unit": "rows",
+      "sheets": [
+       "M-601"
+      ],
+      "columns": [
+       "tag",
+       "cooling_cfm_max",
+       "cooling_cfm_min",
+       "inlet_dia_in"
+      ],
+      "rows": [
+       {
+        "id": "s2:VAV-1",
+        "label": "VAV-1",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "VAV-1",
+         "space_served": "101 OFFICE",
+         "cooling_cfm_max": "1,000",
+         "cooling_cfm_min": "400",
+         "inlet_dia_in": "10",
+         "notes": "1-3"
+        },
+        "fields": [
+         {
+          "key": "tag",
+          "type": "text",
+          "rule": "tag"
+         },
+         {
+          "key": "space_served",
+          "type": "text",
+          "rule": "space_served"
+         },
+         {
+          "key": "cooling_cfm_max",
+          "type": "num",
+          "rule": "cooling_cfm_max"
+         },
+         {
+          "key": "cooling_cfm_min",
+          "type": "num",
+          "rule": "cooling_cfm_min"
+         },
+         {
+          "key": "inlet_dia_in",
+          "type": "num",
+          "rule": "inlet_dia_in"
+         },
+         {
+          "key": "notes",
+          "type": "text",
+          "rule": "notes"
+         }
+        ],
+        "box": [
+         200,
+         1062,
+         670,
+         1084
+        ]
+       },
+       {
+        "id": "s2:VAV-2",
+        "label": "VAV-2",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "VAV-2",
+         "space_served": "103 CONFERENCE",
+         "cooling_cfm_max": "600",
+         "cooling_cfm_min": "250",
+         "inlet_dia_in": "8",
+         "notes": "1-3"
+        },
+        "fields": [
+         {
+          "key": "tag",
+          "type": "text",
+          "rule": "tag"
+         },
+         {
+          "key": "space_served",
+          "type": "text",
+          "rule": "space_served"
+         },
+         {
+          "key": "cooling_cfm_max",
+          "type": "num",
+          "rule": "cooling_cfm_max"
+         },
+         {
+          "key": "cooling_cfm_min",
+          "type": "num",
+          "rule": "cooling_cfm_min"
+         },
+         {
+          "key": "inlet_dia_in",
+          "type": "num",
+          "rule": "inlet_dia_in"
+         },
+         {
+          "key": "notes",
+          "type": "text",
+          "rule": "notes"
+         }
+        ],
+        "box": [
+         200,
+         1040,
+         670,
+         1062
+        ]
+       }
+      ]
+     },
+     {
+      "id": "devices",
+      "group": "plans",
+      "kind": "devices",
+      "label": "Air devices",
+      "title": "AIR DEVICES ON THE PLANS",
+      "unit": "devices",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "tag",
+       "type",
+       "cfm",
+       "room",
+       "vav",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:t:0",
+        "label": "A-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "A-1",
+         "type": "A",
+         "cfm": "150",
+         "room": "101",
+         "vav": "VAV-1",
+         "sys": "SA",
+         "sheet": "M-101",
+         "neck": "6Ø",
+         "how": "leader"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         591,
+         950,
+         609,
+         968
+        ]
+       },
+       {
+        "id": "p0:t:1",
+        "label": "A-2",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "A-2",
+         "type": "A",
+         "cfm": "150",
+         "room": "102",
+         "vav": "VAV-1",
+         "sys": "SA",
+         "sheet": "M-101",
+         "neck": "6Ø",
+         "how": "leader"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         991,
+         950,
+         1009,
+         968
+        ]
+       },
+       {
+        "id": "p0:t:2",
+        "label": "B-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "B-1",
+         "type": "B",
+         "cfm": "250",
+         "room": "103",
+         "vav": "",
+         "sys": "SA",
+         "sheet": "M-101",
+         "neck": "8Ø",
+         "how": "near"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         1161,
+         1050,
+         1179,
+         1068
+        ]
+       },
+       {
+        "id": "p0:t:3",
+        "label": "B-2",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "B-2",
+         "type": "B",
+         "cfm": "250",
+         "room": "103",
+         "vav": "",
+         "sys": "SA",
+         "sheet": "M-101",
+         "neck": "8Ø",
+         "how": "typ"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         1321,
+         1050,
+         1339,
+         1068
+        ]
+       },
+       {
+        "id": "p0:t:4",
+        "label": "R-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "R-1",
+         "type": "R",
+         "cfm": "400",
+         "room": "",
+         "vav": "",
+         "sys": "RA",
+         "sheet": "M-101",
+         "neck": "",
+         "how": "leader"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         791,
+         711,
+         809,
+         729
+        ]
+       }
+      ]
+     },
+     {
+      "id": "runs",
+      "group": "plans",
+      "kind": "runs",
+      "label": "Duct runs",
+      "title": "DUCT RUNS ON THE PLANS",
+      "unit": "runs",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "id",
+       "sys",
+       "size",
+       "len",
+       "to",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:r:0",
+        "label": "SA-6",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-6",
+         "sys": "SA",
+         "size": "10Ø",
+         "len": "14'-5\"",
+         "from": "open end",
+         "to": "VAV-1 inlet",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         250.02,
+         799.96,
+         379.98,
+         799.96
+        ]
+       },
+       {
+        "id": "p0:r:1",
+        "label": "SA-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-1",
+         "sys": "SA",
+         "size": "16×12",
+         "len": "131'-4\"",
+         "from": "VAV-1 outlet",
+         "to": "end cap",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         410.04,
+         599.98,
+         1392.03,
+         799.96
+        ]
+       },
+       {
+        "id": "p0:r:2",
+        "label": "SA-3",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "check",
+        "why": [
+         "size not labeled: taken as drawn (12\" wide, 17'-9\" long)"
+        ],
+        "cells": {
+         "id": "SA-3",
+         "sys": "SA",
+         "size": "12×12",
+         "len": "17'-9\"",
+         "from": "open end",
+         "to": "open end",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         1170,
+         1004.53,
+         1330.02,
+         1004.53
+        ]
+       },
+       {
+        "id": "p0:r:3",
+        "label": "SA-7",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-7",
+         "sys": "SA",
+         "size": "8Ø",
+         "len": "6'-7\"",
+         "from": "open end",
+         "to": "to B-2",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         1330.02,
+         1000.03,
+         1330.02,
+         1058.98
+        ]
+       },
+       {
+        "id": "p0:r:4",
+        "label": "SA-2",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-2",
+         "sys": "SA",
+         "size": "12×8",
+         "len": "22'-3\"",
+         "from": "tap on SA-1",
+         "to": "tap on SA-3",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         1250.0099999999998,
+         799.96,
+         1250.0099999999998,
+         1000.03
+        ]
+       },
+       {
+        "id": "p0:r:5",
+        "label": "SA-8",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-8",
+         "sys": "SA",
+         "size": "8Ø",
+         "len": "6'-7\"",
+         "from": "open end",
+         "to": "to B-1",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         1170,
+         1000.03,
+         1170,
+         1058.98
+        ]
+       },
+       {
+        "id": "p0:r:6",
+        "label": "SA-4",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-4",
+         "sys": "SA",
+         "size": "10×8",
+         "len": "17'-8\"",
+         "from": "tap on SA-1",
+         "to": "to A-2",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         999.99,
+         799.96,
+         999.99,
+         958.99
+        ]
+       },
+       {
+        "id": "p0:r:7",
+        "label": "SA-5",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-5",
+         "sys": "SA",
+         "size": "10×8",
+         "len": "17'-8\"",
+         "from": "tap on SA-1",
+         "to": "to A-1",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         600.03,
+         799.96,
+         600.03,
+         958.99
+        ]
+       }
+      ]
+     },
+     {
+      "id": "vavs",
+      "group": "plans",
+      "kind": "vavs",
+      "label": "VAV boxes (plans)",
+      "title": "VAV BOXES ON THE PLANS",
+      "unit": "boxes",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "tag",
+       "max",
+       "min",
+       "inlet",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:v:0",
+        "label": "VAV-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "VAV-1",
+         "max": "1000",
+         "min": "400",
+         "inlet": "10",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "max",
+          "type": "num",
+          "rule": "cooling_cfm_max"
+         },
+         {
+          "key": "min",
+          "type": "num",
+          "rule": "cooling_cfm_min"
+         },
+         {
+          "key": "inlet",
+          "type": "num",
+          "rule": "inlet_dia_in"
+         }
+        ],
+        "box": [
+         372,
+         827.4,
+         408.1,
+         839.3
+        ]
+       }
+      ]
+     },
+     {
+      "id": "rooms",
+      "group": "plans",
+      "kind": "rooms",
+      "label": "Rooms",
+      "title": "ROOMS ON THE PLANS",
+      "unit": "rooms",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "number",
+       "name",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:rm:0",
+        "label": "101",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "number": "101",
+         "name": "OFFICE",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "number",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "name",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         481.5840148925781,
+         1097.005,
+         518.4205148925781,
+         1121.03
+        ]
+       },
+       {
+        "id": "p0:rm:1",
+        "label": "102",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "number": "102",
+         "name": "OFFICE",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "number",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "name",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         881.583984375,
+         1097.005,
+         918.420484375,
+         1121.03
+        ]
+       },
+       {
+        "id": "p0:rm:2",
+        "label": "103",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "number": "103",
+         "name": "CONFERENCE",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "number",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "name",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         1315.748046875,
+         1097.005,
+         1384.248046875,
+         1121.03
+        ]
+       },
+       {
+        "id": "p0:rm:3",
+        "label": "104",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "number": "104",
+         "name": "CORRIDOR",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "number",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "name",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         1423.1390380859375,
+         737.005,
+         1476.8570380859373,
+         761.03
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "set": "sample-set",
+   "sheetPlans": {
+    "2": [
+     {
+      "box": [
+       0,
+       40,
+       2250,
+       1550
+      ],
+      "ptPerFt": 18,
+      "scale": "1/4\" = 1'-0\"",
+      "title": "PLAN AT 1/4",
+      "t": "2026-11-30T12:00:00.000Z"
+     }
+    ]
+   },
+   "sheets": [
+    {
+     "n": 1,
+     "number": "M-001",
+     "kind": "legend",
+     "planWhy": "",
+     "views": []
+    },
+    {
+     "n": 2,
+     "number": "M-101",
+     "kind": "plan",
+     "planWhy": "",
+     "views": [
+      {
+       "title": "PLAN AT 1/4",
+       "scale": "1/4\" = 1'-0\"",
+       "ptPerFt": 18,
+       "manual": true,
+       "box": [
+        0,
+        40,
+        2250,
+        1550
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "number": "M-601",
+     "kind": "schedule",
+     "planWhy": "",
+     "views": []
+    }
+   ],
+   "plans": [
+    {
+     "page": 2,
+     "sheet": "M-101",
+     "view": {
+      "title": "PLAN AT 1/4",
+      "scale": "1/4\" = 1'-0\"",
+      "manual": true,
+      "box": [
+       0,
+       40,
+       2250,
+       1550
+      ]
+     },
+     "region": [
+      0,
+      40,
+      2250,
+      1550
+     ],
+     "runs": 8,
+     "devices": 5,
+     "rooms": 4,
+     "vavs": 1
+    }
+   ],
+   "flags": [
+    "Read as you marked it (Read a Duct Plan): M-101 PLAN AT 1/4 at 1/4\" = 1'-0\".",
+    "3 sheets had text with no character map: read from the fonts' glyphs."
+   ],
+   "model": {
+    "sheets": [
+     {
+      "n": 1,
+      "number": "M-001",
+      "kindWord": "Legend",
+      "read": true,
+      "chars": {
+       "read": 161,
+       "total": 161
+      }
+     },
+     {
+      "n": 2,
+      "number": "M-101",
+      "kindWord": "Plan",
+      "read": true,
+      "chars": {
+       "read": 195,
+       "total": 195
+      }
+     },
+     {
+      "n": 3,
+      "number": "M-601",
+      "kindWord": "Schedules",
+      "read": true,
+      "chars": {
+       "read": 434,
+       "total": 434
+      }
+     }
+    ],
+    "lists": [
+     {
+      "id": "s0",
+      "group": "schedules",
+      "kind": "air_device",
+      "label": "Diffusers / grilles",
+      "title": "AIR DEVICE SCHEDULE",
+      "unit": "types",
+      "sheets": [
+       "M-601"
+      ],
+      "columns": [
+       "symbol",
+       "type",
+       "face_in",
+       "neck_in",
+       "max_cfm",
+       "service"
+      ],
+      "rows": [
+       {
+        "id": "s0:A",
+        "label": "A",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "symbol": "A",
+         "max_cfm": "190",
+         "service": "SUPPLY",
+         "type": "DIFFUSER",
+         "face_in": "24 x 24",
+         "neck_in": "6\" DIA",
+         "mfr": "ACME",
+         "model": "SQ-1"
+        },
+        "fields": [
+         {
+          "key": "symbol",
+          "type": "text",
+          "rule": "symbol"
+         },
+         {
+          "key": "max_cfm",
+          "type": "num",
+          "rule": "max_cfm"
+         },
+         {
+          "key": "service",
+          "type": "text",
+          "rule": "service"
+         },
+         {
+          "key": "type",
+          "type": "text",
+          "rule": "type"
+         },
+         {
+          "key": "face_in",
+          "type": "size",
+          "rule": "face_in"
+         },
+         {
+          "key": "neck_in",
+          "type": "size",
+          "rule": "neck_in"
+         },
+         {
+          "key": "mfr",
+          "type": "text",
+          "rule": "mfr"
+         },
+         {
+          "key": "model",
+          "type": "text",
+          "rule": "model"
+         }
+        ],
+        "box": [
+         200,
+         1312,
+         750,
+         1334
+        ]
+       },
+       {
+        "id": "s0:B",
+        "label": "B",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "symbol": "B",
+         "max_cfm": "290",
+         "service": "SUPPLY",
+         "type": "DIFFUSER",
+         "face_in": "24 x 24",
+         "neck_in": "8\" DIA",
+         "mfr": "ACME",
+         "model": "SQ-1"
+        },
+        "fields": [
+         {
+          "key": "symbol",
+          "type": "text",
+          "rule": "symbol"
+         },
+         {
+          "key": "max_cfm",
+          "type": "num",
+          "rule": "max_cfm"
+         },
+         {
+          "key": "service",
+          "type": "text",
+          "rule": "service"
+         },
+         {
+          "key": "type",
+          "type": "text",
+          "rule": "type"
+         },
+         {
+          "key": "face_in",
+          "type": "size",
+          "rule": "face_in"
+         },
+         {
+          "key": "neck_in",
+          "type": "size",
+          "rule": "neck_in"
+         },
+         {
+          "key": "mfr",
+          "type": "text",
+          "rule": "mfr"
+         },
+         {
+          "key": "model",
+          "type": "text",
+          "rule": "model"
+         }
+        ],
+        "box": [
+         200,
+         1290,
+         750,
+         1312
+        ]
+       },
+       {
+        "id": "s0:R",
+        "label": "R",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "symbol": "R",
+         "max_cfm": "800",
+         "service": "RETURN",
+         "type": "GRILLE",
+         "face_in": "24 x 24",
+         "neck_in": "22 x 22",
+         "mfr": "ACME",
+         "model": "RG-2"
+        },
+        "fields": [
+         {
+          "key": "symbol",
+          "type": "text",
+          "rule": "symbol"
+         },
+         {
+          "key": "max_cfm",
+          "type": "num",
+          "rule": "max_cfm"
+         },
+         {
+          "key": "service",
+          "type": "text",
+          "rule": "service"
+         },
+         {
+          "key": "type",
+          "type": "text",
+          "rule": "type"
+         },
+         {
+          "key": "face_in",
+          "type": "size",
+          "rule": "face_in"
+         },
+         {
+          "key": "neck_in",
+          "type": "size",
+          "rule": "neck_in"
+         },
+         {
+          "key": "mfr",
+          "type": "text",
+          "rule": "mfr"
+         },
+         {
+          "key": "model",
+          "type": "text",
+          "rule": "model"
+         }
+        ],
+        "box": [
+         200,
+         1268,
+         750,
+         1290
+        ]
+       }
+      ]
+     },
+     {
+      "id": "s1",
+      "group": "schedules",
+      "kind": "fan",
+      "label": "Fans",
+      "title": "EXHAUST FAN SCHEDULE",
+      "unit": "rows",
+      "sheets": [
+       "M-601"
+      ],
+      "columns": [
+       "tag",
+       "cfm",
+       "esp_in_wg",
+       "service",
+       "col5"
+      ],
+      "rows": [
+       {
+        "id": "s1:EF-1",
+        "label": "EF-1",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "EF-1",
+         "service": "EXHAUST",
+         "cfm": "250",
+         "esp_in_wg": "0.25",
+         "col5": "1,200"
+        },
+        "fields": [
+         {
+          "key": "tag",
+          "type": "text",
+          "rule": "tag"
+         },
+         {
+          "key": "service",
+          "type": "text",
+          "rule": "service"
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "esp_in_wg",
+          "type": "num",
+          "rule": "esp_in_wg"
+         },
+         {
+          "key": "col5",
+          "type": "text",
+          "rule": "col5"
+         }
+        ],
+        "box": [
+         900,
+         1334,
+         1220,
+         1356
+        ]
+       }
+      ]
+     },
+     {
+      "id": "s2",
+      "group": "schedules",
+      "kind": "vav",
+      "label": "VAV boxes",
+      "title": "VAV BOX SCHEDULE",
+      "unit": "rows",
+      "sheets": [
+       "M-601"
+      ],
+      "columns": [
+       "tag",
+       "cooling_cfm_max",
+       "cooling_cfm_min",
+       "inlet_dia_in"
+      ],
+      "rows": [
+       {
+        "id": "s2:VAV-1",
+        "label": "VAV-1",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "VAV-1",
+         "space_served": "101 OFFICE",
+         "cooling_cfm_max": "1,000",
+         "cooling_cfm_min": "400",
+         "inlet_dia_in": "10",
+         "notes": "1-3"
+        },
+        "fields": [
+         {
+          "key": "tag",
+          "type": "text",
+          "rule": "tag"
+         },
+         {
+          "key": "space_served",
+          "type": "text",
+          "rule": "space_served"
+         },
+         {
+          "key": "cooling_cfm_max",
+          "type": "num",
+          "rule": "cooling_cfm_max"
+         },
+         {
+          "key": "cooling_cfm_min",
+          "type": "num",
+          "rule": "cooling_cfm_min"
+         },
+         {
+          "key": "inlet_dia_in",
+          "type": "num",
+          "rule": "inlet_dia_in"
+         },
+         {
+          "key": "notes",
+          "type": "text",
+          "rule": "notes"
+         }
+        ],
+        "box": [
+         200,
+         1062,
+         670,
+         1084
+        ]
+       },
+       {
+        "id": "s2:VAV-2",
+        "label": "VAV-2",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "VAV-2",
+         "space_served": "103 CONFERENCE",
+         "cooling_cfm_max": "600",
+         "cooling_cfm_min": "250",
+         "inlet_dia_in": "8",
+         "notes": "1-3"
+        },
+        "fields": [
+         {
+          "key": "tag",
+          "type": "text",
+          "rule": "tag"
+         },
+         {
+          "key": "space_served",
+          "type": "text",
+          "rule": "space_served"
+         },
+         {
+          "key": "cooling_cfm_max",
+          "type": "num",
+          "rule": "cooling_cfm_max"
+         },
+         {
+          "key": "cooling_cfm_min",
+          "type": "num",
+          "rule": "cooling_cfm_min"
+         },
+         {
+          "key": "inlet_dia_in",
+          "type": "num",
+          "rule": "inlet_dia_in"
+         },
+         {
+          "key": "notes",
+          "type": "text",
+          "rule": "notes"
+         }
+        ],
+        "box": [
+         200,
+         1040,
+         670,
+         1062
+        ]
+       }
+      ]
+     },
+     {
+      "id": "devices",
+      "group": "plans",
+      "kind": "devices",
+      "label": "Air devices",
+      "title": "AIR DEVICES ON THE PLANS",
+      "unit": "devices",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "tag",
+       "type",
+       "cfm",
+       "room",
+       "vav",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:t:0",
+        "label": "A-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "A-1",
+         "type": "A",
+         "cfm": "150",
+         "room": "101",
+         "vav": "VAV-1",
+         "sys": "SA",
+         "sheet": "M-101",
+         "neck": "6Ø",
+         "how": "leader"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         591,
+         950,
+         609,
+         968
+        ]
+       },
+       {
+        "id": "p0:t:1",
+        "label": "A-2",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "A-2",
+         "type": "A",
+         "cfm": "150",
+         "room": "102",
+         "vav": "VAV-1",
+         "sys": "SA",
+         "sheet": "M-101",
+         "neck": "6Ø",
+         "how": "leader"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         991,
+         950,
+         1009,
+         968
+        ]
+       },
+       {
+        "id": "p0:t:2",
+        "label": "B-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "B-1",
+         "type": "B",
+         "cfm": "250",
+         "room": "103",
+         "vav": "",
+         "sys": "SA",
+         "sheet": "M-101",
+         "neck": "8Ø",
+         "how": "near"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         1161,
+         1050,
+         1179,
+         1068
+        ]
+       },
+       {
+        "id": "p0:t:3",
+        "label": "B-2",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "B-2",
+         "type": "B",
+         "cfm": "250",
+         "room": "103",
+         "vav": "",
+         "sys": "SA",
+         "sheet": "M-101",
+         "neck": "8Ø",
+         "how": "typ"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         1321,
+         1050,
+         1339,
+         1068
+        ]
+       },
+       {
+        "id": "p0:t:4",
+        "label": "R-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "R-1",
+         "type": "R",
+         "cfm": "400",
+         "room": "",
+         "vav": "",
+         "sys": "RA",
+         "sheet": "M-101",
+         "neck": "",
+         "how": "leader"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         791,
+         711,
+         809,
+         729
+        ]
+       }
+      ]
+     },
+     {
+      "id": "runs",
+      "group": "plans",
+      "kind": "runs",
+      "label": "Duct runs",
+      "title": "DUCT RUNS ON THE PLANS",
+      "unit": "runs",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "id",
+       "sys",
+       "size",
+       "len",
+       "to",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:r:0",
+        "label": "SA-6",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-6",
+         "sys": "SA",
+         "size": "10Ø",
+         "len": "14'-5\"",
+         "from": "open end",
+         "to": "VAV-1 inlet",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         250.02,
+         799.96,
+         379.98,
+         799.96
+        ]
+       },
+       {
+        "id": "p0:r:1",
+        "label": "SA-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-1",
+         "sys": "SA",
+         "size": "16×12",
+         "len": "131'-4\"",
+         "from": "VAV-1 outlet",
+         "to": "end cap",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         410.04,
+         599.98,
+         1392.03,
+         799.96
+        ]
+       },
+       {
+        "id": "p0:r:2",
+        "label": "SA-3",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "check",
+        "why": [
+         "size not labeled: taken as drawn (12\" wide, 17'-9\" long)"
+        ],
+        "cells": {
+         "id": "SA-3",
+         "sys": "SA",
+         "size": "12×12",
+         "len": "17'-9\"",
+         "from": "open end",
+         "to": "open end",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         1170,
+         1004.53,
+         1330.02,
+         1004.53
+        ]
+       },
+       {
+        "id": "p0:r:3",
+        "label": "SA-7",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-7",
+         "sys": "SA",
+         "size": "8Ø",
+         "len": "6'-7\"",
+         "from": "open end",
+         "to": "to B-2",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         1330.02,
+         1000.03,
+         1330.02,
+         1058.98
+        ]
+       },
+       {
+        "id": "p0:r:4",
+        "label": "SA-2",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-2",
+         "sys": "SA",
+         "size": "12×8",
+         "len": "22'-3\"",
+         "from": "tap on SA-1",
+         "to": "tap on SA-3",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         1250.0099999999998,
+         799.96,
+         1250.0099999999998,
+         1000.03
+        ]
+       },
+       {
+        "id": "p0:r:5",
+        "label": "SA-8",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-8",
+         "sys": "SA",
+         "size": "8Ø",
+         "len": "6'-7\"",
+         "from": "open end",
+         "to": "to B-1",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         1170,
+         1000.03,
+         1170,
+         1058.98
+        ]
+       },
+       {
+        "id": "p0:r:6",
+        "label": "SA-4",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-4",
+         "sys": "SA",
+         "size": "10×8",
+         "len": "17'-8\"",
+         "from": "tap on SA-1",
+         "to": "to A-2",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         999.99,
+         799.96,
+         999.99,
+         958.99
+        ]
+       },
+       {
+        "id": "p0:r:7",
+        "label": "SA-5",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-5",
+         "sys": "SA",
+         "size": "10×8",
+         "len": "17'-8\"",
+         "from": "tap on SA-1",
+         "to": "to A-1",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         600.03,
+         799.96,
+         600.03,
+         958.99
+        ]
+       }
+      ]
+     },
+     {
+      "id": "vavs",
+      "group": "plans",
+      "kind": "vavs",
+      "label": "VAV boxes (plans)",
+      "title": "VAV BOXES ON THE PLANS",
+      "unit": "boxes",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "tag",
+       "max",
+       "min",
+       "inlet",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:v:0",
+        "label": "VAV-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "VAV-1",
+         "max": "1000",
+         "min": "400",
+         "inlet": "10",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "max",
+          "type": "num",
+          "rule": "cooling_cfm_max"
+         },
+         {
+          "key": "min",
+          "type": "num",
+          "rule": "cooling_cfm_min"
+         },
+         {
+          "key": "inlet",
+          "type": "num",
+          "rule": "inlet_dia_in"
+         }
+        ],
+        "box": [
+         372,
+         827.4,
+         408.1,
+         839.3
+        ]
+       }
+      ]
+     },
+     {
+      "id": "rooms",
+      "group": "plans",
+      "kind": "rooms",
+      "label": "Rooms",
+      "title": "ROOMS ON THE PLANS",
+      "unit": "rooms",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "number",
+       "name",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:rm:0",
+        "label": "101",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "number": "101",
+         "name": "OFFICE",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "number",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "name",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         481.5840148925781,
+         1097.005,
+         518.4205148925781,
+         1121.03
+        ]
+       },
+       {
+        "id": "p0:rm:1",
+        "label": "102",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "number": "102",
+         "name": "OFFICE",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "number",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "name",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         881.583984375,
+         1097.005,
+         918.420484375,
+         1121.03
+        ]
+       },
+       {
+        "id": "p0:rm:2",
+        "label": "103",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "number": "103",
+         "name": "CONFERENCE",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "number",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "name",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         1315.748046875,
+         1097.005,
+         1384.248046875,
+         1121.03
+        ]
+       },
+       {
+        "id": "p0:rm:3",
+        "label": "104",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "number": "104",
+         "name": "CORRIDOR",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "number",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "name",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         1423.1390380859375,
+         737.005,
+         1476.8570380859373,
+         761.03
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "set": "sample-set-r90",
+   "sheetPlans": {
+    "2": [
+     {
+      "box": [
+       0,
+       40,
+       1200,
+       1550
+      ],
+      "ptPerFt": 9,
+      "scale": "1/8\" = 1'-0\"",
+      "title": "WEST HALF",
+      "t": "2026-11-30T12:00:00.000Z"
+     }
+    ]
+   },
+   "sheets": [
+    {
+     "n": 1,
+     "number": "M-001",
+     "kind": "legend",
+     "planWhy": "",
+     "views": []
+    },
+    {
+     "n": 2,
+     "number": "M-101",
+     "kind": "plan",
+     "planWhy": "",
+     "views": [
+      {
+       "title": "WEST HALF",
+       "scale": "1/8\" = 1'-0\"",
+       "ptPerFt": 9,
+       "manual": true,
+       "box": [
+        0,
+        40,
+        1200,
+        1550
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "number": "M-601",
+     "kind": "schedule",
+     "planWhy": "",
+     "views": []
+    }
+   ],
+   "plans": [
+    {
+     "page": 2,
+     "sheet": "M-101",
+     "view": {
+      "title": "WEST HALF",
+      "scale": "1/8\" = 1'-0\"",
+      "manual": true,
+      "box": [
+       0,
+       40,
+       1200,
+       1550
+      ]
+     },
+     "region": [
+      0,
+      40,
+      1200,
+      1550
+     ],
+     "runs": 5,
+     "devices": 4,
+     "rooms": 2,
+     "vavs": 1
+    }
+   ],
+   "flags": [
+    "Read as you marked it (Read a Duct Plan): M-101 WEST HALF at 1/8\" = 1'-0\".",
+    "3 sheets had text with no character map: read from the fonts' glyphs."
+   ],
+   "model": {
+    "sheets": [
+     {
+      "n": 1,
+      "number": "M-001",
+      "kindWord": "Legend",
+      "read": true,
+      "chars": {
+       "read": 161,
+       "total": 161
+      }
+     },
+     {
+      "n": 2,
+      "number": "M-101",
+      "kindWord": "Plan",
+      "read": true,
+      "chars": {
+       "read": 195,
+       "total": 195
+      }
+     },
+     {
+      "n": 3,
+      "number": "M-601",
+      "kindWord": "Schedules",
+      "read": true,
+      "chars": {
+       "read": 434,
+       "total": 434
+      }
+     }
+    ],
+    "lists": [
+     {
+      "id": "s0",
+      "group": "schedules",
+      "kind": "air_device",
+      "label": "Diffusers / grilles",
+      "title": "AIR DEVICE SCHEDULE",
+      "unit": "types",
+      "sheets": [
+       "M-601"
+      ],
+      "columns": [
+       "symbol",
+       "type",
+       "face_in",
+       "neck_in",
+       "max_cfm",
+       "service"
+      ],
+      "rows": [
+       {
+        "id": "s0:A",
+        "label": "A",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "symbol": "A",
+         "max_cfm": "190",
+         "service": "SUPPLY",
+         "type": "DIFFUSER",
+         "face_in": "24 x 24",
+         "neck_in": "6\" DIA",
+         "mfr": "ACME",
+         "model": "SQ-1"
+        },
+        "fields": [
+         {
+          "key": "symbol",
+          "type": "text",
+          "rule": "symbol"
+         },
+         {
+          "key": "max_cfm",
+          "type": "num",
+          "rule": "max_cfm"
+         },
+         {
+          "key": "service",
+          "type": "text",
+          "rule": "service"
+         },
+         {
+          "key": "type",
+          "type": "text",
+          "rule": "type"
+         },
+         {
+          "key": "face_in",
+          "type": "size",
+          "rule": "face_in"
+         },
+         {
+          "key": "neck_in",
+          "type": "size",
+          "rule": "neck_in"
+         },
+         {
+          "key": "mfr",
+          "type": "text",
+          "rule": "mfr"
+         },
+         {
+          "key": "model",
+          "type": "text",
+          "rule": "model"
+         }
+        ],
+        "box": [
+         200,
+         1312,
+         750,
+         1334
+        ]
+       },
+       {
+        "id": "s0:B",
+        "label": "B",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "symbol": "B",
+         "max_cfm": "290",
+         "service": "SUPPLY",
+         "type": "DIFFUSER",
+         "face_in": "24 x 24",
+         "neck_in": "8\" DIA",
+         "mfr": "ACME",
+         "model": "SQ-1"
+        },
+        "fields": [
+         {
+          "key": "symbol",
+          "type": "text",
+          "rule": "symbol"
+         },
+         {
+          "key": "max_cfm",
+          "type": "num",
+          "rule": "max_cfm"
+         },
+         {
+          "key": "service",
+          "type": "text",
+          "rule": "service"
+         },
+         {
+          "key": "type",
+          "type": "text",
+          "rule": "type"
+         },
+         {
+          "key": "face_in",
+          "type": "size",
+          "rule": "face_in"
+         },
+         {
+          "key": "neck_in",
+          "type": "size",
+          "rule": "neck_in"
+         },
+         {
+          "key": "mfr",
+          "type": "text",
+          "rule": "mfr"
+         },
+         {
+          "key": "model",
+          "type": "text",
+          "rule": "model"
+         }
+        ],
+        "box": [
+         200,
+         1290,
+         750,
+         1312
+        ]
+       },
+       {
+        "id": "s0:R",
+        "label": "R",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "symbol": "R",
+         "max_cfm": "800",
+         "service": "RETURN",
+         "type": "GRILLE",
+         "face_in": "24 x 24",
+         "neck_in": "22 x 22",
+         "mfr": "ACME",
+         "model": "RG-2"
+        },
+        "fields": [
+         {
+          "key": "symbol",
+          "type": "text",
+          "rule": "symbol"
+         },
+         {
+          "key": "max_cfm",
+          "type": "num",
+          "rule": "max_cfm"
+         },
+         {
+          "key": "service",
+          "type": "text",
+          "rule": "service"
+         },
+         {
+          "key": "type",
+          "type": "text",
+          "rule": "type"
+         },
+         {
+          "key": "face_in",
+          "type": "size",
+          "rule": "face_in"
+         },
+         {
+          "key": "neck_in",
+          "type": "size",
+          "rule": "neck_in"
+         },
+         {
+          "key": "mfr",
+          "type": "text",
+          "rule": "mfr"
+         },
+         {
+          "key": "model",
+          "type": "text",
+          "rule": "model"
+         }
+        ],
+        "box": [
+         200,
+         1268,
+         750,
+         1290
+        ]
+       }
+      ]
+     },
+     {
+      "id": "s1",
+      "group": "schedules",
+      "kind": "fan",
+      "label": "Fans",
+      "title": "EXHAUST FAN SCHEDULE",
+      "unit": "rows",
+      "sheets": [
+       "M-601"
+      ],
+      "columns": [
+       "tag",
+       "cfm",
+       "esp_in_wg",
+       "service",
+       "col5"
+      ],
+      "rows": [
+       {
+        "id": "s1:EF-1",
+        "label": "EF-1",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "EF-1",
+         "service": "EXHAUST",
+         "cfm": "250",
+         "esp_in_wg": "0.25",
+         "col5": "1,200"
+        },
+        "fields": [
+         {
+          "key": "tag",
+          "type": "text",
+          "rule": "tag"
+         },
+         {
+          "key": "service",
+          "type": "text",
+          "rule": "service"
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "esp_in_wg",
+          "type": "num",
+          "rule": "esp_in_wg"
+         },
+         {
+          "key": "col5",
+          "type": "text",
+          "rule": "col5"
+         }
+        ],
+        "box": [
+         900,
+         1334,
+         1220,
+         1356
+        ]
+       }
+      ]
+     },
+     {
+      "id": "s2",
+      "group": "schedules",
+      "kind": "vav",
+      "label": "VAV boxes",
+      "title": "VAV BOX SCHEDULE",
+      "unit": "rows",
+      "sheets": [
+       "M-601"
+      ],
+      "columns": [
+       "tag",
+       "cooling_cfm_max",
+       "cooling_cfm_min",
+       "inlet_dia_in"
+      ],
+      "rows": [
+       {
+        "id": "s2:VAV-1",
+        "label": "VAV-1",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "VAV-1",
+         "space_served": "101 OFFICE",
+         "cooling_cfm_max": "1,000",
+         "cooling_cfm_min": "400",
+         "inlet_dia_in": "10",
+         "notes": "1-3"
+        },
+        "fields": [
+         {
+          "key": "tag",
+          "type": "text",
+          "rule": "tag"
+         },
+         {
+          "key": "space_served",
+          "type": "text",
+          "rule": "space_served"
+         },
+         {
+          "key": "cooling_cfm_max",
+          "type": "num",
+          "rule": "cooling_cfm_max"
+         },
+         {
+          "key": "cooling_cfm_min",
+          "type": "num",
+          "rule": "cooling_cfm_min"
+         },
+         {
+          "key": "inlet_dia_in",
+          "type": "num",
+          "rule": "inlet_dia_in"
+         },
+         {
+          "key": "notes",
+          "type": "text",
+          "rule": "notes"
+         }
+        ],
+        "box": [
+         200,
+         1062,
+         670,
+         1084
+        ]
+       },
+       {
+        "id": "s2:VAV-2",
+        "label": "VAV-2",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "VAV-2",
+         "space_served": "103 CONFERENCE",
+         "cooling_cfm_max": "600",
+         "cooling_cfm_min": "250",
+         "inlet_dia_in": "8",
+         "notes": "1-3"
+        },
+        "fields": [
+         {
+          "key": "tag",
+          "type": "text",
+          "rule": "tag"
+         },
+         {
+          "key": "space_served",
+          "type": "text",
+          "rule": "space_served"
+         },
+         {
+          "key": "cooling_cfm_max",
+          "type": "num",
+          "rule": "cooling_cfm_max"
+         },
+         {
+          "key": "cooling_cfm_min",
+          "type": "num",
+          "rule": "cooling_cfm_min"
+         },
+         {
+          "key": "inlet_dia_in",
+          "type": "num",
+          "rule": "inlet_dia_in"
+         },
+         {
+          "key": "notes",
+          "type": "text",
+          "rule": "notes"
+         }
+        ],
+        "box": [
+         200,
+         1040,
+         670,
+         1062
+        ]
+       }
+      ]
+     },
+     {
+      "id": "devices",
+      "group": "plans",
+      "kind": "devices",
+      "label": "Air devices",
+      "title": "AIR DEVICES ON THE PLANS",
+      "unit": "devices",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "tag",
+       "type",
+       "cfm",
+       "room",
+       "vav",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:t:0",
+        "label": "A-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "A-1",
+         "type": "A",
+         "cfm": "150",
+         "room": "101",
+         "vav": "VAV-1",
+         "sys": "SA",
+         "sheet": "M-101",
+         "neck": "6Ø",
+         "how": "leader"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         591,
+         950,
+         609,
+         968
+        ]
+       },
+       {
+        "id": "p0:t:1",
+        "label": "A-2",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "A-2",
+         "type": "A",
+         "cfm": "150",
+         "room": "102",
+         "vav": "VAV-1",
+         "sys": "SA",
+         "sheet": "M-101",
+         "neck": "6Ø",
+         "how": "leader"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         991,
+         950,
+         1009,
+         968
+        ]
+       },
+       {
+        "id": "p0:t:2",
+        "label": "B-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "check",
+        "why": [
+         "no tag: B by its size and 8\" neck"
+        ],
+        "cells": {
+         "tag": "B-1",
+         "type": "B",
+         "cfm": "",
+         "room": "",
+         "vav": "",
+         "sys": "SA",
+         "sheet": "M-101",
+         "neck": "8Ø",
+         "how": "size"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         1161,
+         1050,
+         1179,
+         1068
+        ]
+       },
+       {
+        "id": "p0:t:3",
+        "label": "R-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "R-1",
+         "type": "R",
+         "cfm": "400",
+         "room": "",
+         "vav": "",
+         "sys": "RA",
+         "sheet": "M-101",
+         "neck": "",
+         "how": "leader"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         791,
+         711,
+         809,
+         729
+        ]
+       }
+      ]
+     },
+     {
+      "id": "runs",
+      "group": "plans",
+      "kind": "runs",
+      "label": "Duct runs",
+      "title": "DUCT RUNS ON THE PLANS",
+      "unit": "runs",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "id",
+       "sys",
+       "size",
+       "len",
+       "to",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:r:0",
+        "label": "SA-4",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-4",
+         "sys": "SA",
+         "size": "10Ø",
+         "len": "14'-5\"",
+         "from": "open end",
+         "to": "VAV-1 inlet",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         250.02,
+         799.96,
+         379.98,
+         799.96
+        ]
+       },
+       {
+        "id": "p0:r:1",
+        "label": "SA-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-1",
+         "sys": "SA",
+         "size": "16×12",
+         "len": "107'-9\"",
+         "from": "VAV-1 outlet",
+         "to": "open end",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         410.04,
+         799.96,
+         1379.97,
+         799.96
+        ]
+       },
+       {
+        "id": "p0:r:2",
+        "label": "SA-5",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-5",
+         "sys": "SA",
+         "size": "8Ø",
+         "len": "6'-7\"",
+         "from": "open end",
+         "to": "to B-1",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         1170,
+         1000.03,
+         1170,
+         1058.98
+        ]
+       },
+       {
+        "id": "p0:r:3",
+        "label": "SA-2",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-2",
+         "sys": "SA",
+         "size": "10×8",
+         "len": "17'-8\"",
+         "from": "tap on SA-1",
+         "to": "to A-2",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         999.99,
+         799.96,
+         999.99,
+         958.99
+        ]
+       },
+       {
+        "id": "p0:r:4",
+        "label": "SA-3",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-3",
+         "sys": "SA",
+         "size": "10×8",
+         "len": "17'-8\"",
+         "from": "tap on SA-1",
+         "to": "to A-1",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         600.03,
+         799.96,
+         600.03,
+         958.99
+        ]
+       }
+      ]
+     },
+     {
+      "id": "vavs",
+      "group": "plans",
+      "kind": "vavs",
+      "label": "VAV boxes (plans)",
+      "title": "VAV BOXES ON THE PLANS",
+      "unit": "boxes",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "tag",
+       "max",
+       "min",
+       "inlet",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:v:0",
+        "label": "VAV-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "VAV-1",
+         "max": "1000",
+         "min": "400",
+         "inlet": "10",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "max",
+          "type": "num",
+          "rule": "cooling_cfm_max"
+         },
+         {
+          "key": "min",
+          "type": "num",
+          "rule": "cooling_cfm_min"
+         },
+         {
+          "key": "inlet",
+          "type": "num",
+          "rule": "inlet_dia_in"
+         }
+        ],
+        "box": [
+         372,
+         827.4,
+         408.1,
+         839.3
+        ]
+       }
+      ]
+     },
+     {
+      "id": "rooms",
+      "group": "plans",
+      "kind": "rooms",
+      "label": "Rooms",
+      "title": "ROOMS ON THE PLANS",
+      "unit": "rooms",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "number",
+       "name",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:rm:0",
+        "label": "101",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "number": "101",
+         "name": "OFFICE",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "number",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "name",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         481.5840148925781,
+         1097.005,
+         518.4205148925781,
+         1121.03
+        ]
+       },
+       {
+        "id": "p0:rm:1",
+        "label": "102",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "number": "102",
+         "name": "OFFICE",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "number",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "name",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         881.583984375,
+         1097.005,
+         918.420484375,
+         1121.03
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "set": "rules-ducts",
+   "sheetPlans": {
+    "2": [
+     {
+      "box": [
+       0,
+       0,
+       1300,
+       1600
+      ],
+      "ptPerFt": 18,
+      "scale": "1/4\" = 1'-0\"",
+      "title": "LEFT",
+      "t": "2026-11-30T12:00:00.000Z"
+     },
+     {
+      "box": [
+       1300,
+       0,
+       2600,
+       1600
+      ],
+      "ptPerFt": 18,
+      "scale": "1/4\" = 1'-0\"",
+      "title": "RIGHT",
+      "t": "2026-11-30T12:00:00.000Z"
+     }
+    ],
+    "3": [
+     {
+      "box": [
+       100,
+       100,
+       900,
+       700
+      ],
+      "ptPerFt": 9,
+      "scale": "",
+      "title": "SCHEDULE AREA",
+      "t": "2026-11-30T12:00:00.000Z"
+     }
+    ]
+   },
+   "sheets": [
+    {
+     "n": 1,
+     "number": "M-001",
+     "kind": "legend",
+     "planWhy": "",
+     "views": []
+    },
+    {
+     "n": 2,
+     "number": "M-101",
+     "kind": "plan",
+     "planWhy": "",
+     "views": [
+      {
+       "title": "LEFT",
+       "scale": "1/4\" = 1'-0\"",
+       "ptPerFt": 18,
+       "manual": true,
+       "box": [
+        0,
+        0,
+        1300,
+        1600
+       ]
+      },
+      {
+       "title": "RIGHT",
+       "scale": "1/4\" = 1'-0\"",
+       "ptPerFt": 18,
+       "manual": true,
+       "box": [
+        1300,
+        0,
+        2600,
+        1600
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "number": "M-601",
+     "kind": "plan",
+     "planWhy": "",
+     "views": [
+      {
+       "title": "SCHEDULE AREA",
+       "scale": "1/8\" = 1'-0\"",
+       "ptPerFt": 9,
+       "manual": true,
+       "box": [
+        100,
+        100,
+        900,
+        700
+       ]
+      }
+     ]
+    }
+   ],
+   "plans": [
+    {
+     "page": 2,
+     "sheet": "M-101",
+     "view": {
+      "title": "LEFT",
+      "scale": "1/4\" = 1'-0\"",
+      "manual": true,
+      "box": [
+       0,
+       0,
+       1300,
+       1600
+      ]
+     },
+     "region": [
+      0,
+      0,
+      1300,
+      1600
+     ],
+     "runs": 8,
+     "devices": 3,
+     "rooms": 2,
+     "vavs": 1
+    },
+    {
+     "page": 2,
+     "sheet": "M-101",
+     "view": {
+      "title": "RIGHT",
+      "scale": "1/4\" = 1'-0\"",
+      "manual": true,
+      "box": [
+       1300,
+       0,
+       2600,
+       1600
+      ]
+     },
+     "region": [
+      1300,
+      0,
+      2600,
+      1600
+     ],
+     "runs": 3,
+     "devices": 1,
+     "rooms": 2,
+     "vavs": 0
+    },
+    {
+     "page": 3,
+     "sheet": "M-601",
+     "view": {
+      "title": "SCHEDULE AREA",
+      "scale": "1/8\" = 1'-0\"",
+      "manual": true,
+      "box": [
+       100,
+       100,
+       900,
+       700
+      ]
+     },
+     "region": [
+      100,
+      100,
+      900,
+      700
+     ],
+     "runs": 0,
+     "devices": 0,
+     "rooms": 0,
+     "vavs": 0
+    }
+   ],
+   "flags": [
+    "Read as you marked them (Read a Duct Plan): M-101 LEFT at 1/4\" = 1'-0\"; M-101 RIGHT at 1/4\" = 1'-0\"; M-601 SCHEDULE AREA at 1/8\" = 1'-0\".",
+    "The notes ask for a volume damper in every runout: each diffuser's runout gets one.",
+    "The notes say the duct sizes shown are clear inside: in AlmostCAD a lined duct is made bigger by its liner on every side.",
+    "The notes give the duct liner as 1\" thick."
+   ],
+   "model": {
+    "sheets": [
+     {
+      "n": 1,
+      "number": "M-001",
+      "kindWord": "Legend",
+      "read": true,
+      "chars": {
+       "read": 319,
+       "total": 319
+      }
+     },
+     {
+      "n": 2,
+      "number": "M-101",
+      "kindWord": "Plan",
+      "read": true,
+      "chars": {
+       "read": 348,
+       "total": 348
+      }
+     },
+     {
+      "n": 3,
+      "number": "M-601",
+      "kindWord": "Plan",
+      "read": true,
+      "chars": {
+       "read": 441,
+       "total": 441
+      }
+     }
+    ],
+    "lists": [
+     {
+      "id": "s0",
+      "group": "schedules",
+      "kind": "air_device",
+      "label": "Diffusers / grilles",
+      "title": "AIR DEVICE SCHEDULE",
+      "unit": "types",
+      "sheets": [
+       "M-601"
+      ],
+      "columns": [
+       "symbol",
+       "type",
+       "face_in",
+       "neck_in",
+       "max_cfm",
+       "service"
+      ],
+      "rows": [
+       {
+        "id": "s0:A",
+        "label": "A",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "symbol": "A",
+         "max_cfm": "250",
+         "service": "SUPPLY",
+         "type": "DIFFUSER",
+         "face_in": "24 x 24",
+         "neck_in": "8\" DIA",
+         "mfr": "ACME",
+         "model": "SQ-2"
+        },
+        "fields": [
+         {
+          "key": "symbol",
+          "type": "text",
+          "rule": "symbol"
+         },
+         {
+          "key": "max_cfm",
+          "type": "num",
+          "rule": "max_cfm"
+         },
+         {
+          "key": "service",
+          "type": "text",
+          "rule": "service"
+         },
+         {
+          "key": "type",
+          "type": "text",
+          "rule": "type"
+         },
+         {
+          "key": "face_in",
+          "type": "size",
+          "rule": "face_in"
+         },
+         {
+          "key": "neck_in",
+          "type": "size",
+          "rule": "neck_in"
+         },
+         {
+          "key": "mfr",
+          "type": "text",
+          "rule": "mfr"
+         },
+         {
+          "key": "model",
+          "type": "text",
+          "rule": "model"
+         }
+        ],
+        "box": [
+         200,
+         1312,
+         750,
+         1334
+        ]
+       },
+       {
+        "id": "s0:R",
+        "label": "R",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "symbol": "R",
+         "max_cfm": "800",
+         "service": "RETURN",
+         "type": "GRILLE",
+         "face_in": "24 x 24",
+         "neck_in": "22 x 22",
+         "mfr": "ACME",
+         "model": "RG-2"
+        },
+        "fields": [
+         {
+          "key": "symbol",
+          "type": "text",
+          "rule": "symbol"
+         },
+         {
+          "key": "max_cfm",
+          "type": "num",
+          "rule": "max_cfm"
+         },
+         {
+          "key": "service",
+          "type": "text",
+          "rule": "service"
+         },
+         {
+          "key": "type",
+          "type": "text",
+          "rule": "type"
+         },
+         {
+          "key": "face_in",
+          "type": "size",
+          "rule": "face_in"
+         },
+         {
+          "key": "neck_in",
+          "type": "size",
+          "rule": "neck_in"
+         },
+         {
+          "key": "mfr",
+          "type": "text",
+          "rule": "mfr"
+         },
+         {
+          "key": "model",
+          "type": "text",
+          "rule": "model"
+         }
+        ],
+        "box": [
+         200,
+         1290,
+         750,
+         1312
+        ]
+       }
+      ]
+     },
+     {
+      "id": "s1",
+      "group": "schedules",
+      "kind": "fan",
+      "label": "Fans",
+      "title": "EXHAUST FAN SCHEDULE",
+      "unit": "rows",
+      "sheets": [
+       "M-601"
+      ],
+      "columns": [
+       "tag",
+       "cfm",
+       "esp_in_wg",
+       "service",
+       "col5"
+      ],
+      "rows": [
+       {
+        "id": "s1:EF-1",
+        "label": "EF-1",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "EF-1",
+         "service": "EXHAUST",
+         "cfm": "300",
+         "esp_in_wg": "0.25",
+         "col5": "1,200"
+        },
+        "fields": [
+         {
+          "key": "tag",
+          "type": "text",
+          "rule": "tag"
+         },
+         {
+          "key": "service",
+          "type": "text",
+          "rule": "service"
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "esp_in_wg",
+          "type": "num",
+          "rule": "esp_in_wg"
+         },
+         {
+          "key": "col5",
+          "type": "text",
+          "rule": "col5"
+         }
+        ],
+        "box": [
+         900,
+         1334,
+         1220,
+         1356
+        ]
+       }
+      ]
+     },
+     {
+      "id": "s2",
+      "group": "schedules",
+      "kind": "rtu",
+      "label": "Rooftop units",
+      "title": "ROOFTOP UNIT SCHEDULE",
+      "unit": "rows",
+      "sheets": [
+       "M-601"
+      ],
+      "columns": [
+       "tag",
+       "max_supply_cfm",
+       "min_oa_cfm",
+       "tons"
+      ],
+      "rows": [
+       {
+        "id": "s2:RTU-1",
+        "label": "RTU-1",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "RTU-1",
+         "area_served": "BUILDING",
+         "max_supply_cfm": "1,200",
+         "min_oa_cfm": "300",
+         "tons": "5"
+        },
+        "fields": [
+         {
+          "key": "tag",
+          "type": "text",
+          "rule": "tag"
+         },
+         {
+          "key": "area_served",
+          "type": "text",
+          "rule": "area_served"
+         },
+         {
+          "key": "max_supply_cfm",
+          "type": "num",
+          "rule": "max_supply_cfm"
+         },
+         {
+          "key": "min_oa_cfm",
+          "type": "num",
+          "rule": "min_oa_cfm"
+         },
+         {
+          "key": "tons",
+          "type": "num",
+          "rule": "tons"
+         }
+        ],
+        "box": [
+         900,
+         1184,
+         1240,
+         1206
+        ]
+       }
+      ]
+     },
+     {
+      "id": "s3",
+      "group": "schedules",
+      "kind": "vav",
+      "label": "VAV boxes",
+      "title": "VAV BOX SCHEDULE",
+      "unit": "rows",
+      "sheets": [
+       "M-601"
+      ],
+      "columns": [
+       "tag",
+       "cooling_cfm_max",
+       "cooling_cfm_min",
+       "inlet_dia_in"
+      ],
+      "rows": [
+       {
+        "id": "s3:VAV-1",
+        "label": "VAV-1",
+        "page": 3,
+        "sheet": "M-601",
+        "plan": null,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "VAV-1",
+         "space_served": "110 OFFICE",
+         "cooling_cfm_max": "1,200",
+         "cooling_cfm_min": "400",
+         "inlet_dia_in": "12",
+         "notes": "1-3"
+        },
+        "fields": [
+         {
+          "key": "tag",
+          "type": "text",
+          "rule": "tag"
+         },
+         {
+          "key": "space_served",
+          "type": "text",
+          "rule": "space_served"
+         },
+         {
+          "key": "cooling_cfm_max",
+          "type": "num",
+          "rule": "cooling_cfm_max"
+         },
+         {
+          "key": "cooling_cfm_min",
+          "type": "num",
+          "rule": "cooling_cfm_min"
+         },
+         {
+          "key": "inlet_dia_in",
+          "type": "num",
+          "rule": "inlet_dia_in"
+         },
+         {
+          "key": "notes",
+          "type": "text",
+          "rule": "notes"
+         }
+        ],
+        "box": [
+         200,
+         1062,
+         670,
+         1084
+        ]
+       }
+      ]
+     },
+     {
+      "id": "devices",
+      "group": "plans",
+      "kind": "devices",
+      "label": "Air devices",
+      "title": "AIR DEVICES ON THE PLANS",
+      "unit": "devices",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "tag",
+       "type",
+       "cfm",
+       "room",
+       "vav",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:t:0",
+        "label": "A-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "A-1",
+         "type": "A",
+         "cfm": "200",
+         "room": "110",
+         "vav": "VAV-1",
+         "sys": "SA",
+         "sheet": "M-101",
+         "neck": "8Ø",
+         "how": "leader"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         542,
+         1080,
+         578,
+         1116
+        ]
+       },
+       {
+        "id": "p0:t:1",
+        "label": "A-2",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "A-2",
+         "type": "A",
+         "cfm": "200",
+         "room": "110",
+         "vav": "VAV-1",
+         "sys": "SA",
+         "sheet": "M-101",
+         "neck": "8Ø",
+         "how": "leader"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         742,
+         1080,
+         778,
+         1116
+        ]
+       },
+       {
+        "id": "p0:t:2",
+        "label": "A-3",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "A-3",
+         "type": "A",
+         "cfm": "180",
+         "room": "111",
+         "vav": "",
+         "sys": "SA",
+         "sheet": "M-101",
+         "neck": "8Ø",
+         "how": "near"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         942,
+         1080,
+         978,
+         1116
+        ]
+       },
+       {
+        "id": "p1:t:0",
+        "label": "R-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 1,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "R-1",
+         "type": "R",
+         "cfm": "600",
+         "room": "112",
+         "vav": "",
+         "sys": "RA",
+         "sheet": "M-101",
+         "neck": "",
+         "how": "leader"
+        },
+        "fields": [
+         {
+          "key": "type",
+          "type": "letter",
+          "rule": null
+         },
+         {
+          "key": "cfm",
+          "type": "num",
+          "rule": "cfm"
+         },
+         {
+          "key": "room",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "vav",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         1362,
+         604,
+         1398,
+         640
+        ]
+       }
+      ]
+     },
+     {
+      "id": "runs",
+      "group": "plans",
+      "kind": "runs",
+      "label": "Duct runs",
+      "title": "DUCT RUNS ON THE PLANS",
+      "unit": "runs",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "id",
+       "sys",
+       "size",
+       "len",
+       "to",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:r:0",
+        "label": "OA-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "OA-1",
+         "sys": "OA",
+         "size": "20×12",
+         "len": "11'-9\"",
+         "from": "open end",
+         "to": "end cap",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         349.02,
+         689.9399999999999,
+         559.98,
+         689.9399999999999
+        ]
+       },
+       {
+        "id": "p0:r:1",
+        "label": "SA-5",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-5",
+         "sys": "SA",
+         "size": "12Ø",
+         "len": "6'-8\"",
+         "from": "open end",
+         "to": "VAV-1 inlet",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         210.06,
+         900,
+         329.93999999999994,
+         900
+        ]
+       },
+       {
+        "id": "p0:r:2",
+        "label": "SA-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "check",
+        "why": [
+         "size not labeled: taken as drawn (piece 2 of 2, 14\" wide, 9'-6\" long)"
+        ],
+        "cells": {
+         "id": "SA-1",
+         "sys": "SA",
+         "size": "24×14 > 14×14",
+         "len": "54'-2\"",
+         "from": "VAV-1 outlet",
+         "to": "duct up",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         396,
+         900,
+         1200.06,
+         1070.46
+        ]
+       },
+       {
+        "id": "p0:r:3",
+        "label": "EA-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "check",
+        "why": [
+         "a size carried from a neighbor, or drawn without a label"
+        ],
+        "cells": {
+         "id": "EA-1",
+         "sys": "EA",
+         "size": "10Ø",
+         "len": "7'-3\"",
+         "from": "duct up",
+         "to": "end cap",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         1000.08,
+         752.04,
+         1000.08,
+         882
+        ]
+       },
+       {
+        "id": "p0:r:4",
+        "label": "SA-4",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-4",
+         "sys": "SA",
+         "size": "8Ø",
+         "len": "7'-9\"",
+         "from": "tap on SA-1",
+         "to": "open end",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         959.9399999999999,
+         900,
+         959.9399999999999,
+         1040.04
+        ]
+       },
+       {
+        "id": "p0:r:5",
+        "label": "SA-2",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-2",
+         "sys": "SA",
+         "size": "12×8",
+         "len": "11'-0\"",
+         "from": "tap on SA-1",
+         "to": "to A-2",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         759.96,
+         900,
+         759.96,
+         1098
+        ]
+       },
+       {
+        "id": "p0:r:6",
+        "label": "SA-3",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "SA-3",
+         "sys": "SA",
+         "size": "10×8",
+         "len": "11'-0\"",
+         "from": "tap on SA-1",
+         "to": "to A-1",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         559.98,
+         900,
+         559.98,
+         1098
+        ]
+       },
+       {
+        "id": "p0:r:7",
+        "label": "SA-6",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "check",
+        "why": [
+         "size not labeled: taken as drawn (7\" wide, 1'-8\" long)"
+        ],
+        "cells": {
+         "id": "SA-6",
+         "sys": "SA",
+         "size": "7×7",
+         "len": "1'-8\"",
+         "from": "tap on SA-5",
+         "to": "meets existing duct",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         360,
+         900,
+         360,
+         930.0600000000001
+        ]
+       },
+       {
+        "id": "p1:r:0",
+        "label": "SA-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 1,
+        "status0": "check",
+        "why": [
+         "size not labeled: taken as drawn (piece 1 of 2, 18\" wide, 21'-4\" long; piece 2 of 2, 18\" wide, 11'-1\" long)"
+        ],
+        "cells": {
+         "id": "SA-1",
+         "sys": "SA",
+         "size": "18×18",
+         "len": "32'-5\"",
+         "from": "open end",
+         "to": "end cap",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         1130.08,
+         700.02,
+         1513.48,
+         900
+        ]
+       },
+       {
+        "id": "p1:r:2",
+        "label": "RA-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 1,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "id": "RA-1",
+         "sys": "RA",
+         "size": "16×10",
+         "len": "24'-4\"",
+         "from": "to R-1",
+         "to": "end cap",
+         "sheet": "M-101",
+         "made": ""
+        },
+        "fields": [
+         {
+          "key": "sys",
+          "type": "sys",
+          "rule": null
+         },
+         {
+          "key": "size",
+          "type": "sizes",
+          "rule": null
+         }
+        ],
+        "box": [
+         1379.92,
+         622.08,
+         1379.92,
+         1060.02
+        ]
+       }
+      ]
+     },
+     {
+      "id": "vavs",
+      "group": "plans",
+      "kind": "vavs",
+      "label": "VAV boxes (plans)",
+      "title": "VAV BOXES ON THE PLANS",
+      "unit": "boxes",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "tag",
+       "max",
+       "min",
+       "inlet",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:v:0",
+        "label": "VAV-1",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "tag": "VAV-1",
+         "max": "1200",
+         "min": "400",
+         "inlet": "12",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "max",
+          "type": "num",
+          "rule": "cooling_cfm_max"
+         },
+         {
+          "key": "min",
+          "type": "num",
+          "rule": "cooling_cfm_min"
+         },
+         {
+          "key": "inlet",
+          "type": "num",
+          "rule": "inlet_dia_in"
+         }
+        ],
+        "box": [
+         330,
+         963.4,
+         366.1,
+         975.3
+        ]
+       }
+      ]
+     },
+     {
+      "id": "rooms",
+      "group": "plans",
+      "kind": "rooms",
+      "label": "Rooms",
+      "title": "ROOMS ON THE PLANS",
+      "unit": "rooms",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "number",
+       "name",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:rm:0",
+        "label": "110",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "number": "110",
+         "name": "OFFICE",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "number",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "name",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         481.5817,
+         1377.005,
+         518.4182,
+         1401.03
+        ]
+       },
+       {
+        "id": "p0:rm:1",
+        "label": "111",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "number": "111",
+         "name": "OPEN OFFICE",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "number",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "name",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         1266.8,
+         1377.005,
+         1333.2005,
+         1401.03
+        ]
+       },
+       {
+        "id": "p1:rm:0",
+        "label": "111",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 1,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "number": "111",
+         "name": "OPEN OFFICE",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "number",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "name",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         1266.8,
+         1377.005,
+         1333.2005,
+         1401.03
+        ]
+       },
+       {
+        "id": "p1:rm:1",
+        "label": "112",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 1,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "number": "112",
+         "name": "CORRIDOR",
+         "sheet": "M-101"
+        },
+        "fields": [
+         {
+          "key": "number",
+          "type": "text",
+          "rule": null
+         },
+         {
+          "key": "name",
+          "type": "text",
+          "rule": null
+         }
+        ],
+        "box": [
+         1473.141,
+         637.005,
+         1526.859,
+         661.03
+        ]
+       }
+      ]
+     },
+     {
+      "id": "marks",
+      "group": "plans",
+      "kind": "marks",
+      "label": "Dampers & access",
+      "title": "DAMPERS, ACCESS PANELS AND COILS ON THE DUCTS",
+      "unit": "marks",
+      "sheets": [
+       "M-101"
+      ],
+      "columns": [
+       "mark",
+       "what",
+       "run",
+       "size",
+       "sheet"
+      ],
+      "rows": [
+       {
+        "id": "p0:a:2.0",
+        "label": "FD",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "check",
+        "why": [
+         "the mark was read, its symbol was not: check"
+        ],
+        "cells": {
+         "mark": "FD",
+         "what": "Fire damper",
+         "run": "SA-1",
+         "size": "24×14 > 14×14",
+         "sheet": "M-101"
+        },
+        "fields": [],
+        "box": [
+         460.26,
+         882,
+         496.26,
+         918
+        ]
+       },
+       {
+        "id": "p0:a:2.1",
+        "label": "AP",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "read",
+        "why": [],
+        "cells": {
+         "mark": "AP",
+         "what": "Straight, access door",
+         "run": "SA-1",
+         "size": "24×14 > 14×14",
+         "sheet": "M-101"
+        },
+        "fields": [],
+        "box": [
+         631.98,
+         882,
+         667.98,
+         918
+        ]
+       },
+       {
+        "id": "p0:a:6.0",
+        "label": "VD",
+        "page": 2,
+        "sheet": "M-101",
+        "plan": 0,
+        "status0": "check",
+        "why": [
+         "the mark was read, its symbol was not: check"
+        ],
+        "cells": {
+         "mark": "VD",
+         "what": "Rect damper sleeve",
+         "run": "SA-3",
+         "size": "10×8",
+         "sheet": "M-101"
+        },
+        "fields": [],
+        "box": [
+         541.98,
+         1015.3799999999999,
+         577.98,
+         1051.3799999999999
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

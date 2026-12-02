@@ -1,0 +1,153 @@
+{
+ "name": "almosttakeoff",
+ "description": "AlmostTakeoff, the drawing-set reader of the AlmostCAD suite: it reads a mechanical drawing set (a PDF; also DXF or DWG) into a sheet index, the schedules (air devices, VAV boxes, fans, units...) and, on the plan views, the air devices, duct runs with their sizes and systems, VAV boxes, rooms and dampers; the person reviews what it read, and the result goes to TAKEOFF in AlmostCAD, to AlmostCAM or to a CSV. This is NOT the `takeoff` tool (that one rebuilds a takeoff in 3D). READING: \"open\" (path: the absolute path of a PDF, DXF or DWG on this PC) opens the set it names on the person's screen as a tab of its own, next to the sets already open, and reads the whole set - a set is read whole, there is no page subset - and returns at once (a set that is open already is brought to the front, not read again); reading takes seconds to many minutes (this AlmostTakeoff reads no scanned sheet: no OCR yet), so poll \"state\" (wait: 20 holds the call until something changes). \"read\" reads the open set again (the person's checks stay; run ids can change); \"stop\" stops a read; \"close\" lets go of the set on show, or of the open set named by set (the review stays on disk). Several sets can be open at once: every action other than open, switch and close works on the set on show (the front tab); \"state\" lists the open sets under \"sets\" (id, name, path; the front one marked active) and \"switch\" (set: an id, a path or a name) brings one to the front - two sets of one name from two folders are told apart by id or path. While a dialog is open or a task runs on the person's screen, a change is refused with the dialog's title or the task's words: ask the person to answer it, or wait, then call again. LOOKING: \"sheets\" (the sheet index), \"lists\" (every schedule and plan list with its row and to-check counts), \"plans\" (the plan views read, their scales and counts), \"rows\" (a list's rows: list, optional sheet / plan / status, offset / limit; full: true adds every cell), \"row\" (one row in full: its cells, what was read, which cells can be changed), \"to_check\" (the rows still to check with the reason for each: this is the work list), \"flags\" (the set-level notes, such as OCR used, a sheet drawn turned on its page and read the right way up, a text layer that does not match the letters drawn and was read by OCR instead, or no air device schedule found), \"snapshot\" (a picture of a sheet, or of a row on its sheet: use it to look at a flagged row before you decide). Every item has an id (s2:VAV-2, p0:r:12 ...) from rows or to_check; the answers carry \"read\", a counter that goes up each time the set is read: pass it back to accept, reject, fix and reset (required for duct runs, whose ids change when the set is read again). Answers are small and paged: offset / limit (default 25, at most 100). REVIEWING: \"accept\" (ids, or all_matching with list [+ sheet, status default \"check\"]) counts as checked and is marked AI on the review list; \"reject\" leaves rows out of the takeoff (reversible); \"fix\" (id, values {key: text} with the keys row lists as editable: a size \"12x10 > 10x8\", a system SA / RA / EA / OA / TA, a CFM, a type letter, a room...) changes values - what you change stays \"to check\" and marked AI until the person accepts it, and goes out as not yet checked; \"reset\" takes back what you did (only your own changes). You never overwrite what the person checked or edited: those rows are skipped and the answer says why. A character no font names is learned by the person, not by you. Changes are saved in the set's review as you make them and shown on screen; they are not on AlmostCAD's undo list. \"save\" is the checkpoint. SENDING: \"send\" to \"takeoff\" (sheet: the number, e.g. \"M-101\"; group if a sheet is two takeoffs) writes <name>.takeoff.json beside the set, the file AlmostCAD TAKEOFF opens (File > Open Takeoff); \"almostcam\" is not in this AlmostTakeoff yet (refused); \"export\" writes a file: format csv or takeoff_json (sheet); job_json (the AlmostCAM job) is not in this AlmostTakeoff yet (refused), to path (absolute .csv / .json), never over an existing file unless overwrite: true.",
+ "inputSchema": {
+  "type": "object",
+  "properties": {
+   "action": {
+    "type": "string",
+    "enum": [
+     "state",
+     "open",
+     "read",
+     "stop",
+     "close",
+     "switch",
+     "sheets",
+     "lists",
+     "plans",
+     "rows",
+     "row",
+     "to_check",
+     "flags",
+     "snapshot",
+     "accept",
+     "reject",
+     "fix",
+     "reset",
+     "send",
+     "export",
+     "save"
+    ],
+    "description": "What to do. Default state."
+   },
+   "path": {
+    "type": "string",
+    "description": "open: the absolute path of a drawing set (PDF, DXF, DWG) on this PC. switch, close: an open set by its path (or give set). export: the absolute path of the file to write (.csv or .json)."
+   },
+   "set": {
+    "type": "string",
+    "description": "switch, close: an open set by its id (set1 ... from state's sets), its path or its name; a name two open sets share is refused (give the id or path). close without it: the set on show."
+   },
+   "replace": {
+    "type": "boolean",
+    "description": "open: no longer needed - a set opens as a tab of its own and the sets already open stay open (what the person checked stays saved). Ignored."
+   },
+   "wait": {
+    "type": "number",
+    "description": "state: hold the call up to this many seconds (at most 25) until the reading ends or fails; 20 is a good value while a set is read."
+   },
+   "offset": {
+    "type": "integer",
+    "description": "sheets, rows, to_check: the first item (default 0)."
+   },
+   "limit": {
+    "type": "integer",
+    "description": "sheets, rows, to_check: how many (default 25, at most 100)."
+   },
+   "sheet": {
+    "type": "string",
+    "description": "A sheet by its number as the sheet index shows it (\"M-101\"; case and dashes are ignored). sheets, rows, to_check, snapshot, send, export; accept / reject filters."
+   },
+   "page": {
+    "type": "integer",
+    "description": "snapshot: a sheet by its page number (1 is the first). Other actions take the sheet's number in \"sheet\"."
+   },
+   "list": {
+    "type": "string",
+    "description": "rows, to_check, accept / reject filters: a list id from lists (s0, s1, devices, runs, vavs, rooms, marks ...) or its label."
+   },
+   "plan": {
+    "type": "integer",
+    "description": "rows: only the rows of this plan view (the number plans gives)."
+   },
+   "status": {
+    "type": "string",
+    "enum": [
+     "check",
+     "read",
+     "accepted",
+     "edited",
+     "omitted"
+    ],
+    "description": "rows: only rows in this state. accept / reject with all_matching: default \"check\"."
+   },
+   "full": {
+    "type": "boolean",
+    "description": "rows: every cell of each row (default: the list's shown columns)."
+   },
+   "id": {
+    "type": "string",
+    "description": "row, fix, snapshot (of that row): an item id from rows or to_check."
+   },
+   "ids": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    },
+    "description": "accept, reject, reset: item ids (at most 200)."
+   },
+   "all_matching": {
+    "type": "boolean",
+    "description": "accept, reject: take every row matching list [+ sheet] [+ status] instead of ids (at most 1000)."
+   },
+   "values": {
+    "type": "object",
+    "additionalProperties": {
+     "type": "string"
+    },
+    "description": "fix: the cells to change, key -> text, with the keys row gives as editable (a system is SA RA EA OA TA; a run's size is \"12x10\" or \"12x10 > 10x8\"; a CFM is a number)."
+   },
+   "read": {
+    "type": "integer",
+    "description": "accept, reject, fix, reset: the \"read\" counter of the answer the ids came from; refused when the set was read again since (required for duct run ids)."
+   },
+   "box": {
+    "type": "array",
+    "items": {
+     "type": "number"
+    },
+    "description": "snapshot: [x0, y0, x1, y1] in sheet points to look at (default the whole sheet, or the row's place)."
+   },
+   "max_px": {
+    "type": "integer",
+    "description": "snapshot: the longer side of the picture in pixels (default 1100, at most 1600)."
+   },
+   "to": {
+    "type": "string",
+    "enum": [
+     "takeoff",
+     "almostcam"
+    ],
+    "description": "send: AlmostCAD TAKEOFF or AlmostCAM."
+   },
+   "group": {
+    "type": "integer",
+    "description": "send, export: which takeoff of a sheet that is two (plans gives group); only when asked for."
+   },
+   "format": {
+    "type": "string",
+    "enum": [
+     "csv",
+     "takeoff_json",
+     "job_json"
+    ],
+    "description": "export: csv (the whole set), takeoff_json (what AlmostCAD TAKEOFF opens; needs sheet), job_json (the AlmostCAM job; sheet or \"all\")."
+   },
+   "overwrite": {
+    "type": "boolean",
+    "description": "export: replace an existing file (default false: refused)."
+   }
+  }
+ }
+}

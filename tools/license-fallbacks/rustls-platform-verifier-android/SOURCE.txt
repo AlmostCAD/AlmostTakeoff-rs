@@ -1,0 +1,1 @@
+rustls-platform-verifier 0.7.1 (https://github.com/rustls/rustls-platform-verifier), which has the same repository's licence files

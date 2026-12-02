@@ -1,0 +1,16 @@
+[package]
+name = "almosttakeoff-systems"
+description = "AlmostTakeoff's duct systems decided down the tree of taps, and a plan view's runs settled (necks, inlets, VAV roles, ids)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+almosttakeoff-model = { workspace = true }
+almosttakeoff-ducts = { workspace = true }
+almosttakeoff-plan = { workspace = true }
+almosttakeoff-planread = { workspace = true }
+regex = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }

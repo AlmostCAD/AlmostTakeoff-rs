@@ -1,0 +1,13 @@
+[package]
+name = "almosttakeoff-takeoff"
+description = "One door to the reader: a drawing set's file read whatever it is (a PDF set, or a DXF drawing plotted first)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+almosttakeoff-fonts = { workspace = true }
+almosttakeoff-dxf = { workspace = true }
+almosttakeoff-setread = { workspace = true }
+almosttakeoff-model = { workspace = true }

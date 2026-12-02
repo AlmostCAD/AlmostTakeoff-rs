@@ -1,0 +1,265 @@
+{
+ "set": "sample-set-noscale",
+ "file": "sample-set-noscale.pdf",
+ "takeoffSchedules": {
+  "vav": [
+   {
+    "tag": "VAV-1",
+    "space_served": "101 OFFICE",
+    "cooling_cfm_max": 1000,
+    "cooling_cfm_min": 400,
+    "inlet_dia_in": 10,
+    "notes": "1-3",
+    "source_sheet": "M-601",
+    "page": 3,
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "VAV-2",
+    "space_served": "103 CONFERENCE",
+    "cooling_cfm_max": 600,
+    "cooling_cfm_min": 250,
+    "inlet_dia_in": 8,
+    "notes": "1-3",
+    "source_sheet": "M-601",
+    "page": 3,
+    "confidence": "confirmed"
+   }
+  ],
+  "rtu": [],
+  "fans": [
+   {
+    "tag": "EF-1",
+    "service": "EXHAUST",
+    "cfm": 250,
+    "esp_in_wg": 0.25,
+    "source_sheet": "M-601",
+    "page": 3,
+    "confidence": "confirmed"
+   }
+  ],
+  "air_devices": [
+   {
+    "symbol": "A",
+    "max_cfm": 190,
+    "service": "SUPPLY",
+    "type": "DIFFUSER",
+    "mfr": "ACME",
+    "model": "SQ-1",
+    "face_in": "24 x 24",
+    "neck_in": "6\" DIA",
+    "source_sheet": "M-601",
+    "page": 3,
+    "confidence": "confirmed"
+   },
+   {
+    "symbol": "B",
+    "max_cfm": 290,
+    "service": "SUPPLY",
+    "type": "DIFFUSER",
+    "mfr": "ACME",
+    "model": "SQ-1",
+    "face_in": "24 x 24",
+    "neck_in": "8\" DIA",
+    "source_sheet": "M-601",
+    "page": 3,
+    "confidence": "confirmed"
+   },
+   {
+    "symbol": "R",
+    "max_cfm": 800,
+    "service": "RETURN",
+    "type": "GRILLE",
+    "mfr": "ACME",
+    "model": "RG-2",
+    "face_in": "24 x 24",
+    "neck_in": "22 x 22",
+    "source_sheet": "M-601",
+    "page": 3,
+    "confidence": "confirmed"
+   }
+  ],
+  "heaters": [],
+  "coils": [],
+  "other": []
+ },
+ "vdRunouts": false,
+ "spec": null,
+ "sheets": [
+  {
+   "n": 1,
+   "number": "M-001",
+   "kind": "legend",
+   "planWhy": "",
+   "turned": 0,
+   "w": 2448,
+   "h": 1584,
+   "frame": {
+    "rotate": 0,
+    "shown": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "userView": [
+     0,
+     0,
+     2448,
+     1584
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "number": "M-101",
+   "kind": "plan",
+   "planWhy": "no drawing title was found on it, and no scale in its title block",
+   "turned": 0,
+   "w": 2448,
+   "h": 1584,
+   "frame": {
+    "rotate": 0,
+    "shown": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "userView": [
+     0,
+     0,
+     2448,
+     1584
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "number": "M-601",
+   "kind": "schedule",
+   "planWhy": "",
+   "turned": 0,
+   "w": 2448,
+   "h": 1584,
+   "frame": {
+    "rotate": 0,
+    "shown": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "userView": [
+     0,
+     0,
+     2448,
+     1584
+    ]
+   }
+  }
+ ],
+ "flags": [
+  "3 sheets had text with no character map: read from the fonts' glyphs."
+ ],
+ "designs": [],
+ "groups": [],
+ "sheetDesigns": [],
+ "forAlmostcad": [],
+ "job": {
+  "job": {
+   "name": "sample-set-noscale",
+   "source_files": [
+    "sample-set-noscale.pdf"
+   ],
+   "created": "",
+   "engine_version": "1.22"
+  },
+  "sheets": [
+   {
+    "id": "M-001",
+    "page": 1,
+    "kind": "legend",
+    "title": "MECHANICAL - LEGEND",
+    "scale": "",
+    "text_gate_score": 0.88,
+    "lanes_used": [
+     "A",
+     "C"
+    ]
+   },
+   {
+    "id": "M-101",
+    "page": 2,
+    "kind": "plan",
+    "title": "NEW MECHANICAL PLAN",
+    "scale": "",
+    "text_gate_score": 0.97,
+    "lanes_used": [
+     "A",
+     "C"
+    ]
+   },
+   {
+    "id": "M-601",
+    "page": 3,
+    "kind": "schedule",
+    "title": "MECHANICAL - SCHEDULES",
+    "scale": "",
+    "text_gate_score": 0.89,
+    "lanes_used": [
+     "A",
+     "C"
+    ]
+   }
+  ],
+  "equipment": [
+   {
+    "tag": "VAV-1",
+    "type": "VAV",
+    "serves": "101 OFFICE",
+    "supply_cfm": 1000,
+    "min_cfm": 400,
+    "inlet_in": 10,
+    "source_sheet": "M-601",
+    "lane": "A",
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "VAV-2",
+    "type": "VAV",
+    "serves": "103 CONFERENCE",
+    "supply_cfm": 600,
+    "min_cfm": 250,
+    "inlet_in": 8,
+    "source_sheet": "M-601",
+    "lane": "A",
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "EF-1",
+    "type": "EF",
+    "serves": "",
+    "supply_cfm": 250,
+    "source_sheet": "M-601",
+    "lane": "A",
+    "confidence": "confirmed"
+   }
+  ],
+  "rooms": [],
+  "terminals": [],
+  "duct_runs": [],
+  "notes": [
+   {
+    "text": "3 sheets had text with no character map: read from the fonts' glyphs."
+   }
+  ]
+ },
+ "csv": "AlmostTakeoff 1.22,sample-set-noscale.pdf\r\n\r\nSHEETS\r\nPage,Sheet,Title,Kind,Text\r\n1,M-001,MECHANICAL - LEGEND,legend,decoded from glyphs\r\n2,M-101,NEW MECHANICAL PLAN,plan,decoded from glyphs\r\n3,M-601,MECHANICAL - SCHEDULES,schedule,decoded from glyphs\r\n\r\nAIR DEVICE SCHEDULE (M-601)\r\nTAG,MAX CFM,SERVICE,TYPE,SIZE (INCHES) / FACE,SIZE (INCHES) / NECK,MANUF,MODEL\r\nA,190,SUPPLY,DIFFUSER,24 x 24,\"6\"\" DIA\",ACME,SQ-1\r\nB,290,SUPPLY,DIFFUSER,24 x 24,\"8\"\" DIA\",ACME,SQ-1\r\nR,800,RETURN,GRILLE,24 x 24,22 x 22,ACME,RG-2\r\n\r\nEXHAUST FAN SCHEDULE (M-601)\r\nTAG,SERVICE,CFM,E.S.P. IN. W.,GR .PM\r\nEF-1,EXHAUST,250,0.25,\"1,200\"\r\n\r\nVAV BOX SCHEDULE (M-601)\r\nTAG,SPACE SERVED,COOLING CFM / MAX,COOLING CFM / MIN,INLET SIZE,NOTES\r\nVAV-1,101 OFFICE,\"1,000\",400,10,1-3\r\nVAV-2,103 CONFERENCE,600,250,8,1-3\r\n\r\nNOTES\r\n3 sheets had text with no character map: read from the fonts' glyphs.\r\n"
+}

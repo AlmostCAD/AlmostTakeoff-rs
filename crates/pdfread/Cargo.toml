@@ -1,0 +1,15 @@
+[package]
+name = "almosttakeoff-pdfread"
+description = "One drawing-set page read as AlmostTakeoff reads it: every glyph with its code, font and place, every line, box and curve with its pen, colour, dash and layer, pictures - in the page's points as the sheet is shown."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+almosttakeoff-model = { workspace = true }
+almosttakeoff-fonts = { workspace = true }
+lopdf = { workspace = true }
+zune-jpeg = { workspace = true }
+hayro-jpeg2000 = { workspace = true }
+serde_json = { workspace = true }

@@ -1,0 +1,21 @@
+{
+ "set": "layered",
+ "engine": "1.22",
+ "airTypes": {},
+ "sheets": [
+  {
+   "n": 1,
+   "number": "",
+   "title": "",
+   "kind": "other",
+   "views": []
+  }
+ ],
+ "legend": [],
+ "plans": [],
+ "layers": [],
+ "keynotes": {},
+ "flags": [
+  "No air device schedule was found: devices are counted by their tags only."
+ ]
+}

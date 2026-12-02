@@ -1,0 +1,23 @@
+[package]
+name = "almosttakeoff-review"
+description = "AlmostTakeoff's review: the rows still to check with why, accept / fix / leave out with undo, AI's part badged and kept to check, saved beside the set; and the almosttakeoff tool's actions on it."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+almosttakeoff-model = { workspace = true }
+almosttakeoff-pipeline = { workspace = true }
+almosttakeoff-exports = { workspace = true }
+almosttakeoff-planread = { workspace = true }
+almosttakeoff-layers = { workspace = true }
+almosttakeoff-schedules = { workspace = true }
+almosttakeoff-takeoff = { workspace = true }
+almosttakeoff-fonts = { workspace = true }
+regex = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+# (the browser's clock on the web, where std's panics)
+web-time = { workspace = true }
+flate2 = "1"

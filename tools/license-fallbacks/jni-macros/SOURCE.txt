@@ -1,0 +1,1 @@
+jni 0.22.4 (https://github.com/jni-rs/jni-rs), which has the same repository's licence files

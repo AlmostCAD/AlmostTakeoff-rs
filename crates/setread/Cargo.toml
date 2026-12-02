@@ -1,0 +1,18 @@
+[package]
+name = "almosttakeoff-setread"
+description = "A drawing set read page by page into the page model (glyphs decoded, words, sheet index) and its schedules, as the JS engine's setread.js and readSet read it (without OCR)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+almosttakeoff-model = { workspace = true }
+almosttakeoff-fonts = { workspace = true }
+almosttakeoff-pdfread = { workspace = true }
+almosttakeoff-dxf = { workspace = true }
+almosttakeoff-words = { workspace = true }
+almosttakeoff-sheets = { workspace = true }
+almosttakeoff-schedules = { workspace = true }
+regex = { workspace = true }
+serde_json = { workspace = true }

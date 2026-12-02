@@ -1,0 +1,1 @@
+the MIT standard text (no published version of ndk ships a licence file; the copyright holders are those of its Cargo.toml authors and repository https://github.com/rust-mobile/ndk)

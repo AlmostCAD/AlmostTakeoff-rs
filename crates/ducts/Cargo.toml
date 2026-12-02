@@ -1,0 +1,15 @@
+[package]
+name = "almosttakeoff-ducts"
+description = "AlmostTakeoff's duct reader: wall pairs, stretches, size labels and leaders, links and runs, VAV boxes, end symbols, what is not duct, dampers and keynotes."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+almosttakeoff-model = { workspace = true }
+almosttakeoff-geom = { workspace = true }
+almosttakeoff-plan = { workspace = true }
+regex = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }

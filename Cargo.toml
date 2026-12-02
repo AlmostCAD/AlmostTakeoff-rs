@@ -1,0 +1,83 @@
+[workspace]
+resolver = "3"
+members = ["crates/*", "apps/*"]
+exclude = ["vendor"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+# (float_roundtrip: every number read back to the bit it was written as - the JS engine's numbers in the fixtures)
+serde_json = { version = "1", features = ["float_roundtrip"] }
+regex = "1"
+unicode-normalization = "0.1"
+lopdf = { version = "0.47", default-features = false }
+zune-jpeg = "0.5"
+hayro-jpeg2000 = { version = "0.3", default-features = false, features = ["std"] }
+encoding_rs = "0.8"
+almosttakeoff-model = { path = "crates/model" }
+almosttakeoff-geom = { path = "crates/geom" }
+almosttakeoff-plan = { path = "crates/plan" }
+almosttakeoff-ducts = { path = "crates/ducts" }
+almosttakeoff-planread = { path = "crates/planread" }
+almosttakeoff-systems = { path = "crates/systems" }
+almosttakeoff-layers = { path = "crates/layers" }
+almosttakeoff-fonts = { path = "crates/fonts" }
+almosttakeoff-pdfread = { path = "crates/pdfread" }
+almosttakeoff-words = { path = "crates/words" }
+almosttakeoff-sheets = { path = "crates/sheets" }
+almosttakeoff-schedules = { path = "crates/schedules" }
+almosttakeoff-setread = { path = "crates/setread" }
+almosttakeoff-dxf = { path = "crates/dxf" }
+almosttakeoff-pipeline = { path = "crates/pipeline" }
+almosttakeoff-exports = { path = "crates/exports" }
+almosttakeoff-takeoff = { path = "crates/takeoff" }
+almosttakeoff-ui = { path = "crates/ui" }
+almosttakeoff-review = { path = "crates/review" }
+almosttakeoff-modelread = { path = "crates/modelread" }
+# The window: the craft framework (storytold/craft-libs, MIT OR Apache-2.0) through its facade, on its egui revision.
+craft = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "0a6e42b80bfd586aee6ee1144aa98cf1ea37a844", default-features = false }
+egui = "0.37"
+eframe = { version = "0.37", default-features = false }
+egui_kittest = "0.37"
+# Sheets drawn to pixels (MIT OR Apache-2.0), at the framework's revision ([patch] below).
+hayro = "0.7.1"
+# The Open dialog (MIT).
+rfd = "0.17"
+# Clocks that work in the browser too (MIT OR Apache-2.0).
+web-time = "1.1"
+
+# The framework's revisions of the crates it patches (as the AlmostPDF fork pins them): one egui, one hayro.
+[patch.crates-io]
+hayro = { git = "https://github.com/storytold/craft-libs", rev = "0a6e42b80bfd586aee6ee1144aa98cf1ea37a844" }
+hayro-interpret = { git = "https://github.com/storytold/craft-libs", rev = "0a6e42b80bfd586aee6ee1144aa98cf1ea37a844" }
+hayro-syntax = { git = "https://github.com/storytold/craft-libs", rev = "0a6e42b80bfd586aee6ee1144aa98cf1ea37a844" }
+hayro-jbig2 = { git = "https://github.com/storytold/craft-libs", rev = "0a6e42b80bfd586aee6ee1144aa98cf1ea37a844" }
+hayro-cmap = { git = "https://github.com/storytold/craft-libs", rev = "0a6e42b80bfd586aee6ee1144aa98cf1ea37a844" }
+hayro-postscript = { git = "https://github.com/storytold/craft-libs", rev = "0a6e42b80bfd586aee6ee1144aa98cf1ea37a844" }
+vello_common = { git = "https://github.com/storytold/craft-libs", rev = "0a6e42b80bfd586aee6ee1144aa98cf1ea37a844" }
+vello_cpu = { git = "https://github.com/storytold/craft-libs", rev = "0a6e42b80bfd586aee6ee1144aa98cf1ea37a844" }
+linesweeper = { git = "https://github.com/storytold/craft-libs", rev = "0a6e42b80bfd586aee6ee1144aa98cf1ea37a844" }
+ecolor = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+emath = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+epaint = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+epaint_default_fonts = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+egui = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+egui-winit = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+egui-wgpu = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+egui_glow = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+egui_kittest = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+eframe = { git = "https://github.com/storytold/egui.git", rev = "f5025284445ea19c35f746d96fc0b75468b3f560" }
+winit = { git = "https://github.com/storytold/winit.git", rev = "a517b3846ee8457d84ee4975110bfda6797c44dc" }
+
+# Our own display names for two built-in themes (vendor/craft-theme/NOTICE.md).
+[patch."https://github.com/storytold/craft-libs"]
+craft-theme = { path = "vendor/craft-theme" }
+
+# Dependencies carry no debug info (the framework's would fill gigabytes); our own crates keep line tables.
+[profile.dev.package."*"]
+debug = false

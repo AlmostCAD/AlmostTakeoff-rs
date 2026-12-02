@@ -1,0 +1,12 @@
+[package]
+name = "almosttakeoff-words"
+description = "Glyphs into words and lines along their own baselines, the page's text layer judged (broken fonts, sheets drawn turned), and JavaScript's sort order."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+almosttakeoff-model = { workspace = true }
+almosttakeoff-fonts = { workspace = true }
+regex = { workspace = true }

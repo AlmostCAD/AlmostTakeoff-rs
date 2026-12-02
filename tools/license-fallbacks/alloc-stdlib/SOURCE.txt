@@ -1,0 +1,1 @@
+alloc-no-stdlib 2.0.4 (https://github.com/dropbox/rust-alloc-no-stdlib), which has the same repository's licence files

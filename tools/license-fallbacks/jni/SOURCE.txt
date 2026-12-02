@@ -1,0 +1,1 @@
+jni 0.21.1 as published on crates.io (version 0.22.4 ships no licence file)

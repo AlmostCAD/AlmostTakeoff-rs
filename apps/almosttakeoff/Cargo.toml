@@ -1,0 +1,13 @@
+[package]
+name = "almosttakeoff"
+description = "AlmostTakeoff: reads HVAC drawing sets (PDF or DXF) into their sheets, schedules and duct runs, for checking."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+almosttakeoff-ui = { workspace = true }
+craft = { workspace = true, features = ["ui", "window"] }
+eframe = { workspace = true, features = ["default_fonts", "glow", "accesskit", "x11", "wayland"] }
+rfd = { workspace = true }

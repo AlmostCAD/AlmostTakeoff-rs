@@ -1,0 +1,1168 @@
+{
+ "set": "rules-sched",
+ "engine": "1.22",
+ "airTypes": {
+  "S1": {
+   "service": "SA",
+   "type": "LOUVERED",
+   "faceIn": {
+    "w": 24,
+    "d": 24
+   },
+   "neckIn": 8,
+   "neck": {
+    "shape": "round",
+    "w": 8,
+    "d": 8
+   },
+   "maxCfm": 150,
+   "mfr": "",
+   "model": "",
+   "schedule": "M-601"
+  },
+  "S2": {
+   "service": "SA",
+   "type": "LOUVERED",
+   "faceIn": {
+    "w": 24,
+    "d": 24
+   },
+   "neckIn": 10,
+   "neck": {
+    "shape": "round",
+    "w": 10,
+    "d": 10
+   },
+   "maxCfm": 250,
+   "mfr": "",
+   "model": "",
+   "schedule": "M-601"
+  },
+  "R1": {
+   "service": "RA",
+   "type": "PERFORATED",
+   "faceIn": {
+    "w": 24,
+    "d": 24
+   },
+   "neckIn": null,
+   "neck": {
+    "shape": "rect",
+    "w": 22,
+    "d": 22
+   },
+   "maxCfm": 400,
+   "mfr": "",
+   "model": "",
+   "schedule": "M-601"
+  },
+  "R2": {
+   "service": "RA",
+   "type": "EGG CRATE",
+   "faceIn": {
+    "w": 24,
+    "d": 12
+   },
+   "neckIn": null,
+   "neck": {
+    "shape": "rect",
+    "w": 22,
+    "d": 10
+   },
+   "maxCfm": 600,
+   "mfr": "",
+   "model": "",
+   "schedule": "M-601"
+  },
+  "E1": {
+   "service": "EA",
+   "type": "GRILLE",
+   "faceIn": {
+    "w": 12,
+    "d": 8
+   },
+   "neckIn": null,
+   "neck": {
+    "shape": "rect",
+    "w": 10,
+    "d": 6
+   },
+   "maxCfm": 100,
+   "mfr": "",
+   "model": "",
+   "schedule": "M-601"
+  }
+ },
+ "sheets": [
+  {
+   "n": 1,
+   "number": "M-601",
+   "title": "MECHANICAL - SCHEDULES",
+   "kind": "schedule",
+   "views": []
+  },
+  {
+   "n": 2,
+   "number": "M-102",
+   "title": "MECHANICAL PLAN - SECOND FLOOR",
+   "kind": "plan",
+   "views": [
+    {
+     "title": "MECHANICAL DUCTWORK PLAN - LEVEL 2",
+     "scale": "1/4\" = 1'-0\"",
+     "ptPerFt": 18
+    }
+   ]
+  }
+ ],
+ "legend": [],
+ "plans": [
+  {
+   "page": 2,
+   "sheet": "M-102",
+   "sheetTitle": "MECHANICAL PLAN - SECOND FLOOR",
+   "view": {
+    "title": "MECHANICAL DUCTWORK PLAN - LEVEL 2",
+    "mark": "2",
+    "scale": "1/4\" = 1'-0\""
+   },
+   "region": [
+    0,
+    149.339,
+    1130,
+    1554
+   ],
+   "ptPerFt": 18,
+   "rooms": [],
+   "devices": [],
+   "tags": [],
+   "vavs": [],
+   "flags": [],
+   "stretches": [
+    {
+     "id": "s1",
+     "theta": 0,
+     "rho": 900,
+     "u0": 400,
+     "u1": 1100,
+     "dir": [
+      1,
+      0
+     ],
+     "nrm": [
+      0,
+      1
+     ],
+     "dPt": 42,
+     "wIn": 28,
+     "a": [
+      400,
+      900
+     ],
+     "b": [
+      1100,
+      900
+     ],
+     "bands": [
+      {
+       "theta": 0,
+       "rho": 900,
+       "u0": 400,
+       "u1": 1100,
+       "d": 42,
+       "dir": [
+        1,
+        0
+       ],
+       "nrm": [
+        0,
+        1
+       ],
+       "a": [
+        400,
+        900
+       ],
+       "b": [
+        1100,
+        900
+       ],
+       "faces": [
+        {
+         "theta": 0,
+         "rho": 879,
+         "u0": 400,
+         "u1": 1100,
+         "n": 1,
+         "dir": [
+          1,
+          0
+         ],
+         "nrm": [
+          0,
+          1
+         ],
+         "len": 700
+        },
+        {
+         "theta": 0,
+         "rho": 921,
+         "u0": 400,
+         "u1": 1100,
+         "n": 1,
+         "dir": [
+          1,
+          0
+         ],
+         "nrm": [
+          0,
+          1
+         ],
+         "len": 700
+        }
+       ],
+       "off": 0,
+       "fit": 0,
+       "rungWalls": [
+        {
+         "theta": 1.5707963267948966,
+         "rho": -399.9999999999999,
+         "u0": 879,
+         "u1": 921,
+         "n": 1,
+         "dir": [
+          6.123233995736766e-17,
+          1
+         ],
+         "nrm": [
+          -1,
+          6.123233995736766e-17
+         ],
+         "len": 42
+        }
+       ],
+       "rungs": 1
+      }
+     ],
+     "size": {
+      "shape": "rect",
+      "w": 28,
+      "d": 14
+     },
+     "label": "28\"x14\" SA",
+     "sys": "SA",
+     "flags": [],
+     "li": 0,
+     "sysFrom": "label",
+     "sizeFrom": "label"
+    },
+    {
+     "id": "s2",
+     "theta": 1.5707963267948966,
+     "rho": -1000,
+     "u0": 921.0000000000001,
+     "u1": 1150,
+     "dir": [
+      6.123233995736766e-17,
+      1
+     ],
+     "nrm": [
+      -1,
+      6.123233995736766e-17
+     ],
+     "dPt": 24,
+     "wIn": 16,
+     "a": [
+      1000,
+      921
+     ],
+     "b": [
+      1000.0000000000001,
+      1150
+     ],
+     "bands": [
+      {
+       "theta": 1.5707963267948966,
+       "rho": -1000,
+       "u0": 921.0000000000001,
+       "u1": 1150,
+       "d": 24,
+       "dir": [
+        6.123233995736766e-17,
+        1
+       ],
+       "nrm": [
+        -1,
+        6.123233995736766e-17
+       ],
+       "a": [
+        1000,
+        921
+       ],
+       "b": [
+        1000.0000000000001,
+        1150
+       ],
+       "faces": [
+        {
+         "theta": 1.5707963267948966,
+         "rho": -1012,
+         "u0": 921.0000000000001,
+         "u1": 1150,
+         "n": 1,
+         "dir": [
+          6.123233995736766e-17,
+          1
+         ],
+         "nrm": [
+          -1,
+          6.123233995736766e-17
+         ],
+         "len": 228.9999999999999
+        },
+        {
+         "theta": 1.5707963267948966,
+         "rho": -988,
+         "u0": 921.0000000000001,
+         "u1": 1150,
+         "n": 1,
+         "dir": [
+          6.123233995736766e-17,
+          1
+         ],
+         "nrm": [
+          -1,
+          6.123233995736766e-17
+         ],
+         "len": 228.9999999999999
+        }
+       ],
+       "off": 0,
+       "fit": 0,
+       "rungWalls": [],
+       "rungs": 0
+      }
+     ],
+     "size": null,
+     "label": null,
+     "sys": "SA",
+     "flags": []
+    }
+   ],
+   "links": [
+    {
+     "kind": "tap",
+     "from": {
+      "s": 1,
+      "w": "a",
+      "p": [
+       1000,
+       921
+      ],
+      "out": [
+       -6.123233995736766e-17,
+       -1
+      ],
+      "d": 24
+     },
+     "to": null,
+     "stretch": 0,
+     "at": [
+      1000,
+      900
+     ],
+     "cost": 8
+    },
+    {
+     "kind": "cap",
+     "from": {
+      "s": 0,
+      "w": "a",
+      "p": [
+       400,
+       900
+      ],
+      "out": [
+       -1,
+       0
+      ],
+      "d": 42
+     },
+     "to": null,
+     "at": [
+      400,
+      900
+     ]
+    },
+    {
+     "kind": "open",
+     "from": {
+      "s": 0,
+      "w": "b",
+      "p": [
+       1100,
+       900
+      ],
+      "out": [
+       1,
+       0
+      ],
+      "d": 42
+     },
+     "to": null,
+     "at": [
+      1100,
+      900
+     ]
+    },
+    {
+     "kind": "open",
+     "from": {
+      "s": 1,
+      "w": "b",
+      "p": [
+       1000.0000000000001,
+       1150
+      ],
+      "out": [
+       6.123233995736766e-17,
+       1
+      ],
+      "d": 24
+     },
+     "to": null,
+     "at": [
+      1000.0000000000001,
+      1150
+     ]
+    }
+   ],
+   "runs": [
+    {
+     "stretches": [
+      0
+     ],
+     "parts": [
+      [
+       0
+      ]
+     ],
+     "pts": [
+      [
+       1100,
+       900
+      ],
+      [
+       400,
+       900
+      ]
+     ],
+     "sizes": [
+      {
+       "shape": "rect",
+       "w": 28,
+       "d": 14
+      }
+     ],
+     "start": {
+      "kind": "open",
+      "from": {
+       "s": 0,
+       "w": "b",
+       "p": [
+        1100,
+        900
+       ],
+       "out": [
+        1,
+        0
+       ],
+       "d": 42
+      },
+      "to": null,
+      "at": [
+       1100,
+       900
+      ]
+     },
+     "end": {
+      "kind": "cap",
+      "from": {
+       "s": 0,
+       "w": "a",
+       "p": [
+        400,
+        900
+       ],
+       "out": [
+        -1,
+        0
+       ],
+       "d": 42
+      },
+      "to": null,
+      "at": [
+       400,
+       900
+      ]
+     },
+     "fittings": [],
+     "trimmed": []
+    },
+    {
+     "stretches": [
+      1
+     ],
+     "parts": [
+      [
+       1
+      ]
+     ],
+     "pts": [
+      [
+       1000,
+       900
+      ],
+      [
+       1000.0000000000001,
+       1150
+      ]
+     ],
+     "sizes": [
+      null
+     ],
+     "start": {
+      "kind": "tap",
+      "from": {
+       "s": 1,
+       "w": "a",
+       "p": [
+        1000,
+        921
+       ],
+       "out": [
+        -6.123233995736766e-17,
+        -1
+       ],
+       "d": 24
+      },
+      "to": null,
+      "stretch": 0,
+      "at": [
+       1000,
+       900
+      ],
+      "cost": 8
+     },
+     "end": {
+      "kind": "open",
+      "from": {
+       "s": 1,
+       "w": "b",
+       "p": [
+        1000.0000000000001,
+        1150
+       ],
+       "out": [
+        6.123233995736766e-17,
+        1
+       ],
+       "d": 24
+      },
+      "to": null,
+      "at": [
+       1000.0000000000001,
+       1150
+      ]
+     },
+     "fittings": [],
+     "trimmed": []
+    }
+   ],
+   "labels": [
+    {
+     "text": "28\"x14\" SA",
+     "x": 631.5374999999999,
+     "y": 929.3125,
+     "ang": 0,
+     "size": 12.5,
+     "box": [
+      600,
+      923.375,
+      663.0749999999999,
+      935.25
+     ],
+     "at": null
+    }
+   ],
+   "ductWidth": 1.2,
+   "vavPlaces": [],
+   "equipment": [],
+   "unitBoxes": [],
+   "unitShapes": [],
+   "notDuct": [],
+   "louvers": [
+    {
+     "at": [
+      1000,
+      1158
+     ],
+     "led": true,
+     "sys": "OA",
+     "relief": false,
+     "text": "48\"X24\" LOUVER"
+    }
+   ],
+   "marks": [],
+   "keyed": [],
+   "symbols": [],
+   "frame": {
+    "rotate": 0,
+    "shown": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "userView": [
+     0,
+     0,
+     2448,
+     1584
+    ]
+   },
+   "settled": [
+    {
+     "i": 0,
+     "id": "SA-1",
+     "sys": "SA",
+     "sysWhy": "label",
+     "mainHow": null,
+     "sysStrong": "SA",
+     "sysMain": null,
+     "sysFlags": [],
+     "crossSys": false,
+     "neckOf": null,
+     "inletOf": null,
+     "outlineOf": null,
+     "hotDeck": false,
+     "vavRole": null,
+     "lenFt": 38.888888888888886,
+     "unsized": false,
+     "fragment": false,
+     "sizes": [
+      {
+       "shape": "rect",
+       "w": 28,
+       "d": 14
+      }
+     ],
+     "start": "open",
+     "end": "cap",
+     "parent": null,
+     "flip": false
+    },
+    {
+     "i": 1,
+     "id": "SA-2",
+     "sys": "SA",
+     "sysWhy": "main",
+     "mainHow": "label",
+     "sysStrong": "SA",
+     "sysMain": 0,
+     "sysFlags": [],
+     "crossSys": false,
+     "neckOf": null,
+     "inletOf": null,
+     "outlineOf": null,
+     "hotDeck": false,
+     "vavRole": null,
+     "lenFt": 13.88888888888889,
+     "unsized": true,
+     "fragment": false,
+     "sizes": [
+      {
+       "shape": "rect",
+       "w": 16,
+       "d": 16
+      }
+     ],
+     "start": "tap",
+     "end": "open",
+     "parent": 0,
+     "flip": false
+    }
+   ]
+  }
+ ],
+ "layers": [
+  {
+   "page": 2,
+   "ids": [
+    "other",
+    "duct",
+    "duct.SA",
+    "duct.RA",
+    "duct.EA",
+    "duct.TA",
+    "duct.OA",
+    "duct.unread",
+    "device",
+    "equip",
+    "equip.vav",
+    "equip.unit",
+    "tag",
+    "tag.size",
+    "tag.device",
+    "tag.room",
+    "tag.keynote",
+    "tag.mark",
+    "tag.equip",
+    "tag.leader",
+    "text",
+    "text.title",
+    "text.dim",
+    "text.note",
+    "text.table",
+    "dim",
+    "grid",
+    "grid.line",
+    "grid.bubble",
+    "arch",
+    "arch.wall",
+    "arch.door",
+    "arch.window",
+    "arch.fixture",
+    "arch.hidden",
+    "arch.other",
+    "hatch",
+    "hatch.fill",
+    "hatch.mask",
+    "hatch.pattern",
+    "sheet",
+    "sheet.border",
+    "sheet.titleblock",
+    "sheet.table",
+    "sheet.legend",
+    "symbol",
+    "pipe",
+    "hidden",
+    "heavy",
+    "image"
+   ],
+   "paths": [
+    41,
+    42,
+    2,
+    2,
+    2,
+    30,
+    30,
+    2,
+    2,
+    2,
+    46,
+    7,
+    7,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42
+   ],
+   "words": [
+    42,
+    42,
+    42,
+    23,
+    23,
+    42,
+    42,
+    13,
+    13,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    23,
+    23,
+    23,
+    23,
+    23,
+    42,
+    42,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    22,
+    23,
+    22,
+    42,
+    42
+   ],
+   "glyphs": [
+    42,
+    42,
+    42,
+    42,
+    42,
+    23,
+    42,
+    42,
+    42,
+    42,
+    23,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    23,
+    42,
+    42,
+    42,
+    42,
+    23,
+    42,
+    23,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    23,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    22,
+    22,
+    22,
+    22,
+    23,
+    23,
+    23,
+    22,
+    22,
+    22,
+    22,
+    22,
+    13,
+    13,
+    13,
+    13,
+    13,
+    13,
+    13,
+    23,
+    13,
+    13,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    23,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    23,
+    42,
+    42,
+    42,
+    42,
+    42,
+    23,
+    42,
+    42
+   ],
+   "classes": [
+    {
+     "id": "other",
+     "label": "Unclassified",
+     "parent": null,
+     "n": 0
+    },
+    {
+     "id": "duct",
+     "label": "Ductwork",
+     "parent": null,
+     "n": 8
+    },
+    {
+     "id": "duct.SA",
+     "label": "Supply",
+     "parent": "duct",
+     "n": 6
+    },
+    {
+     "id": "duct.unread",
+     "label": "Not read as a run",
+     "parent": "duct",
+     "n": 2
+    },
+    {
+     "id": "device",
+     "label": "Air devices",
+     "parent": null,
+     "n": 0
+    },
+    {
+     "id": "equip",
+     "label": "Equipment",
+     "parent": null,
+     "n": 0
+    },
+    {
+     "id": "tag",
+     "label": "Tags and labels",
+     "parent": null,
+     "n": 2
+    },
+    {
+     "id": "tag.size",
+     "label": "Duct sizes",
+     "parent": "tag",
+     "n": 2
+    },
+    {
+     "id": "text",
+     "label": "Text",
+     "parent": null,
+     "n": 17
+    },
+    {
+     "id": "text.dim",
+     "label": "Dimension text",
+     "parent": "text",
+     "n": 2
+    },
+    {
+     "id": "text.note",
+     "label": "Notes",
+     "parent": "text",
+     "n": 15
+    },
+    {
+     "id": "dim",
+     "label": "Dimensions",
+     "parent": null,
+     "n": 0
+    },
+    {
+     "id": "grid",
+     "label": "Grids",
+     "parent": null,
+     "n": 0
+    },
+    {
+     "id": "arch",
+     "label": "Architecture",
+     "parent": null,
+     "n": 2
+    },
+    {
+     "id": "arch.wall",
+     "label": "Walls",
+     "parent": "arch",
+     "n": 2
+    },
+    {
+     "id": "hatch",
+     "label": "Hatches and fills",
+     "parent": null,
+     "n": 0
+    },
+    {
+     "id": "sheet",
+     "label": "Sheet",
+     "parent": null,
+     "n": 34
+    },
+    {
+     "id": "sheet.border",
+     "label": "Border",
+     "parent": "sheet",
+     "n": 1
+    },
+    {
+     "id": "sheet.titleblock",
+     "label": "Title block",
+     "parent": "sheet",
+     "n": 33
+    },
+    {
+     "id": "symbol",
+     "label": "Symbols",
+     "parent": null,
+     "n": 0
+    },
+    {
+     "id": "pipe",
+     "label": "Piping and other lines",
+     "parent": null,
+     "n": 1
+    },
+    {
+     "id": "hidden",
+     "label": "Dashed lines",
+     "parent": null,
+     "n": 0
+    },
+    {
+     "id": "heavy",
+     "label": "Heavy lines",
+     "parent": null,
+     "n": 0
+    },
+    {
+     "id": "image",
+     "label": "Pictures",
+     "parent": null,
+     "n": 0
+    }
+   ],
+   "tier": {
+    "ocg": 0,
+    "engine": 44,
+    "style": 20,
+    "other": 0
+   }
+  }
+ ],
+ "keynotes": {
+  "2": {}
+ },
+ "flags": []
+}

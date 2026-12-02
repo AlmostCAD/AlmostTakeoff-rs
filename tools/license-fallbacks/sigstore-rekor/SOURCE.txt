@@ -1,0 +1,1 @@
+the Apache-2.0 standard text (no published version of sigstore-rekor ships a licence file; the copyright holders are those of its Cargo.toml authors and repository https://github.com/prefix-dev/sigstore-rust)

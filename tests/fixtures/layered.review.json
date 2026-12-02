@@ -1,0 +1,16 @@
+{
+ "set": "layered",
+ "sheets": [
+  {
+   "n": 1,
+   "number": "p. 1",
+   "kindWord": "Other",
+   "read": false,
+   "chars": {
+    "read": 0,
+    "total": 0
+   }
+  }
+ ],
+ "lists": []
+}

@@ -1,0 +1,11 @@
+# Build with: trunk build --release   (from apps/almosttakeoff-web). The site lands in dist/ beside this file, with
+# relative URLs, for the hub's AlmostTakeoff (Preview) to carry in its iframe (index.html?host=parent&control).
+[build]
+target = "index.html"
+dist = "dist"
+public_url = "./"
+filehash = true
+
+[serve]
+addresses = ["127.0.0.1"]
+port = 8767

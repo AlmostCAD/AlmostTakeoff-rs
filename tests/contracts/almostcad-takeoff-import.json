@@ -1,0 +1,15 @@
+{
+ "about": "What the new AlmostCAD's takeoff.import reads (almostcad-rs main 3768157, crates/engine/src/commands.rs takeoff_import): a copy kept here so AlmostTakeoff's send is tested against it without depending on that program. Change it when the importer changes.",
+ "designs_from": ["forJdcad", "designs", "sheetDesigns"],
+ "single_design_when": "the file has a runs array of its own",
+ "design": { "sheet.name": "text: names each run as '<sheet> <id>' when the file holds several designs", "runs": "array" },
+ "run": {
+  "id": "text (default 'run')",
+  "pts": "two or more [x, y] points in feet",
+  "sizes": "one size per segment (pts minus one; the last stands for any missing), each [w, d] or [dia] in inches, numbers only; a run is all round or all rectangular",
+  "zs": "heights in feet per segment (optional: none puts the duct in the ceiling space)",
+  "start.k / end.k": "'tap' makes a tap at that end, trimmed back to the side of the run named by start.on / end.on",
+  "sys": "the system (default SA)"
+ },
+ "not_read": ["terminals", "runouts", "collars", "vavs", "rooms", "units", "acc", "sheet placement"]
+}

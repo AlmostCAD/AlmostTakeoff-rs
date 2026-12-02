@@ -1,0 +1,22 @@
+[package]
+name = "almosttakeoff-layers"
+description = "AlmostTakeoff's sheet layers: every line, fill and word of a plan sheet given a class (duct by system, devices, tags, grids, walls...)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+almosttakeoff-model = { workspace = true }
+almosttakeoff-geom = { workspace = true }
+almosttakeoff-plan = { workspace = true }
+almosttakeoff-ducts = { workspace = true }
+almosttakeoff-planread = { workspace = true }
+almosttakeoff-systems = { workspace = true }
+regex = { workspace = true }
+serde_json = { workspace = true }
+
+[dev-dependencies]
+serde = { workspace = true }
+almosttakeoff-pipeline = { workspace = true }
+almosttakeoff-exports = { workspace = true }

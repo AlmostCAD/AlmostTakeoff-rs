@@ -1,0 +1,1 @@
+the BSD-2-Clause standard text (no published version of libwayshot-xcap ships a licence file; the copyright holders are those of its Cargo.toml authors and repository https://github.com/nashaofu/wayshot)

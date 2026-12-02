@@ -1,0 +1,26 @@
+[package]
+name = "almosttakeoff-web"
+description = "AlmostTakeoff in the browser (wasm32; build with `trunk build --release` in this directory), for the AlmostCAD hub's AlmostTakeoff (Preview)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+almosttakeoff-ui = { workspace = true }
+# (the pictures OCR asks the host to read)
+almosttakeoff-pipeline = { workspace = true }
+craft = { workspace = true, features = ["ui", "window"] }
+eframe = { workspace = true, features = ["default_fonts", "glow", "accesskit"] }
+serde_json = { workspace = true }
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+# The page command API (window.<app>) and the host messages (<app>:ready / open / dirty) of every Craft web build.
+craft-web-api = { git = "https://github.com/storytold/craft-libs", rev = "0a6e42b80bfd586aee6ee1144aa98cf1ea37a844", version = "0.1.0" }
+craft-web-host = { git = "https://github.com/storytold/craft-libs", rev = "0a6e42b80bfd586aee6ee1144aa98cf1ea37a844", version = "0.1.0" }
+wasm-bindgen = "0.2"
+wasm-bindgen-futures = "0.4"
+web-sys = { version = "0.3", features = ["Window", "Document", "Element", "HtmlCanvasElement", "Location", "UrlSearchParams"] }
+js-sys = "0.3"
+# The browser's random numbers for the hash maps' seeds (getrandom has no source on wasm32 without it).
+getrandom = { version = "0.4", features = ["wasm_js"] }

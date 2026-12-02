@@ -1,0 +1,4 @@
+# WebAssembly SIMD for the web build (apps/almosttakeoff-web): the page drawing's vello_cpu runs its SIMD layer only
+# when compiled in (its scalar fallback draws a sheet about twice as slowly). Every current browser has it.
+[target.wasm32-unknown-unknown]
+rustflags = ["-C", "target-feature=+simd128"]

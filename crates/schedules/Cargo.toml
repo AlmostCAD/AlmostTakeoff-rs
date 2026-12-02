@@ -1,0 +1,16 @@
+[package]
+name = "almosttakeoff-schedules"
+description = "Ruled tables read from their ruling lines into cells, and equipment schedules read from them: typed columns, merged cells, stacked headers, sections under one head."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+almosttakeoff-model = { workspace = true }
+almosttakeoff-words = { workspace = true }
+regex = { workspace = true }
+serde_json = { workspace = true }
+
+[dev-dependencies]
+serde = { workspace = true }

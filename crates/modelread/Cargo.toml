@@ -1,0 +1,11 @@
+[package]
+name = "almosttakeoff-modelread"
+description = "Building models into the takeoff (ifc.js, rvtduct.js, ifcTakeoff.js): an IFC file, or a Revit file the hub's reader wrote as IFC, read into its levels, systems, duct, air devices, boxes, units and rooms, and each level put together into the design takeoff AlmostCAD TAKEOFF builds."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+regex = { workspace = true }
+serde_json = { workspace = true }

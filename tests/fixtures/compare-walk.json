@@ -1,0 +1,915 @@
+{
+ "note": "made by tools/compare-walk.mjs: the classic compareSets, changesList and changesCsv on made-up sets",
+ "root": "jdcad-c129",
+ "pairs": [
+  {
+   "before": "sample-set",
+   "after": "sample-set-rev",
+   "changes": [
+    {
+     "id": "c1",
+     "group": "sheet",
+     "kind": "changed",
+     "sheet": "M-101",
+     "page": 2,
+     "old": false,
+     "view": "",
+     "what": "M-101's title: HVAC - FLOOR PLAN → HVAC - FLOOR PLAN - ADDENDUM 1",
+     "box": null
+    },
+    {
+     "id": "c2",
+     "group": "schedule",
+     "kind": "changed",
+     "sheet": "M-601",
+     "page": 3,
+     "old": false,
+     "view": "",
+     "what": "VAV-1 (VAV BOX SCHEDULE): COOLING CFM MAX 1,000 → 1,100",
+     "box": [
+      200,
+      1018,
+      670,
+      1150
+     ]
+    },
+    {
+     "id": "c3",
+     "group": "schedule",
+     "kind": "added",
+     "sheet": "M-601",
+     "page": 3,
+     "old": false,
+     "view": "",
+     "what": "VAV-3 is new on the VAV BOX SCHEDULE",
+     "box": [
+      200,
+      1018,
+      670,
+      1150
+     ]
+    },
+    {
+     "id": "c4",
+     "group": "run",
+     "kind": "resized",
+     "sheet": "M-101",
+     "page": 2,
+     "old": false,
+     "view": "HVAC - FLOOR PLAN",
+     "what": "SA-4: 10×8 → 12×8",
+     "box": [
+      994,
+      794,
+      1006,
+      965
+     ]
+    },
+    {
+     "id": "c5",
+     "group": "run",
+     "kind": "added",
+     "sheet": "M-101",
+     "page": 2,
+     "old": false,
+     "view": "HVAC - FLOOR PLAN",
+     "what": "SA-5 (Supply, 10×8, 17'-8\") is new",
+     "box": [
+      794,
+      794,
+      806,
+      965
+     ]
+    },
+    {
+     "id": "c6",
+     "group": "device",
+     "kind": "removed",
+     "sheet": "M-101",
+     "page": 2,
+     "old": false,
+     "view": "HVAC - FLOOR PLAN",
+     "what": "R-1 (type R) is gone",
+     "box": [
+      788,
+      708,
+      812,
+      732
+     ]
+    },
+    {
+     "id": "c7",
+     "group": "device",
+     "kind": "added",
+     "sheet": "M-101",
+     "page": 2,
+     "old": false,
+     "view": "HVAC - FLOOR PLAN",
+     "what": "A-2 (type A) is new",
+     "box": [
+      788,
+      947,
+      812,
+      971
+     ]
+    }
+   ],
+   "counts": {
+    "added": 3,
+    "removed": 1,
+    "resized": 1,
+    "changed": 2,
+    "moved": 0
+   },
+   "list": {
+    "title": "CHANGES SINCE SAMPLE-SET.PDF",
+    "sheets": [
+     "M-101",
+     "M-601"
+    ],
+    "page": 2,
+    "rows": [
+     {
+      "id": "chg:81tfjl",
+      "label": "Changed: Sheet",
+      "page": 2,
+      "sheet": "M-101",
+      "box": null,
+      "cells": {
+       "kind": "Changed",
+       "group": "Sheet",
+       "sheet": "M-101",
+       "what": "M-101's title: HVAC - FLOOR PLAN → HVAC - FLOOR PLAN - ADDENDUM 1"
+      },
+      "where": "M-101"
+     },
+     {
+      "id": "chg:1jcopvf",
+      "label": "Changed: Schedule",
+      "page": 3,
+      "sheet": "M-601",
+      "box": [
+       200,
+       1018,
+       670,
+       1150
+      ],
+      "cells": {
+       "kind": "Changed",
+       "group": "Schedule",
+       "sheet": "M-601",
+       "what": "VAV-1 (VAV BOX SCHEDULE): COOLING CFM MAX 1,000 → 1,100"
+      },
+      "where": "M-601"
+     },
+     {
+      "id": "chg:5hnww",
+      "label": "New: Schedule",
+      "page": 3,
+      "sheet": "M-601",
+      "box": [
+       200,
+       1018,
+       670,
+       1150
+      ],
+      "cells": {
+       "kind": "New",
+       "group": "Schedule",
+       "sheet": "M-601",
+       "what": "VAV-3 is new on the VAV BOX SCHEDULE"
+      },
+      "where": "M-601"
+     },
+     {
+      "id": "chg:px6z1q",
+      "label": "Resized: Duct line",
+      "page": 2,
+      "sheet": "M-101",
+      "box": [
+       994,
+       794,
+       1006,
+       965
+      ],
+      "cells": {
+       "kind": "Resized",
+       "group": "Duct line",
+       "sheet": "M-101",
+       "what": "SA-4: 10×8 → 12×8"
+      },
+      "where": "M-101 HVAC - FLOOR PLAN"
+     },
+     {
+      "id": "chg:w8eqlf",
+      "label": "New: Duct line",
+      "page": 2,
+      "sheet": "M-101",
+      "box": [
+       794,
+       794,
+       806,
+       965
+      ],
+      "cells": {
+       "kind": "New",
+       "group": "Duct line",
+       "sheet": "M-101",
+       "what": "SA-5 (Supply, 10×8, 17'-8\") is new"
+      },
+      "where": "M-101 HVAC - FLOOR PLAN"
+     },
+     {
+      "id": "chg:113bxxc",
+      "label": "Gone: Air device",
+      "page": 2,
+      "sheet": "M-101",
+      "box": [
+       788,
+       708,
+       812,
+       732
+      ],
+      "cells": {
+       "kind": "Gone",
+       "group": "Air device",
+       "sheet": "M-101",
+       "what": "R-1 (type R) is gone"
+      },
+      "where": "M-101 HVAC - FLOOR PLAN"
+     },
+     {
+      "id": "chg:175kzq6",
+      "label": "New: Air device",
+      "page": 2,
+      "sheet": "M-101",
+      "box": [
+       788,
+       947,
+       812,
+       971
+      ],
+      "cells": {
+       "kind": "New",
+       "group": "Air device",
+       "sheet": "M-101",
+       "what": "A-2 (type A) is new"
+      },
+      "where": "M-101 HVAC - FLOOR PLAN"
+     }
+    ]
+   },
+   "csv": "Change,What,Sheet,View,Details\r\nChanged,Sheet,M-101,,M-101's title: HVAC - FLOOR PLAN → HVAC - FLOOR PLAN - ADDENDUM 1\r\nChanged,Schedule,M-601,,\"VAV-1 (VAV BOX SCHEDULE): COOLING CFM MAX 1,000 → 1,100\"\r\nAdded,Schedule,M-601,,VAV-3 is new on the VAV BOX SCHEDULE\r\nResized,Duct line,M-101,HVAC - FLOOR PLAN,SA-4: 10×8 → 12×8\r\nAdded,Duct line,M-101,HVAC - FLOOR PLAN,\"SA-5 (Supply, 10×8, 17'-8\"\") is new\"\r\nRemoved,Air device,M-101,HVAC - FLOOR PLAN,R-1 (type R) is gone\r\nAdded,Air device,M-101,HVAC - FLOOR PLAN,A-2 (type A) is new\r\n"
+  },
+  {
+   "before": "sample-set-rev",
+   "after": "sample-set",
+   "changes": [
+    {
+     "id": "c1",
+     "group": "sheet",
+     "kind": "changed",
+     "sheet": "M-101",
+     "page": 2,
+     "old": false,
+     "view": "",
+     "what": "M-101's title: HVAC - FLOOR PLAN - ADDENDUM 1 → HVAC - FLOOR PLAN",
+     "box": null
+    },
+    {
+     "id": "c2",
+     "group": "schedule",
+     "kind": "changed",
+     "sheet": "M-601",
+     "page": 3,
+     "old": false,
+     "view": "",
+     "what": "VAV-1 (VAV BOX SCHEDULE): COOLING CFM MAX 1,100 → 1,000",
+     "box": [
+      200,
+      1040,
+      670,
+      1150
+     ]
+    },
+    {
+     "id": "c3",
+     "group": "schedule",
+     "kind": "removed",
+     "sheet": "M-601",
+     "page": 3,
+     "old": false,
+     "view": "",
+     "what": "VAV-3 is no longer on the VAV BOX SCHEDULE",
+     "box": [
+      200,
+      1040,
+      670,
+      1150
+     ]
+    },
+    {
+     "id": "c4",
+     "group": "run",
+     "kind": "resized",
+     "sheet": "M-101",
+     "page": 2,
+     "old": false,
+     "view": "HVAC - FLOOR PLAN",
+     "what": "SA-4: 12×8 → 10×8",
+     "box": [
+      994,
+      794,
+      1006,
+      965
+     ]
+    },
+    {
+     "id": "c5",
+     "group": "run",
+     "kind": "removed",
+     "sheet": "M-101",
+     "page": 2,
+     "old": false,
+     "view": "HVAC - FLOOR PLAN",
+     "what": "SA-5 (Supply, 10×8, 17'-8\") is gone",
+     "box": [
+      794,
+      794,
+      806,
+      965
+     ]
+    },
+    {
+     "id": "c6",
+     "group": "device",
+     "kind": "removed",
+     "sheet": "M-101",
+     "page": 2,
+     "old": false,
+     "view": "HVAC - FLOOR PLAN",
+     "what": "A-2 (type A) is gone",
+     "box": [
+      788,
+      947,
+      812,
+      971
+     ]
+    },
+    {
+     "id": "c7",
+     "group": "device",
+     "kind": "added",
+     "sheet": "M-101",
+     "page": 2,
+     "old": false,
+     "view": "HVAC - FLOOR PLAN",
+     "what": "R-1 (type R) is new",
+     "box": [
+      788,
+      708,
+      812,
+      732
+     ]
+    }
+   ],
+   "counts": {
+    "added": 1,
+    "removed": 3,
+    "resized": 1,
+    "changed": 2,
+    "moved": 0
+   },
+   "list": {
+    "title": "CHANGES SINCE SAMPLE-SET-REV.PDF",
+    "sheets": [
+     "M-101",
+     "M-601"
+    ],
+    "page": 2,
+    "rows": [
+     {
+      "id": "chg:1esmmqd",
+      "label": "Changed: Sheet",
+      "page": 2,
+      "sheet": "M-101",
+      "box": null,
+      "cells": {
+       "kind": "Changed",
+       "group": "Sheet",
+       "sheet": "M-101",
+       "what": "M-101's title: HVAC - FLOOR PLAN - ADDENDUM 1 → HVAC - FLOOR PLAN"
+      },
+      "where": "M-101"
+     },
+     {
+      "id": "chg:pmtsl7",
+      "label": "Changed: Schedule",
+      "page": 3,
+      "sheet": "M-601",
+      "box": [
+       200,
+       1040,
+       670,
+       1150
+      ],
+      "cells": {
+       "kind": "Changed",
+       "group": "Schedule",
+       "sheet": "M-601",
+       "what": "VAV-1 (VAV BOX SCHEDULE): COOLING CFM MAX 1,100 → 1,000"
+      },
+      "where": "M-601"
+     },
+     {
+      "id": "chg:y4ogmw",
+      "label": "Gone: Schedule",
+      "page": 3,
+      "sheet": "M-601",
+      "box": [
+       200,
+       1040,
+       670,
+       1150
+      ],
+      "cells": {
+       "kind": "Gone",
+       "group": "Schedule",
+       "sheet": "M-601",
+       "what": "VAV-3 is no longer on the VAV BOX SCHEDULE"
+      },
+      "where": "M-601"
+     },
+     {
+      "id": "chg:jf6zze",
+      "label": "Resized: Duct line",
+      "page": 2,
+      "sheet": "M-101",
+      "box": [
+       994,
+       794,
+       1006,
+       965
+      ],
+      "cells": {
+       "kind": "Resized",
+       "group": "Duct line",
+       "sheet": "M-101",
+       "what": "SA-4: 12×8 → 10×8"
+      },
+      "where": "M-101 HVAC - FLOOR PLAN"
+     },
+     {
+      "id": "chg:17khst8",
+      "label": "Gone: Duct line",
+      "page": 2,
+      "sheet": "M-101",
+      "box": [
+       794,
+       794,
+       806,
+       965
+      ],
+      "cells": {
+       "kind": "Gone",
+       "group": "Duct line",
+       "sheet": "M-101",
+       "what": "SA-5 (Supply, 10×8, 17'-8\") is gone"
+      },
+      "where": "M-101 HVAC - FLOOR PLAN"
+     },
+     {
+      "id": "chg:1cqbewx",
+      "label": "Gone: Air device",
+      "page": 2,
+      "sheet": "M-101",
+      "box": [
+       788,
+       947,
+       812,
+       971
+      ],
+      "cells": {
+       "kind": "Gone",
+       "group": "Air device",
+       "sheet": "M-101",
+       "what": "A-2 (type A) is gone"
+      },
+      "where": "M-101 HVAC - FLOOR PLAN"
+     },
+     {
+      "id": "chg:1kizq9r",
+      "label": "New: Air device",
+      "page": 2,
+      "sheet": "M-101",
+      "box": [
+       788,
+       708,
+       812,
+       732
+      ],
+      "cells": {
+       "kind": "New",
+       "group": "Air device",
+       "sheet": "M-101",
+       "what": "R-1 (type R) is new"
+      },
+      "where": "M-101 HVAC - FLOOR PLAN"
+     }
+    ]
+   },
+   "csv": "Change,What,Sheet,View,Details\r\nChanged,Sheet,M-101,,M-101's title: HVAC - FLOOR PLAN - ADDENDUM 1 → HVAC - FLOOR PLAN\r\nChanged,Schedule,M-601,,\"VAV-1 (VAV BOX SCHEDULE): COOLING CFM MAX 1,100 → 1,000\"\r\nRemoved,Schedule,M-601,,VAV-3 is no longer on the VAV BOX SCHEDULE\r\nResized,Duct line,M-101,HVAC - FLOOR PLAN,SA-4: 12×8 → 10×8\r\nRemoved,Duct line,M-101,HVAC - FLOOR PLAN,\"SA-5 (Supply, 10×8, 17'-8\"\") is gone\"\r\nRemoved,Air device,M-101,HVAC - FLOOR PLAN,A-2 (type A) is gone\r\nAdded,Air device,M-101,HVAC - FLOOR PLAN,R-1 (type R) is new\r\n"
+  },
+  {
+   "before": "sample-set",
+   "after": "sample-set-noscale",
+   "changes": [
+    {
+     "id": "c1",
+     "group": "sheet",
+     "kind": "changed",
+     "sheet": "M-101",
+     "page": 2,
+     "old": false,
+     "view": "",
+     "what": "M-101's title: HVAC - FLOOR PLAN → NEW MECHANICAL PLAN",
+     "box": null
+    }
+   ],
+   "counts": {
+    "added": 0,
+    "removed": 0,
+    "resized": 0,
+    "changed": 1,
+    "moved": 0
+   },
+   "list": {
+    "title": "CHANGES SINCE SAMPLE-SET.PDF",
+    "sheets": [
+     "M-101"
+    ],
+    "page": 2,
+    "rows": [
+     {
+      "id": "chg:lcst3z",
+      "label": "Changed: Sheet",
+      "page": 2,
+      "sheet": "M-101",
+      "box": null,
+      "cells": {
+       "kind": "Changed",
+       "group": "Sheet",
+       "sheet": "M-101",
+       "what": "M-101's title: HVAC - FLOOR PLAN → NEW MECHANICAL PLAN"
+      },
+      "where": "M-101"
+     }
+    ]
+   },
+   "csv": "Change,What,Sheet,View,Details\r\nChanged,Sheet,M-101,,M-101's title: HVAC - FLOOR PLAN → NEW MECHANICAL PLAN\r\n"
+  },
+  {
+   "before": "sample-set",
+   "after": "sample-set-tbscale",
+   "changes": [
+    {
+     "id": "c1",
+     "group": "sheet",
+     "kind": "changed",
+     "sheet": "M-101",
+     "page": 2,
+     "old": false,
+     "view": "",
+     "what": "M-101's title: HVAC - FLOOR PLAN → NEW MECHANICAL PLAN",
+     "box": null
+    }
+   ],
+   "counts": {
+    "added": 0,
+    "removed": 0,
+    "resized": 0,
+    "changed": 1,
+    "moved": 0
+   },
+   "list": {
+    "title": "CHANGES SINCE SAMPLE-SET.PDF",
+    "sheets": [
+     "M-101"
+    ],
+    "page": 2,
+    "rows": [
+     {
+      "id": "chg:lcst3z",
+      "label": "Changed: Sheet",
+      "page": 2,
+      "sheet": "M-101",
+      "box": null,
+      "cells": {
+       "kind": "Changed",
+       "group": "Sheet",
+       "sheet": "M-101",
+       "what": "M-101's title: HVAC - FLOOR PLAN → NEW MECHANICAL PLAN"
+      },
+      "where": "M-101"
+     }
+    ]
+   },
+   "csv": "Change,What,Sheet,View,Details\r\nChanged,Sheet,M-101,,M-101's title: HVAC - FLOOR PLAN → NEW MECHANICAL PLAN\r\n"
+  },
+  {
+   "before": "rules-ducts",
+   "after": "rules-tags",
+   "changes": [
+    {
+     "id": "c1",
+     "group": "sheet",
+     "kind": "added",
+     "sheet": "M-102",
+     "page": 1,
+     "old": false,
+     "view": "",
+     "what": "M-102 HVAC - SECOND FLOOR DUCTWORK PLAN is new",
+     "box": null
+    },
+    {
+     "id": "c2",
+     "group": "sheet",
+     "kind": "removed",
+     "sheet": "M-001",
+     "page": 1,
+     "old": true,
+     "view": "",
+     "what": "M-001 MECHANICAL - GENERAL NOTES is no longer in the set",
+     "box": null
+    },
+    {
+     "id": "c3",
+     "group": "sheet",
+     "kind": "removed",
+     "sheet": "M-101",
+     "page": 2,
+     "old": true,
+     "view": "",
+     "what": "M-101 HVAC - FIRST FLOOR PLAN is no longer in the set",
+     "box": null
+    },
+    {
+     "id": "c4",
+     "group": "schedule",
+     "kind": "added",
+     "sheet": "M-601",
+     "page": 2,
+     "old": false,
+     "view": "",
+     "what": "FAN SCHEDULE is new (2 rows)",
+     "box": [
+      900,
+      1312,
+      1220,
+      1400
+     ]
+    },
+    {
+     "id": "c5",
+     "group": "schedule",
+     "kind": "removed",
+     "sheet": "M-601",
+     "page": 3,
+     "old": false,
+     "view": "",
+     "what": "AIR DEVICE SCHEDULE is no longer in the set",
+     "box": [
+      200,
+      1290,
+      750,
+      1400
+     ]
+    },
+    {
+     "id": "c6",
+     "group": "schedule",
+     "kind": "removed",
+     "sheet": "M-601",
+     "page": 3,
+     "old": false,
+     "view": "",
+     "what": "EXHAUST FAN SCHEDULE is no longer in the set",
+     "box": [
+      900,
+      1334,
+      1220,
+      1400
+     ]
+    },
+    {
+     "id": "c7",
+     "group": "schedule",
+     "kind": "removed",
+     "sheet": "M-601",
+     "page": 3,
+     "old": false,
+     "view": "",
+     "what": "ROOFTOP UNIT SCHEDULE is no longer in the set",
+     "box": [
+      900,
+      1184,
+      1240,
+      1250
+     ]
+    },
+    {
+     "id": "c8",
+     "group": "schedule",
+     "kind": "removed",
+     "sheet": "M-601",
+     "page": 3,
+     "old": false,
+     "view": "",
+     "what": "VAV BOX SCHEDULE is no longer in the set",
+     "box": [
+      200,
+      1062,
+      670,
+      1150
+     ]
+    }
+   ],
+   "counts": {
+    "added": 2,
+    "removed": 6,
+    "resized": 0,
+    "changed": 0,
+    "moved": 0
+   },
+   "list": {
+    "title": "CHANGES SINCE RULES-DUCTS.PDF",
+    "sheets": [
+     "M-102",
+     "M-001",
+     "M-101",
+     "M-601"
+    ],
+    "page": 1,
+    "rows": [
+     {
+      "id": "chg:wl5q00",
+      "label": "New: Sheet",
+      "page": 1,
+      "sheet": "M-102",
+      "box": null,
+      "cells": {
+       "kind": "New",
+       "group": "Sheet",
+       "sheet": "M-102",
+       "what": "M-102 HVAC - SECOND FLOOR DUCTWORK PLAN is new"
+      },
+      "where": "M-102"
+     },
+     {
+      "id": "chg:1h6yrlq",
+      "label": "Gone: Sheet",
+      "page": null,
+      "sheet": "M-001",
+      "box": null,
+      "cells": {
+       "kind": "Gone",
+       "group": "Sheet",
+       "sheet": "M-001",
+       "what": "M-001 MECHANICAL - GENERAL NOTES is no longer in the set"
+      },
+      "where": "M-001 (the earlier set only)"
+     },
+     {
+      "id": "chg:tb4pol",
+      "label": "Gone: Sheet",
+      "page": null,
+      "sheet": "M-101",
+      "box": null,
+      "cells": {
+       "kind": "Gone",
+       "group": "Sheet",
+       "sheet": "M-101",
+       "what": "M-101 HVAC - FIRST FLOOR PLAN is no longer in the set"
+      },
+      "where": "M-101 (the earlier set only)"
+     },
+     {
+      "id": "chg:879y7u",
+      "label": "New: Schedule",
+      "page": 2,
+      "sheet": "M-601",
+      "box": [
+       900,
+       1312,
+       1220,
+       1400
+      ],
+      "cells": {
+       "kind": "New",
+       "group": "Schedule",
+       "sheet": "M-601",
+       "what": "FAN SCHEDULE is new (2 rows)"
+      },
+      "where": "M-601"
+     },
+     {
+      "id": "chg:d22iaz",
+      "label": "Gone: Schedule",
+      "page": 3,
+      "sheet": "M-601",
+      "box": [
+       200,
+       1290,
+       750,
+       1400
+      ],
+      "cells": {
+       "kind": "Gone",
+       "group": "Schedule",
+       "sheet": "M-601",
+       "what": "AIR DEVICE SCHEDULE is no longer in the set"
+      },
+      "where": "M-601"
+     },
+     {
+      "id": "chg:7zyjeu",
+      "label": "Gone: Schedule",
+      "page": 3,
+      "sheet": "M-601",
+      "box": [
+       900,
+       1334,
+       1220,
+       1400
+      ],
+      "cells": {
+       "kind": "Gone",
+       "group": "Schedule",
+       "sheet": "M-601",
+       "what": "EXHAUST FAN SCHEDULE is no longer in the set"
+      },
+      "where": "M-601"
+     },
+     {
+      "id": "chg:1l1w6r8",
+      "label": "Gone: Schedule",
+      "page": 3,
+      "sheet": "M-601",
+      "box": [
+       900,
+       1184,
+       1240,
+       1250
+      ],
+      "cells": {
+       "kind": "Gone",
+       "group": "Schedule",
+       "sheet": "M-601",
+       "what": "ROOFTOP UNIT SCHEDULE is no longer in the set"
+      },
+      "where": "M-601"
+     },
+     {
+      "id": "chg:1pch7e5",
+      "label": "Gone: Schedule",
+      "page": 3,
+      "sheet": "M-601",
+      "box": [
+       200,
+       1062,
+       670,
+       1150
+      ],
+      "cells": {
+       "kind": "Gone",
+       "group": "Schedule",
+       "sheet": "M-601",
+       "what": "VAV BOX SCHEDULE is no longer in the set"
+      },
+      "where": "M-601"
+     }
+    ]
+   },
+   "csv": "Change,What,Sheet,View,Details\r\nAdded,Sheet,M-102,,M-102 HVAC - SECOND FLOOR DUCTWORK PLAN is new\r\nRemoved,Sheet,M-001,,M-001 MECHANICAL - GENERAL NOTES is no longer in the set\r\nRemoved,Sheet,M-101,,M-101 HVAC - FIRST FLOOR PLAN is no longer in the set\r\nAdded,Schedule,M-601,,FAN SCHEDULE is new (2 rows)\r\nRemoved,Schedule,M-601,,AIR DEVICE SCHEDULE is no longer in the set\r\nRemoved,Schedule,M-601,,EXHAUST FAN SCHEDULE is no longer in the set\r\nRemoved,Schedule,M-601,,ROOFTOP UNIT SCHEDULE is no longer in the set\r\nRemoved,Schedule,M-601,,VAV BOX SCHEDULE is no longer in the set\r\n"
+  },
+  {
+   "before": "sample-set",
+   "after": "sample-set",
+   "changes": [],
+   "counts": {
+    "added": 0,
+    "removed": 0,
+    "resized": 0,
+    "changed": 0,
+    "moved": 0
+   },
+   "list": {
+    "title": "CHANGES SINCE SAMPLE-SET.PDF",
+    "sheets": [],
+    "page": null,
+    "rows": []
+   },
+   "csv": "Change,What,Sheet,View,Details\r\n"
+  }
+ ]
+}

@@ -1,0 +1,3043 @@
+{
+ "set": "rules-tags",
+ "file": "rules-tags.pdf",
+ "takeoffSchedules": {
+  "vav": [],
+  "rtu": [],
+  "fans": [
+   {
+    "tag": "EF-1",
+    "service": "EXHAUST",
+    "cfm": 300,
+    "esp_in_wg": 0.25,
+    "source_sheet": "M-601",
+    "page": 2,
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "RF-1",
+    "service": "RETURN",
+    "cfm": 1400,
+    "esp_in_wg": 0.5,
+    "source_sheet": "M-601",
+    "page": 2,
+    "confidence": "confirmed"
+   }
+  ],
+  "air_devices": [],
+  "heaters": [],
+  "coils": [],
+  "other": []
+ },
+ "vdRunouts": false,
+ "spec": {
+  "said": [
+   "DUCT SIZES ARE SHEET METAL SIZES"
+  ],
+  "clearInside": false
+ },
+ "sheets": [
+  {
+   "n": 1,
+   "number": "M-102",
+   "kind": "plan",
+   "planWhy": "",
+   "turned": 0,
+   "w": 2448,
+   "h": 1584,
+   "frame": {
+    "rotate": 0,
+    "shown": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "userView": [
+     0,
+     0,
+     2448,
+     1584
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "number": "M-601",
+   "kind": "schedule",
+   "planWhy": "",
+   "turned": 0,
+   "w": 2448,
+   "h": 1584,
+   "frame": {
+    "rotate": 0,
+    "shown": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "userView": [
+     0,
+     0,
+     2448,
+     1584
+    ]
+   }
+  }
+ ],
+ "flags": [
+  "The notes say the duct sizes shown are sheet metal sizes: a lined duct is made as drawn.",
+  "No air device schedule was found: devices are counted by their tags only."
+ ],
+ "designs": [
+  {
+   "job": "M-102 SECOND FLOOR DUCTWORK PLAN",
+   "job_no": "",
+   "rev": "",
+   "engine": "AlmostTakeoff 1.22",
+   "source": "rules-tags.pdf M-102 (SECOND FLOOR DUCTWORK PLAN)",
+   "ref": "",
+   "sheet": {
+    "name": "M-102",
+    "file": "rules-tags.pdf",
+    "page": 1,
+    "scale": "1/8\" = 1'-0\"",
+    "origin_pt": [
+     0,
+     58
+    ],
+    "pt_per_ft": 9,
+    "view_pt": [
+     0,
+     58.6,
+     1675,
+     1554
+    ]
+   },
+   "scope": {
+    "drawing": "M-102"
+   },
+   "air_types": {},
+   "runs": [
+    {
+     "id": "RA-1",
+     "src": 0,
+     "sys": "RA",
+     "sys_from": "tree",
+     "pts": [
+      [
+       166.67,
+       71.33
+      ],
+      [
+       33.33,
+       71.33
+      ]
+     ],
+     "sizes": [
+      [
+       16,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "unit",
+      "tag": "RF-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      300,
+      700,
+      1500,
+      700
+     ]
+    },
+    {
+     "id": "RA-4",
+     "src": 1,
+     "sys": "RA",
+     "sys_from": "fan",
+     "pts": [
+      [
+       171.11,
+       71.33
+      ],
+      [
+       183.33,
+       71.33
+      ]
+     ],
+     "sizes": [
+      [
+       16,
+       16
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "unit",
+      "tag": "RF-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "size not labeled: taken as drawn (16\" wide, 12'-3\" long); system: return, by the fan it ends at",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1540,
+      700,
+      1650,
+      700
+     ]
+    },
+    {
+     "id": "SA-1",
+     "src": 2,
+     "sys": "SA",
+     "sys_from": "tree",
+     "pts": [
+      [
+       33.33,
+       93.56
+      ],
+      [
+       166.67,
+       93.56
+      ]
+     ],
+     "sizes": [
+      [
+       20,
+       12
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "cap"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      300,
+      900,
+      1500,
+      900
+     ]
+    },
+    {
+     "id": "SA-5",
+     "src": 3,
+     "sys": "SA",
+     "sys_from": "tree",
+     "pts": [
+      [
+       144.44,
+       93.56
+      ],
+      [
+       144.44,
+       108.11
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap",
+      "note": "Continues off this view (cut by the view's edge)"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 14'-7\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1300,
+      900,
+      1300,
+      1031
+     ]
+    },
+    {
+     "id": "SA-2",
+     "src": 4,
+     "sys": "SA",
+     "sys_from": "tag",
+     "pts": [
+      [
+       122.22,
+       93.56
+      ],
+      [
+       122.22,
+       109.11
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "drop",
+      "grille": "S1-3-1"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 15'-7\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1100,
+      900,
+      1100,
+      1040
+     ]
+    },
+    {
+     "id": "RA-3",
+     "src": 5,
+     "sys": "RA",
+     "sys_from": "tree",
+     "pts": [
+      [
+       111.11,
+       71.33
+      ],
+      [
+       111.11,
+       64.67
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "RA-1"
+     },
+     "end": {
+      "k": "open",
+      "existing": true
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 6'-8\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1000,
+      640,
+      1000,
+      700
+     ]
+    },
+    {
+     "id": "SA-6",
+     "src": 6,
+     "sys": "SA",
+     "sys_from": "tree",
+     "pts": [
+      [
+       100,
+       93.56
+      ],
+      [
+       100,
+       108.11
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap",
+      "note": "Continues off this view (cut by the view's edge)"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 14'-7\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      900,
+      900,
+      900,
+      1031
+     ]
+    },
+    {
+     "id": "SA-3",
+     "src": 7,
+     "sys": "SA",
+     "sys_from": "tag",
+     "pts": [
+      [
+       77.78,
+       93.56
+      ],
+      [
+       77.78,
+       109.11
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "drop",
+      "grille": "S2-1"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 15'-7\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      700,
+      900,
+      700,
+      1040
+     ]
+    },
+    {
+     "id": "RA-2",
+     "src": 8,
+     "sys": "RA",
+     "sys_from": "tag",
+     "pts": [
+      [
+       66.67,
+       71.33
+      ],
+      [
+       66.67,
+       63.67
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "RA-1"
+     },
+     "end": {
+      "k": "drop",
+      "grille": "R1-1-1"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 7'-8\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      600,
+      631,
+      600,
+      700
+     ]
+    },
+    {
+     "id": "SA-4",
+     "src": 9,
+     "sys": "SA",
+     "sys_from": "tag",
+     "pts": [
+      [
+       55.56,
+       93.56
+      ],
+      [
+       55.56,
+       109.11
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "drop",
+      "grille": "S1-1-1"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 15'-7\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      500,
+      900,
+      500,
+      1040
+     ]
+    }
+   ],
+   "vavs": [],
+   "terminals": [
+    {
+     "tag": "S1-1-1",
+     "src": 0,
+     "type": "S1-1",
+     "sys": "SA",
+     "cfm": 210,
+     "xy": [
+      55.56,
+      109.11
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      491,
+      1031,
+      509,
+      1049
+     ]
+    },
+    {
+     "tag": "S2-1",
+     "src": 1,
+     "type": "S2",
+     "sys": "SA",
+     "cfm": 250,
+     "xy": [
+      77.78,
+      109.11
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      691,
+      1031,
+      709,
+      1049
+     ]
+    },
+    {
+     "tag": "S1-3-1",
+     "src": 2,
+     "type": "S1-3",
+     "sys": "SA",
+     "cfm": 180,
+     "xy": [
+      122.22,
+      109.11
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1091,
+      1031,
+      1109,
+      1049
+     ]
+    },
+    {
+     "tag": "R1-1-1",
+     "src": 3,
+     "type": "R1-1",
+     "sys": "RA",
+     "cfm": 400,
+     "xy": [
+      66.67,
+      63.67
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      591,
+      622,
+      609,
+      640
+     ]
+    },
+    {
+     "tag": "U-1",
+     "src": "tag4.0",
+     "type": "",
+     "sys": "SA",
+     "cfm": 150,
+     "xy": [
+      103.2,
+      111.24
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "tag",
+     "flags": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      918,
+      1048.3,
+      939.7,
+      1070
+     ]
+    },
+    {
+     "tag": "SR-1",
+     "src": "tag5.0",
+     "type": "SR",
+     "sys": "SA",
+     "cfm": 1750,
+     "xy": [
+      157.04,
+      99.91
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "tag",
+     "flags": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1390,
+      933.8,
+      1436.7,
+      980.5
+     ]
+    },
+    {
+     "tag": "SR-2",
+     "src": "tag5.1",
+     "type": "SR",
+     "sys": "SA",
+     "cfm": 1750,
+     "xy": [
+      157.04,
+      99.91
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "tag",
+     "flags": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1390,
+      933.8,
+      1436.7,
+      980.5
+     ]
+    },
+    {
+     "tag": "SR-3",
+     "src": "tag5.2",
+     "type": "SR",
+     "sys": "SA",
+     "cfm": 1750,
+     "xy": [
+      157.04,
+      99.91
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "tag",
+     "flags": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1390,
+      933.8,
+      1436.7,
+      980.5
+     ]
+    },
+    {
+     "tag": "SR-4",
+     "src": "tag5.3",
+     "type": "SR",
+     "sys": "SA",
+     "cfm": 1750,
+     "xy": [
+      157.04,
+      99.91
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "tag",
+     "flags": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1390,
+      933.8,
+      1436.7,
+      980.5
+     ]
+    },
+    {
+     "tag": "U-2",
+     "src": "tag6.0",
+     "type": "",
+     "sys": "SA",
+     "cfm": 545,
+     "xy": [
+      116.73,
+      62.74
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "tag",
+     "flags": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1030,
+      602.1,
+      1071.1,
+      643.2
+     ]
+    }
+   ],
+   "collars": [],
+   "rooms": [
+    [
+     "201",
+     "CLASSROOM",
+     66.67,
+     131.57
+    ],
+    [
+     "202",
+     "CLASSROOM",
+     133.33,
+     131.57
+    ],
+    [
+     "203",
+     "CORRIDOR",
+     100,
+     60.46
+    ]
+   ],
+   "schedules": {
+    "vav": [],
+    "rtu": [],
+    "fans": [
+     {
+      "tag": "EF-1",
+      "service": "EXHAUST",
+      "cfm": 300,
+      "esp_in_wg": 0.25,
+      "source_sheet": "M-601",
+      "page": 2,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "RF-1",
+      "service": "RETURN",
+      "cfm": 1400,
+      "esp_in_wg": 0.5,
+      "source_sheet": "M-601",
+      "page": 2,
+      "confidence": "confirmed"
+     }
+    ],
+    "air_devices": [],
+    "heaters": [],
+    "coils": [],
+    "other": []
+   },
+   "flags": [
+    "RF-1 drawn as a box in the duct's pen with its tag: left out of the duct runs (a unit, not duct).",
+    "Tag S1-3 180 says TYP 2; 1 found at its leader: the others are typical of it elsewhere.",
+    "8 duct runs need a look (a size not labeled, or carried from a neighbor)."
+   ],
+   "units": [
+    {
+     "tag": "RF-1",
+     "type": "RF",
+     "xy": [
+      168.89,
+      71.33
+     ],
+     "size": {
+      "l": 53,
+      "w": 32,
+      "h": 18
+     },
+     "dir": [
+      1,
+      0
+     ],
+     "cfm": 1400
+    }
+   ],
+   "spec": {
+    "clear_inside": false,
+    "said": [
+     "DUCT SIZES ARE SHEET METAL SIZES"
+    ]
+   }
+  }
+ ],
+ "groups": [
+  {
+   "page": 1,
+   "sheet": "M-102",
+   "title": "HVAC - SECOND FLOOR DUCTWORK PLAN",
+   "ppf": 9,
+   "plans": [
+    0
+   ]
+  }
+ ],
+ "sheetDesigns": [
+  {
+   "job": "M-102 SECOND FLOOR DUCTWORK PLAN",
+   "job_no": "",
+   "rev": "",
+   "engine": "AlmostTakeoff 1.22",
+   "source": "rules-tags.pdf M-102 (SECOND FLOOR DUCTWORK PLAN)",
+   "ref": "",
+   "sheet": {
+    "name": "M-102",
+    "file": "rules-tags.pdf",
+    "page": 1,
+    "scale": "1/8\" = 1'-0\"",
+    "origin_pt": [
+     0,
+     58
+    ],
+    "pt_per_ft": 9
+   },
+   "scope": {
+    "drawing": "M-102"
+   },
+   "air_types": {},
+   "runs": [
+    {
+     "id": "RA-1",
+     "src": 0,
+     "sys": "RA",
+     "sys_from": "tree",
+     "pts": [
+      [
+       166.67,
+       71.33
+      ],
+      [
+       33.33,
+       71.33
+      ]
+     ],
+     "sizes": [
+      [
+       16,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "unit",
+      "tag": "RF-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      300,
+      700,
+      1500,
+      700
+     ]
+    },
+    {
+     "id": "RA-4",
+     "src": 1,
+     "sys": "RA",
+     "sys_from": "fan",
+     "pts": [
+      [
+       171.11,
+       71.33
+      ],
+      [
+       183.33,
+       71.33
+      ]
+     ],
+     "sizes": [
+      [
+       16,
+       16
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "unit",
+      "tag": "RF-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "size not labeled: taken as drawn (16\" wide, 12'-3\" long); system: return, by the fan it ends at",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1540,
+      700,
+      1650,
+      700
+     ]
+    },
+    {
+     "id": "SA-1",
+     "src": 2,
+     "sys": "SA",
+     "sys_from": "tree",
+     "pts": [
+      [
+       33.33,
+       93.56
+      ],
+      [
+       166.67,
+       93.56
+      ]
+     ],
+     "sizes": [
+      [
+       20,
+       12
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "cap"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      300,
+      900,
+      1500,
+      900
+     ]
+    },
+    {
+     "id": "SA-5",
+     "src": 3,
+     "sys": "SA",
+     "sys_from": "tree",
+     "pts": [
+      [
+       144.44,
+       93.56
+      ],
+      [
+       144.44,
+       108.11
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap",
+      "note": "Continues off this view (cut by the view's edge)"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 14'-7\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1300,
+      900,
+      1300,
+      1031
+     ]
+    },
+    {
+     "id": "SA-2",
+     "src": 4,
+     "sys": "SA",
+     "sys_from": "tag",
+     "pts": [
+      [
+       122.22,
+       93.56
+      ],
+      [
+       122.22,
+       109.11
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "drop",
+      "grille": "S1-3-1"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 15'-7\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1100,
+      900,
+      1100,
+      1040
+     ]
+    },
+    {
+     "id": "RA-3",
+     "src": 5,
+     "sys": "RA",
+     "sys_from": "tree",
+     "pts": [
+      [
+       111.11,
+       71.33
+      ],
+      [
+       111.11,
+       64.67
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "RA-1"
+     },
+     "end": {
+      "k": "open",
+      "existing": true
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 6'-8\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1000,
+      640,
+      1000,
+      700
+     ]
+    },
+    {
+     "id": "SA-6",
+     "src": 6,
+     "sys": "SA",
+     "sys_from": "tree",
+     "pts": [
+      [
+       100,
+       93.56
+      ],
+      [
+       100,
+       108.11
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap",
+      "note": "Continues off this view (cut by the view's edge)"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 14'-7\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      900,
+      900,
+      900,
+      1031
+     ]
+    },
+    {
+     "id": "SA-3",
+     "src": 7,
+     "sys": "SA",
+     "sys_from": "tag",
+     "pts": [
+      [
+       77.78,
+       93.56
+      ],
+      [
+       77.78,
+       109.11
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "drop",
+      "grille": "S2-1"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 15'-7\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      700,
+      900,
+      700,
+      1040
+     ]
+    },
+    {
+     "id": "RA-2",
+     "src": 8,
+     "sys": "RA",
+     "sys_from": "tag",
+     "pts": [
+      [
+       66.67,
+       71.33
+      ],
+      [
+       66.67,
+       63.67
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "RA-1"
+     },
+     "end": {
+      "k": "drop",
+      "grille": "R1-1-1"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 7'-8\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      600,
+      631,
+      600,
+      700
+     ]
+    },
+    {
+     "id": "SA-4",
+     "src": 9,
+     "sys": "SA",
+     "sys_from": "tag",
+     "pts": [
+      [
+       55.56,
+       93.56
+      ],
+      [
+       55.56,
+       109.11
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "drop",
+      "grille": "S1-1-1"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 15'-7\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      500,
+      900,
+      500,
+      1040
+     ]
+    }
+   ],
+   "vavs": [],
+   "terminals": [
+    {
+     "tag": "S1-1-1",
+     "src": 0,
+     "type": "S1-1",
+     "sys": "SA",
+     "cfm": 210,
+     "xy": [
+      55.56,
+      109.11
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      491,
+      1031,
+      509,
+      1049
+     ]
+    },
+    {
+     "tag": "S2-1",
+     "src": 1,
+     "type": "S2",
+     "sys": "SA",
+     "cfm": 250,
+     "xy": [
+      77.78,
+      109.11
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      691,
+      1031,
+      709,
+      1049
+     ]
+    },
+    {
+     "tag": "S1-3-1",
+     "src": 2,
+     "type": "S1-3",
+     "sys": "SA",
+     "cfm": 180,
+     "xy": [
+      122.22,
+      109.11
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1091,
+      1031,
+      1109,
+      1049
+     ]
+    },
+    {
+     "tag": "R1-1-1",
+     "src": 3,
+     "type": "R1-1",
+     "sys": "RA",
+     "cfm": 400,
+     "xy": [
+      66.67,
+      63.67
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      591,
+      622,
+      609,
+      640
+     ]
+    },
+    {
+     "tag": "U-1",
+     "src": "tag4.0",
+     "type": "",
+     "sys": "SA",
+     "cfm": 150,
+     "xy": [
+      103.2,
+      111.24
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "tag",
+     "flags": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      918,
+      1048.3,
+      939.7,
+      1070
+     ]
+    },
+    {
+     "tag": "SR-1",
+     "src": "tag5.0",
+     "type": "SR",
+     "sys": "SA",
+     "cfm": 1750,
+     "xy": [
+      157.04,
+      99.91
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "tag",
+     "flags": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1390,
+      933.8,
+      1436.7,
+      980.5
+     ]
+    },
+    {
+     "tag": "SR-2",
+     "src": "tag5.1",
+     "type": "SR",
+     "sys": "SA",
+     "cfm": 1750,
+     "xy": [
+      157.04,
+      99.91
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "tag",
+     "flags": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1390,
+      933.8,
+      1436.7,
+      980.5
+     ]
+    },
+    {
+     "tag": "SR-3",
+     "src": "tag5.2",
+     "type": "SR",
+     "sys": "SA",
+     "cfm": 1750,
+     "xy": [
+      157.04,
+      99.91
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "tag",
+     "flags": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1390,
+      933.8,
+      1436.7,
+      980.5
+     ]
+    },
+    {
+     "tag": "SR-4",
+     "src": "tag5.3",
+     "type": "SR",
+     "sys": "SA",
+     "cfm": 1750,
+     "xy": [
+      157.04,
+      99.91
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "tag",
+     "flags": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1390,
+      933.8,
+      1436.7,
+      980.5
+     ]
+    },
+    {
+     "tag": "U-2",
+     "src": "tag6.0",
+     "type": "",
+     "sys": "SA",
+     "cfm": 545,
+     "xy": [
+      116.73,
+      62.74
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "tag",
+     "flags": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1030,
+      602.1,
+      1071.1,
+      643.2
+     ]
+    }
+   ],
+   "collars": [],
+   "rooms": [
+    [
+     "201",
+     "CLASSROOM",
+     66.67,
+     131.57
+    ],
+    [
+     "202",
+     "CLASSROOM",
+     133.33,
+     131.57
+    ],
+    [
+     "203",
+     "CORRIDOR",
+     100,
+     60.46
+    ]
+   ],
+   "schedules": {
+    "vav": [],
+    "rtu": [],
+    "fans": [
+     {
+      "tag": "EF-1",
+      "service": "EXHAUST",
+      "cfm": 300,
+      "esp_in_wg": 0.25,
+      "source_sheet": "M-601",
+      "page": 2,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "RF-1",
+      "service": "RETURN",
+      "cfm": 1400,
+      "esp_in_wg": 0.5,
+      "source_sheet": "M-601",
+      "page": 2,
+      "confidence": "confirmed"
+     }
+    ],
+    "air_devices": [],
+    "heaters": [],
+    "coils": [],
+    "other": []
+   },
+   "flags": [
+    "RF-1 drawn as a box in the duct's pen with its tag: left out of the duct runs (a unit, not duct).",
+    "Tag S1-3 180 says TYP 2; 1 found at its leader: the others are typical of it elsewhere.",
+    "8 duct runs need a look (a size not labeled, or carried from a neighbor)."
+   ],
+   "units": [
+    {
+     "tag": "RF-1",
+     "type": "RF",
+     "xy": [
+      168.89,
+      71.33
+     ],
+     "size": {
+      "l": 53,
+      "w": 32,
+      "h": 18
+     },
+     "dir": [
+      1,
+      0
+     ],
+     "cfm": 1400
+    }
+   ],
+   "spec": {
+    "clear_inside": false,
+    "said": [
+     "DUCT SIZES ARE SHEET METAL SIZES"
+    ]
+   }
+  }
+ ],
+ "forAlmostcad": [
+  {
+   "job": "M-102 SECOND FLOOR DUCTWORK PLAN",
+   "job_no": "",
+   "rev": "",
+   "engine": "AlmostTakeoff 1.22",
+   "source": "rules-tags.pdf M-102 (SECOND FLOOR DUCTWORK PLAN)",
+   "ref": "",
+   "sheet": {
+    "name": "M-102",
+    "file": "rules-tags.pdf",
+    "page": 1,
+    "scale": "1/8\" = 1'-0\"",
+    "origin_pt": [
+     0,
+     58
+    ],
+    "pt_per_ft": 9
+   },
+   "scope": {
+    "drawing": "M-102"
+   },
+   "air_types": {},
+   "runs": [
+    {
+     "id": "RA-1",
+     "src": 0,
+     "sys": "RA",
+     "sys_from": "tree",
+     "pts": [
+      [
+       166.67,
+       71.33
+      ],
+      [
+       33.33,
+       71.33
+      ]
+     ],
+     "sizes": [
+      [
+       16,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "unit",
+      "tag": "RF-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      300,
+      700,
+      1500,
+      700
+     ]
+    },
+    {
+     "id": "RA-4",
+     "src": 1,
+     "sys": "RA",
+     "sys_from": "fan",
+     "pts": [
+      [
+       171.11,
+       71.33
+      ],
+      [
+       183.33,
+       71.33
+      ]
+     ],
+     "sizes": [
+      [
+       16,
+       16
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "unit",
+      "tag": "RF-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "size not labeled: taken as drawn (16\" wide, 12'-3\" long); system: return, by the fan it ends at",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1540,
+      700,
+      1650,
+      700
+     ]
+    },
+    {
+     "id": "SA-1",
+     "src": 2,
+     "sys": "SA",
+     "sys_from": "tree",
+     "pts": [
+      [
+       33.33,
+       93.56
+      ],
+      [
+       166.67,
+       93.56
+      ]
+     ],
+     "sizes": [
+      [
+       20,
+       12
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "cap"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      300,
+      900,
+      1500,
+      900
+     ]
+    },
+    {
+     "id": "SA-5",
+     "src": 3,
+     "sys": "SA",
+     "sys_from": "tree",
+     "pts": [
+      [
+       144.44,
+       93.56
+      ],
+      [
+       144.44,
+       108.11
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap",
+      "note": "Continues off this view (cut by the view's edge)"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 14'-7\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1300,
+      900,
+      1300,
+      1031
+     ]
+    },
+    {
+     "id": "SA-2",
+     "src": 4,
+     "sys": "SA",
+     "sys_from": "tag",
+     "pts": [
+      [
+       122.22,
+       93.56
+      ],
+      [
+       122.22,
+       109.11
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap",
+      "note": "S1-3-1 on its end"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 15'-7\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1100,
+      900,
+      1100,
+      1040
+     ]
+    },
+    {
+     "id": "RA-3",
+     "src": 5,
+     "sys": "RA",
+     "sys_from": "tree",
+     "pts": [
+      [
+       111.11,
+       71.33
+      ],
+      [
+       111.11,
+       64.67
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "RA-1"
+     },
+     "end": {
+      "k": "open",
+      "existing": true
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 6'-8\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1000,
+      640,
+      1000,
+      700
+     ]
+    },
+    {
+     "id": "SA-6",
+     "src": 6,
+     "sys": "SA",
+     "sys_from": "tree",
+     "pts": [
+      [
+       100,
+       93.56
+      ],
+      [
+       100,
+       108.11
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap",
+      "note": "Continues off this view (cut by the view's edge)"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 14'-7\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      900,
+      900,
+      900,
+      1031
+     ]
+    },
+    {
+     "id": "SA-3",
+     "src": 7,
+     "sys": "SA",
+     "sys_from": "tag",
+     "pts": [
+      [
+       77.78,
+       93.56
+      ],
+      [
+       77.78,
+       109.11
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap",
+      "note": "S2-1 on its end"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 15'-7\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      700,
+      900,
+      700,
+      1040
+     ]
+    },
+    {
+     "id": "RA-2",
+     "src": 8,
+     "sys": "RA",
+     "sys_from": "tag",
+     "pts": [
+      [
+       66.67,
+       63.67
+      ],
+      [
+       66.67,
+       71.33
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "drop",
+      "grille": "R1-1-1"
+     },
+     "end": {
+      "k": "tap",
+      "on": "RA-1"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 7'-8\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      600,
+      631,
+      600,
+      700
+     ]
+    },
+    {
+     "id": "SA-4",
+     "src": 9,
+     "sys": "SA",
+     "sys_from": "tag",
+     "pts": [
+      [
+       55.56,
+       93.56
+      ],
+      [
+       55.56,
+       109.11
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap",
+      "note": "S1-1-1 on its end"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 15'-7\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      500,
+      900,
+      500,
+      1040
+     ]
+    }
+   ],
+   "vavs": [],
+   "terminals": [
+    {
+     "tag": "S1-1-1",
+     "src": 0,
+     "type": "S1-1",
+     "sys": "SA",
+     "cfm": 210,
+     "xy": [
+      55.56,
+      109.11
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      491,
+      1031,
+      509,
+      1049
+     ],
+     "feed": {
+      "run": "SA-4",
+      "tap": [
+       55.56,
+       109.11
+      ],
+      "path": []
+     }
+    },
+    {
+     "tag": "S2-1",
+     "src": 1,
+     "type": "S2",
+     "sys": "SA",
+     "cfm": 250,
+     "xy": [
+      77.78,
+      109.11
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      691,
+      1031,
+      709,
+      1049
+     ],
+     "feed": {
+      "run": "SA-3",
+      "tap": [
+       77.78,
+       109.11
+      ],
+      "path": []
+     }
+    },
+    {
+     "tag": "S1-3-1",
+     "src": 2,
+     "type": "S1-3",
+     "sys": "SA",
+     "cfm": 180,
+     "xy": [
+      122.22,
+      109.11
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1091,
+      1031,
+      1109,
+      1049
+     ],
+     "feed": {
+      "run": "SA-2",
+      "tap": [
+       122.22,
+       109.11
+      ],
+      "path": []
+     }
+    },
+    {
+     "tag": "R1-1-1",
+     "src": 3,
+     "type": "R1-1",
+     "sys": "RA",
+     "cfm": 400,
+     "xy": [
+      66.67,
+      63.67
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      591,
+      622,
+      609,
+      640
+     ]
+    },
+    {
+     "tag": "U-1",
+     "src": "tag4.0",
+     "type": "",
+     "sys": "SA",
+     "cfm": 150,
+     "xy": [
+      103.2,
+      111.24
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "tag",
+     "flags": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      918,
+      1048.3,
+      939.7,
+      1070
+     ]
+    },
+    {
+     "tag": "SR-1",
+     "src": "tag5.0",
+     "type": "SR",
+     "sys": "SA",
+     "cfm": 1750,
+     "xy": [
+      157.04,
+      99.91
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "tag",
+     "flags": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1390,
+      933.8,
+      1436.7,
+      980.5
+     ]
+    },
+    {
+     "tag": "SR-2",
+     "src": "tag5.1",
+     "type": "SR",
+     "sys": "SA",
+     "cfm": 1750,
+     "xy": [
+      157.04,
+      99.91
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "tag",
+     "flags": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1390,
+      933.8,
+      1436.7,
+      980.5
+     ]
+    },
+    {
+     "tag": "SR-3",
+     "src": "tag5.2",
+     "type": "SR",
+     "sys": "SA",
+     "cfm": 1750,
+     "xy": [
+      157.04,
+      99.91
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "tag",
+     "flags": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1390,
+      933.8,
+      1436.7,
+      980.5
+     ]
+    },
+    {
+     "tag": "SR-4",
+     "src": "tag5.3",
+     "type": "SR",
+     "sys": "SA",
+     "cfm": 1750,
+     "xy": [
+      157.04,
+      99.91
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "tag",
+     "flags": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1390,
+      933.8,
+      1436.7,
+      980.5
+     ]
+    },
+    {
+     "tag": "U-2",
+     "src": "tag6.0",
+     "type": "",
+     "sys": "SA",
+     "cfm": 545,
+     "xy": [
+      116.73,
+      62.74
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "tag",
+     "flags": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1030,
+      602.1,
+      1071.1,
+      643.2
+     ]
+    }
+   ],
+   "collars": [],
+   "rooms": [
+    [
+     "201",
+     "CLASSROOM",
+     66.67,
+     131.57
+    ],
+    [
+     "202",
+     "CLASSROOM",
+     133.33,
+     131.57
+    ],
+    [
+     "203",
+     "CORRIDOR",
+     100,
+     60.46
+    ]
+   ],
+   "schedules": {
+    "vav": [],
+    "rtu": [],
+    "fans": [
+     {
+      "tag": "EF-1",
+      "service": "EXHAUST",
+      "cfm": 300,
+      "esp_in_wg": 0.25,
+      "source_sheet": "M-601",
+      "page": 2,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "RF-1",
+      "service": "RETURN",
+      "cfm": 1400,
+      "esp_in_wg": 0.5,
+      "source_sheet": "M-601",
+      "page": 2,
+      "confidence": "confirmed"
+     }
+    ],
+    "air_devices": [],
+    "heaters": [],
+    "coils": [],
+    "other": []
+   },
+   "flags": [
+    "RF-1 drawn as a box in the duct's pen with its tag: left out of the duct runs (a unit, not duct).",
+    "Tag S1-3 180 says TYP 2; 1 found at its leader: the others are typical of it elsewhere.",
+    "8 duct runs need a look (a size not labeled, or carried from a neighbor)."
+   ],
+   "units": [
+    {
+     "tag": "RF-1",
+     "type": "RF",
+     "xy": [
+      168.89,
+      71.33
+     ],
+     "size": {
+      "l": 53,
+      "w": 32,
+      "h": 18
+     },
+     "dir": [
+      1,
+      0
+     ],
+     "cfm": 1400
+    }
+   ],
+   "spec": {
+    "clear_inside": false,
+    "said": [
+     "DUCT SIZES ARE SHEET METAL SIZES"
+    ]
+   },
+   "runouts": []
+  }
+ ],
+ "job": {
+  "job": {
+   "name": "rules-tags",
+   "source_files": [
+    "rules-tags.pdf"
+   ],
+   "created": "",
+   "engine_version": "1.22"
+  },
+  "sheets": [
+   {
+    "id": "M-102",
+    "page": 1,
+    "kind": "plan",
+    "title": "HVAC - SECOND FLOOR DUCTWORK PLAN",
+    "scale": "1/8\" = 1'-0\"",
+    "text_gate_score": 0.86,
+    "lanes_used": [
+     "A",
+     "C"
+    ]
+   },
+   {
+    "id": "M-601",
+    "page": 2,
+    "kind": "schedule",
+    "title": "MECHANICAL - SCHEDULES",
+    "scale": "",
+    "text_gate_score": 0.85,
+    "lanes_used": [
+     "A",
+     "C"
+    ]
+   }
+  ],
+  "equipment": [
+   {
+    "tag": "EF-1",
+    "type": "EF",
+    "serves": "",
+    "supply_cfm": 300,
+    "source_sheet": "M-601",
+    "lane": "A",
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "RF-1",
+    "type": "RF",
+    "serves": "",
+    "supply_cfm": 1400,
+    "source_sheet": "M-601",
+    "lane": "A",
+    "confidence": "confirmed"
+   }
+  ],
+  "rooms": [
+   {
+    "number": "201",
+    "name": "CLASSROOM",
+    "source_sheet": "M-102",
+    "lane": "A",
+    "confidence": "confirmed",
+    "bbox": [
+     573.4,
+     1237.3,
+     626.6,
+     1257.9
+    ]
+   },
+   {
+    "number": "202",
+    "name": "CLASSROOM",
+    "source_sheet": "M-102",
+    "lane": "A",
+    "confidence": "confirmed",
+    "bbox": [
+     1173.4,
+     1237.3,
+     1226.6,
+     1257.9
+    ]
+   },
+   {
+    "number": "203",
+    "name": "CORRIDOR",
+    "source_sheet": "M-102",
+    "lane": "A",
+    "confidence": "confirmed",
+    "bbox": [
+     877.2,
+     597.3,
+     922.8,
+     617.9
+    ]
+   }
+  ],
+  "terminals": [
+   {
+    "tag": "M-102:S1-1-1",
+    "type": "DIFFUSER",
+    "symbol": "S1-1",
+    "service": "SUPPLY",
+    "cfm": 210,
+    "room": "",
+    "neck": null,
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     491,
+     1031,
+     509,
+     1049
+    ]
+   },
+   {
+    "tag": "M-102:S2-1",
+    "type": "DIFFUSER",
+    "symbol": "S2",
+    "service": "SUPPLY",
+    "cfm": 250,
+    "room": "",
+    "neck": null,
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     691,
+     1031,
+     709,
+     1049
+    ]
+   },
+   {
+    "tag": "M-102:S1-3-1",
+    "type": "DIFFUSER",
+    "symbol": "S1-3",
+    "service": "SUPPLY",
+    "cfm": 180,
+    "room": "",
+    "neck": null,
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     1091,
+     1031,
+     1109,
+     1049
+    ]
+   },
+   {
+    "tag": "M-102:R1-1-1",
+    "type": "GRILLE",
+    "symbol": "R1-1",
+    "service": "RETURN",
+    "cfm": 400,
+    "room": "",
+    "neck": null,
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     591,
+     622,
+     609,
+     640
+    ]
+   },
+   {
+    "tag": "M-102:U-1",
+    "type": "DIFFUSER",
+    "symbol": "",
+    "service": "SUPPLY",
+    "cfm": 150,
+    "room": "",
+    "neck": null,
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     918,
+     1048.3,
+     939.7,
+     1070
+    ]
+   },
+   {
+    "tag": "M-102:SR-1",
+    "type": "DIFFUSER",
+    "symbol": "SR",
+    "service": "SUPPLY",
+    "cfm": 1750,
+    "room": "",
+    "neck": null,
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     1390,
+     933.8,
+     1436.7,
+     980.5
+    ]
+   },
+   {
+    "tag": "M-102:SR-2",
+    "type": "DIFFUSER",
+    "symbol": "SR",
+    "service": "SUPPLY",
+    "cfm": 1750,
+    "room": "",
+    "neck": null,
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     1390,
+     933.8,
+     1436.7,
+     980.5
+    ]
+   },
+   {
+    "tag": "M-102:SR-3",
+    "type": "DIFFUSER",
+    "symbol": "SR",
+    "service": "SUPPLY",
+    "cfm": 1750,
+    "room": "",
+    "neck": null,
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     1390,
+     933.8,
+     1436.7,
+     980.5
+    ]
+   },
+   {
+    "tag": "M-102:SR-4",
+    "type": "DIFFUSER",
+    "symbol": "SR",
+    "service": "SUPPLY",
+    "cfm": 1750,
+    "room": "",
+    "neck": null,
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     1390,
+     933.8,
+     1436.7,
+     980.5
+    ]
+   },
+   {
+    "tag": "M-102:U-2",
+    "type": "DIFFUSER",
+    "symbol": "",
+    "service": "SUPPLY",
+    "cfm": 545,
+    "room": "",
+    "neck": null,
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     1030,
+     602.1,
+     1071.1,
+     643.2
+    ]
+   }
+  ],
+  "duct_runs": [
+   {
+    "id": "M-102:RA-1",
+    "service": "RA",
+    "shape": "rect",
+    "size": "16x10",
+    "polyline_ft": [
+     [
+      166.67,
+      71.33
+     ],
+     [
+      33.33,
+      71.33
+     ]
+    ],
+    "from": "RF-1",
+    "to": "",
+    "note": "",
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     300,
+     700,
+     1500,
+     700
+    ]
+   },
+   {
+    "id": "M-102:RA-4",
+    "service": "RA",
+    "shape": "rect",
+    "size": "16x16",
+    "polyline_ft": [
+     [
+      171.11,
+      71.33
+     ],
+     [
+      183.33,
+      71.33
+     ]
+    ],
+    "from": "RF-1",
+    "to": "",
+    "note": "size not labeled: taken as drawn (16\" wide, 12'-3\" long); system: return, by the fan it ends at",
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     1540,
+     700,
+     1650,
+     700
+    ]
+   },
+   {
+    "id": "M-102:SA-1",
+    "service": "SA",
+    "shape": "rect",
+    "size": "20x12",
+    "polyline_ft": [
+     [
+      33.33,
+      93.56
+     ],
+     [
+      166.67,
+      93.56
+     ]
+    ],
+    "from": "",
+    "to": "",
+    "note": "",
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     300,
+     900,
+     1500,
+     900
+    ]
+   },
+   {
+    "id": "M-102:SA-5",
+    "service": "SA",
+    "shape": "rect",
+    "size": "10x10",
+    "polyline_ft": [
+     [
+      144.44,
+      93.56
+     ],
+     [
+      144.44,
+      108.11
+     ]
+    ],
+    "from": "SA-1",
+    "to": "",
+    "note": "size not labeled: taken as drawn (10\" wide, 14'-7\" long)",
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     1300,
+     900,
+     1300,
+     1031
+    ]
+   },
+   {
+    "id": "M-102:SA-2",
+    "service": "SA",
+    "shape": "rect",
+    "size": "10x10",
+    "polyline_ft": [
+     [
+      122.22,
+      93.56
+     ],
+     [
+      122.22,
+      109.11
+     ]
+    ],
+    "from": "SA-1",
+    "to": "",
+    "note": "size not labeled: taken as drawn (10\" wide, 15'-7\" long)",
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     1100,
+     900,
+     1100,
+     1040
+    ]
+   },
+   {
+    "id": "M-102:RA-3",
+    "service": "RA",
+    "shape": "rect",
+    "size": "10x10",
+    "polyline_ft": [
+     [
+      111.11,
+      71.33
+     ],
+     [
+      111.11,
+      64.67
+     ]
+    ],
+    "from": "RA-1",
+    "to": "",
+    "note": "size not labeled: taken as drawn (10\" wide, 6'-8\" long)",
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     1000,
+     640,
+     1000,
+     700
+    ]
+   },
+   {
+    "id": "M-102:SA-6",
+    "service": "SA",
+    "shape": "rect",
+    "size": "10x10",
+    "polyline_ft": [
+     [
+      100,
+      93.56
+     ],
+     [
+      100,
+      108.11
+     ]
+    ],
+    "from": "SA-1",
+    "to": "",
+    "note": "size not labeled: taken as drawn (10\" wide, 14'-7\" long)",
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     900,
+     900,
+     900,
+     1031
+    ]
+   },
+   {
+    "id": "M-102:SA-3",
+    "service": "SA",
+    "shape": "rect",
+    "size": "10x10",
+    "polyline_ft": [
+     [
+      77.78,
+      93.56
+     ],
+     [
+      77.78,
+      109.11
+     ]
+    ],
+    "from": "SA-1",
+    "to": "",
+    "note": "size not labeled: taken as drawn (10\" wide, 15'-7\" long)",
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     700,
+     900,
+     700,
+     1040
+    ]
+   },
+   {
+    "id": "M-102:RA-2",
+    "service": "RA",
+    "shape": "rect",
+    "size": "10x10",
+    "polyline_ft": [
+     [
+      66.67,
+      71.33
+     ],
+     [
+      66.67,
+      63.67
+     ]
+    ],
+    "from": "RA-1",
+    "to": "",
+    "note": "size not labeled: taken as drawn (10\" wide, 7'-8\" long)",
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     600,
+     631,
+     600,
+     700
+    ]
+   },
+   {
+    "id": "M-102:SA-4",
+    "service": "SA",
+    "shape": "rect",
+    "size": "10x10",
+    "polyline_ft": [
+     [
+      55.56,
+      93.56
+     ],
+     [
+      55.56,
+      109.11
+     ]
+    ],
+    "from": "SA-1",
+    "to": "",
+    "note": "size not labeled: taken as drawn (10\" wide, 15'-7\" long)",
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     500,
+     900,
+     500,
+     1040
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "text": "The notes say the duct sizes shown are sheet metal sizes: a lined duct is made as drawn."
+   },
+   {
+    "text": "No air device schedule was found: devices are counted by their tags only."
+   }
+  ]
+ },
+ "csv": "AlmostTakeoff 1.22,rules-tags.pdf\r\n\r\nSHEETS\r\nPage,Sheet,Title,Kind,Text\r\n1,M-102,HVAC - SECOND FLOOR DUCTWORK PLAN,plan,text layer\r\n2,M-601,MECHANICAL - SCHEDULES,schedule,text layer\r\n\r\nFAN SCHEDULE (M-601)\r\nTAG,SERVICE,CFM,E.S.P. IN. W.,GR .PM\r\nEF-1,EXHAUST,300,0.25,\"1,200\"\r\nRF-1,RETURN,\"1,400\",0.50,\"1,100\"\r\n\r\n\"M-102 SECOND FLOOR DUCTWORK PLAN (1/8\"\" = 1'-0\"\")\"\r\nAIR DEVICES,Type,Service,CFM,Room,VAV,Status,Note\r\nS1-1-1,S1-1,SA,210,,,confirmed,\r\nS2-1,S2,SA,250,,,confirmed,\r\nS1-3-1,S1-3,SA,180,,,confirmed,\r\nR1-1-1,R1-1,RA,400,,,confirmed,\r\nU-1,,SA,150,,,review,counted from its tag: the symbol was not found\r\nSR-1,SR,SA,1750,,,review,counted from its tag: the symbol was not found\r\nSR-2,SR,SA,1750,,,review,counted from its tag: the symbol was not found\r\nSR-3,SR,SA,1750,,,review,counted from its tag: the symbol was not found\r\nSR-4,SR,SA,1750,,,review,counted from its tag: the symbol was not found\r\nU-2,,SA,545,,,review,counted from its tag: the symbol was not found\r\nTotals,Type,CFM,Count\r\n,?,150,1\r\n,?,545,1\r\n,R1-1,400,1\r\n,S1-1,210,1\r\n,S1-3,180,1\r\n,S2,250,1\r\n,SR,1750,4\r\nDUCT RUNS,System,Size,Length (ft),From,To,Status\r\nRA-1,RA,16×10,133.3,unit RF-1,cap,confirmed\r\nRA-4,RA,16×16,12.2,unit RF-1,cap,review\r\nSA-1,SA,20×12,133.3,cap,cap,confirmed\r\nSA-5,SA,10×10,14.5,tap SA-1,cap,review\r\nSA-2,SA,10×10,15.5,tap SA-1,drop S1-3-1,review\r\nRA-3,RA,10×10,6.7,tap RA-1,open,review\r\nSA-6,SA,10×10,14.5,tap SA-1,cap,review\r\nSA-3,SA,10×10,15.5,tap SA-1,drop S2-1,review\r\nRA-2,RA,10×10,7.7,tap RA-1,drop R1-1-1,review\r\nSA-4,SA,10×10,15.5,tap SA-1,drop S1-1-1,review\r\nDuct by size,Size,Length (ft)\r\n,RA 10×10,14.3\r\n,RA 16×10,133.3\r\n,RA 16×16,12.2\r\n,SA 10×10,75.7\r\n,SA 20×12,133.3\r\nFittings (as drawn),Kind,Count\r\n,Tap / tee,7\r\n,End cap,6\r\nVAV BOXES,Tag,Max CFM,Inlet\r\nROOMS,Number,Name\r\n,201,CLASSROOM\r\n,202,CLASSROOM\r\n,203,CORRIDOR\r\n\r\nNOTES\r\nThe notes say the duct sizes shown are sheet metal sizes: a lined duct is made as drawn.\r\nNo air device schedule was found: devices are counted by their tags only.\r\n"
+}

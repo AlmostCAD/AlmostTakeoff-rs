@@ -1,0 +1,5 @@
+*.pdf binary
+*.json text eol=lf
+*.rs text eol=lf
+*.dxf binary
+vendor/** -text

@@ -1,0 +1,1819 @@
+{
+ "set": "rules-pens",
+ "file": "rules-pens.pdf",
+ "takeoffSchedules": {
+  "vav": [],
+  "rtu": [],
+  "fans": [],
+  "air_devices": [],
+  "heaters": [],
+  "coils": [],
+  "other": []
+ },
+ "vdRunouts": false,
+ "spec": null,
+ "sheets": [
+  {
+   "n": 1,
+   "number": "M-103",
+   "kind": "plan",
+   "planWhy": "",
+   "turned": 0,
+   "w": 2448,
+   "h": 1584,
+   "frame": {
+    "rotate": 0,
+    "shown": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "userView": [
+     0,
+     0,
+     2448,
+     1584
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "number": "M-104",
+   "kind": "plan",
+   "planWhy": "",
+   "turned": 0,
+   "w": 2448,
+   "h": 1584,
+   "frame": {
+    "rotate": 0,
+    "shown": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "userView": [
+     0,
+     0,
+     2448,
+     1584
+    ]
+   }
+  }
+ ],
+ "flags": [
+  "No air device schedule was found: devices are counted by their tags only."
+ ],
+ "designs": [
+  {
+   "job": "M-103 HVAC - THIRD FLOOR PLAN",
+   "job_no": "",
+   "rev": "",
+   "engine": "AlmostTakeoff 1.22",
+   "source": "rules-pens.pdf M-103 (HVAC - THIRD FLOOR PLAN)",
+   "ref": "",
+   "sheet": {
+    "name": "M-103",
+    "file": "rules-pens.pdf",
+    "page": 1,
+    "scale": "1/4\" = 1'-0\"",
+    "origin_pt": [
+     0,
+     51
+    ],
+    "pt_per_ft": 18,
+    "view_pt": [
+     0,
+     51.1,
+     2249.5,
+     1546.5
+    ]
+   },
+   "scope": {
+    "drawing": "M-103"
+   },
+   "air_types": {},
+   "runs": [
+    {
+     "id": "SA-2",
+     "src": 0,
+     "sys": "SA",
+     "sys_from": "default",
+     "pts": [
+      [
+       16.67,
+       25.19
+      ],
+      [
+       38.89,
+       25.19
+      ]
+     ],
+     "sizes": [
+      [
+       6,
+       6
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "open"
+     },
+     "note": "size not labeled: taken as drawn (6\" wide, 22'-3\" long)",
+     "dtype": null,
+     "source_sheet": "M-103",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      300,
+      504.5,
+      700,
+      504.5
+     ]
+    },
+    {
+     "id": "SA-1",
+     "src": 1,
+     "sys": "SA",
+     "sys_from": "label",
+     "pts": [
+      [
+       88.89,
+       30.5
+      ],
+      [
+       88.89,
+       41.61
+      ],
+      [
+       16.67,
+       41.61
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ],
+      [
+       20,
+       14
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "size not labeled: taken as drawn (piece 1 of 2, 10\" wide, 11'-1\" long)",
+     "dtype": null,
+     "source_sheet": "M-103",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      300,
+      600,
+      1600,
+      800
+     ]
+    },
+    {
+     "id": "SA-3",
+     "src": 2,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       77.78,
+       41.61
+      ],
+      [
+       77.78,
+       52.72
+      ]
+     ],
+     "sizes": [
+      [
+       8,
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "size not labeled: taken as drawn (8\" wide, 11'-1\" long)",
+     "dtype": null,
+     "source_sheet": "M-103",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1400,
+      800,
+      1400,
+      1000
+     ]
+    },
+    {
+     "id": "SA-4",
+     "src": 3,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       61.11,
+       41.61
+      ],
+      [
+       61.11,
+       52.72
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 11'-1\" long)",
+     "dtype": null,
+     "source_sheet": "M-103",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1100,
+      800,
+      1100,
+      1000
+     ]
+    },
+    {
+     "id": "SA-5",
+     "src": 4,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       44.44,
+       41.61
+      ],
+      [
+       44.44,
+       52.72
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 11'-1\" long)",
+     "dtype": null,
+     "source_sheet": "M-103",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      800,
+      800,
+      800,
+      1000
+     ]
+    },
+    {
+     "id": "SA-6",
+     "src": 5,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       27.78,
+       41.61
+      ],
+      [
+       27.78,
+       52.72
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       12
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "size not labeled: taken as drawn (12\" wide, 11'-1\" long)",
+     "dtype": null,
+     "source_sheet": "M-103",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      500,
+      800,
+      500,
+      1000
+     ]
+    }
+   ],
+   "vavs": [],
+   "terminals": [],
+   "collars": [],
+   "rooms": [],
+   "schedules": {
+    "vav": [],
+    "rtu": [],
+    "fans": [],
+    "air_devices": [],
+    "heaters": [],
+    "coils": [],
+    "other": []
+   },
+   "flags": [
+    "6 duct runs need a look (a size not labeled, or carried from a neighbor)."
+   ]
+  },
+  {
+   "job": "M-104 HVAC - ROOF PLAN",
+   "job_no": "",
+   "rev": "",
+   "engine": "AlmostTakeoff 1.22",
+   "source": "rules-pens.pdf M-104 (HVAC - ROOF PLAN)",
+   "ref": "",
+   "sheet": {
+    "name": "M-104",
+    "file": "rules-pens.pdf",
+    "page": 2,
+    "scale": "1/4\" = 1'-0\"",
+    "origin_pt": [
+     0,
+     51
+    ],
+    "pt_per_ft": 18,
+    "view_pt": [
+     0,
+     51.1,
+     2249.5,
+     1546.5
+    ]
+   },
+   "scope": {
+    "drawing": "M-104"
+   },
+   "air_types": {},
+   "runs": [
+    {
+     "id": "SA-1",
+     "src": 0,
+     "sys": "SA",
+     "sys_from": "label",
+     "pts": [
+      [
+       16.67,
+       41.61
+      ],
+      [
+       77.78,
+       41.61
+      ]
+     ],
+     "sizes": [
+      [
+       24,
+       12
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "cap"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-104",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      300,
+      800,
+      1400,
+      800
+     ]
+    },
+    {
+     "id": "SA-2",
+     "src": 1,
+     "sys": "SA",
+     "sys_from": "label",
+     "pts": [
+      [
+       61.11,
+       41.61
+      ],
+      [
+       61.11,
+       52.72
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-104",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1100,
+      800,
+      1100,
+      1000
+     ]
+    },
+    {
+     "id": "SA-3",
+     "src": 2,
+     "sys": "SA",
+     "sys_from": "label",
+     "pts": [
+      [
+       38.89,
+       41.61
+      ],
+      [
+       38.89,
+       52.72
+      ]
+     ],
+     "sizes": [
+      [
+       14,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-104",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      700,
+      800,
+      700,
+      1000
+     ]
+    }
+   ],
+   "vavs": [],
+   "terminals": [],
+   "collars": [],
+   "rooms": [],
+   "schedules": {
+    "vav": [],
+    "rtu": [],
+    "fans": [],
+    "air_devices": [],
+    "heaters": [],
+    "coils": [],
+    "other": []
+   },
+   "flags": [
+    "The duct sizes written on this view are drawn at 1/4\" = 1'-0\", not at its title's 1/8\" = 1'-0\": read at 1/4\" = 1'-0\". Check the sheet's scale against a dimension you know."
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "page": 1,
+   "sheet": "M-103",
+   "title": "HVAC - THIRD FLOOR PLAN",
+   "ppf": 18,
+   "plans": [
+    0
+   ]
+  },
+  {
+   "page": 2,
+   "sheet": "M-104",
+   "title": "HVAC - ROOF PLAN",
+   "ppf": 18,
+   "plans": [
+    1
+   ]
+  }
+ ],
+ "sheetDesigns": [
+  {
+   "job": "M-103 HVAC - THIRD FLOOR PLAN",
+   "job_no": "",
+   "rev": "",
+   "engine": "AlmostTakeoff 1.22",
+   "source": "rules-pens.pdf M-103 (HVAC - THIRD FLOOR PLAN)",
+   "ref": "",
+   "sheet": {
+    "name": "M-103",
+    "file": "rules-pens.pdf",
+    "page": 1,
+    "scale": "1/4\" = 1'-0\"",
+    "origin_pt": [
+     0,
+     51
+    ],
+    "pt_per_ft": 18
+   },
+   "scope": {
+    "drawing": "M-103"
+   },
+   "air_types": {},
+   "runs": [
+    {
+     "id": "SA-2",
+     "src": 0,
+     "sys": "SA",
+     "sys_from": "default",
+     "pts": [
+      [
+       16.67,
+       25.19
+      ],
+      [
+       38.89,
+       25.19
+      ]
+     ],
+     "sizes": [
+      [
+       6,
+       6
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "open"
+     },
+     "note": "size not labeled: taken as drawn (6\" wide, 22'-3\" long)",
+     "dtype": null,
+     "source_sheet": "M-103",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      300,
+      504.5,
+      700,
+      504.5
+     ]
+    },
+    {
+     "id": "SA-1",
+     "src": 1,
+     "sys": "SA",
+     "sys_from": "label",
+     "pts": [
+      [
+       88.89,
+       30.5
+      ],
+      [
+       88.89,
+       41.61
+      ],
+      [
+       16.67,
+       41.61
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ],
+      [
+       20,
+       14
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "size not labeled: taken as drawn (piece 1 of 2, 10\" wide, 11'-1\" long)",
+     "dtype": null,
+     "source_sheet": "M-103",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      300,
+      600,
+      1600,
+      800
+     ]
+    },
+    {
+     "id": "SA-3",
+     "src": 2,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       77.78,
+       41.61
+      ],
+      [
+       77.78,
+       52.72
+      ]
+     ],
+     "sizes": [
+      [
+       8,
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "size not labeled: taken as drawn (8\" wide, 11'-1\" long)",
+     "dtype": null,
+     "source_sheet": "M-103",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1400,
+      800,
+      1400,
+      1000
+     ]
+    },
+    {
+     "id": "SA-4",
+     "src": 3,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       61.11,
+       41.61
+      ],
+      [
+       61.11,
+       52.72
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 11'-1\" long)",
+     "dtype": null,
+     "source_sheet": "M-103",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1100,
+      800,
+      1100,
+      1000
+     ]
+    },
+    {
+     "id": "SA-5",
+     "src": 4,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       44.44,
+       41.61
+      ],
+      [
+       44.44,
+       52.72
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 11'-1\" long)",
+     "dtype": null,
+     "source_sheet": "M-103",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      800,
+      800,
+      800,
+      1000
+     ]
+    },
+    {
+     "id": "SA-6",
+     "src": 5,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       27.78,
+       41.61
+      ],
+      [
+       27.78,
+       52.72
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       12
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "size not labeled: taken as drawn (12\" wide, 11'-1\" long)",
+     "dtype": null,
+     "source_sheet": "M-103",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      500,
+      800,
+      500,
+      1000
+     ]
+    }
+   ],
+   "vavs": [],
+   "terminals": [],
+   "collars": [],
+   "rooms": [],
+   "schedules": {
+    "vav": [],
+    "rtu": [],
+    "fans": [],
+    "air_devices": [],
+    "heaters": [],
+    "coils": [],
+    "other": []
+   },
+   "flags": [
+    "6 duct runs need a look (a size not labeled, or carried from a neighbor)."
+   ]
+  },
+  {
+   "job": "M-104 HVAC - ROOF PLAN",
+   "job_no": "",
+   "rev": "",
+   "engine": "AlmostTakeoff 1.22",
+   "source": "rules-pens.pdf M-104 (HVAC - ROOF PLAN)",
+   "ref": "",
+   "sheet": {
+    "name": "M-104",
+    "file": "rules-pens.pdf",
+    "page": 2,
+    "scale": "1/4\" = 1'-0\"",
+    "origin_pt": [
+     0,
+     51
+    ],
+    "pt_per_ft": 18
+   },
+   "scope": {
+    "drawing": "M-104"
+   },
+   "air_types": {},
+   "runs": [
+    {
+     "id": "SA-1",
+     "src": 0,
+     "sys": "SA",
+     "sys_from": "label",
+     "pts": [
+      [
+       16.67,
+       41.61
+      ],
+      [
+       77.78,
+       41.61
+      ]
+     ],
+     "sizes": [
+      [
+       24,
+       12
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "cap"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-104",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      300,
+      800,
+      1400,
+      800
+     ]
+    },
+    {
+     "id": "SA-2",
+     "src": 1,
+     "sys": "SA",
+     "sys_from": "label",
+     "pts": [
+      [
+       61.11,
+       41.61
+      ],
+      [
+       61.11,
+       52.72
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-104",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1100,
+      800,
+      1100,
+      1000
+     ]
+    },
+    {
+     "id": "SA-3",
+     "src": 2,
+     "sys": "SA",
+     "sys_from": "label",
+     "pts": [
+      [
+       38.89,
+       41.61
+      ],
+      [
+       38.89,
+       52.72
+      ]
+     ],
+     "sizes": [
+      [
+       14,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-104",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      700,
+      800,
+      700,
+      1000
+     ]
+    }
+   ],
+   "vavs": [],
+   "terminals": [],
+   "collars": [],
+   "rooms": [],
+   "schedules": {
+    "vav": [],
+    "rtu": [],
+    "fans": [],
+    "air_devices": [],
+    "heaters": [],
+    "coils": [],
+    "other": []
+   },
+   "flags": [
+    "The duct sizes written on this view are drawn at 1/4\" = 1'-0\", not at its title's 1/8\" = 1'-0\": read at 1/4\" = 1'-0\". Check the sheet's scale against a dimension you know."
+   ]
+  }
+ ],
+ "forAlmostcad": [
+  {
+   "job": "M-103 HVAC - THIRD FLOOR PLAN",
+   "job_no": "",
+   "rev": "",
+   "engine": "AlmostTakeoff 1.22",
+   "source": "rules-pens.pdf M-103 (HVAC - THIRD FLOOR PLAN)",
+   "ref": "",
+   "sheet": {
+    "name": "M-103",
+    "file": "rules-pens.pdf",
+    "page": 1,
+    "scale": "1/4\" = 1'-0\"",
+    "origin_pt": [
+     0,
+     51
+    ],
+    "pt_per_ft": 18
+   },
+   "scope": {
+    "drawing": "M-103"
+   },
+   "air_types": {},
+   "runs": [
+    {
+     "id": "SA-2",
+     "src": 0,
+     "sys": "SA",
+     "sys_from": "default",
+     "pts": [
+      [
+       16.67,
+       25.19
+      ],
+      [
+       38.89,
+       25.19
+      ]
+     ],
+     "sizes": [
+      [
+       6,
+       6
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "open"
+     },
+     "note": "size not labeled: taken as drawn (6\" wide, 22'-3\" long)",
+     "dtype": null,
+     "source_sheet": "M-103",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      300,
+      504.5,
+      700,
+      504.5
+     ]
+    },
+    {
+     "id": "SA-1",
+     "src": 1,
+     "sys": "SA",
+     "sys_from": "label",
+     "pts": [
+      [
+       88.89,
+       30.5
+      ],
+      [
+       88.89,
+       41.61
+      ],
+      [
+       16.67,
+       41.61
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ],
+      [
+       20,
+       14
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "size not labeled: taken as drawn (piece 1 of 2, 10\" wide, 11'-1\" long)",
+     "dtype": null,
+     "source_sheet": "M-103",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      300,
+      600,
+      1600,
+      800
+     ]
+    },
+    {
+     "id": "SA-3",
+     "src": 2,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       77.78,
+       41.61
+      ],
+      [
+       77.78,
+       52.72
+      ]
+     ],
+     "sizes": [
+      [
+       8,
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "size not labeled: taken as drawn (8\" wide, 11'-1\" long)",
+     "dtype": null,
+     "source_sheet": "M-103",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1400,
+      800,
+      1400,
+      1000
+     ]
+    },
+    {
+     "id": "SA-4",
+     "src": 3,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       61.11,
+       41.61
+      ],
+      [
+       61.11,
+       52.72
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 11'-1\" long)",
+     "dtype": null,
+     "source_sheet": "M-103",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1100,
+      800,
+      1100,
+      1000
+     ]
+    },
+    {
+     "id": "SA-5",
+     "src": 4,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       44.44,
+       41.61
+      ],
+      [
+       44.44,
+       52.72
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "size not labeled: taken as drawn (10\" wide, 11'-1\" long)",
+     "dtype": null,
+     "source_sheet": "M-103",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      800,
+      800,
+      800,
+      1000
+     ]
+    },
+    {
+     "id": "SA-6",
+     "src": 5,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       27.78,
+       41.61
+      ],
+      [
+       27.78,
+       52.72
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       12
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "size not labeled: taken as drawn (12\" wide, 11'-1\" long)",
+     "dtype": null,
+     "source_sheet": "M-103",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      500,
+      800,
+      500,
+      1000
+     ]
+    }
+   ],
+   "vavs": [],
+   "terminals": [],
+   "collars": [],
+   "rooms": [],
+   "schedules": {
+    "vav": [],
+    "rtu": [],
+    "fans": [],
+    "air_devices": [],
+    "heaters": [],
+    "coils": [],
+    "other": []
+   },
+   "flags": [
+    "6 duct runs need a look (a size not labeled, or carried from a neighbor)."
+   ],
+   "runouts": []
+  },
+  {
+   "job": "M-104 HVAC - ROOF PLAN",
+   "job_no": "",
+   "rev": "",
+   "engine": "AlmostTakeoff 1.22",
+   "source": "rules-pens.pdf M-104 (HVAC - ROOF PLAN)",
+   "ref": "",
+   "sheet": {
+    "name": "M-104",
+    "file": "rules-pens.pdf",
+    "page": 2,
+    "scale": "1/4\" = 1'-0\"",
+    "origin_pt": [
+     0,
+     51
+    ],
+    "pt_per_ft": 18
+   },
+   "scope": {
+    "drawing": "M-104"
+   },
+   "air_types": {},
+   "runs": [
+    {
+     "id": "SA-1",
+     "src": 0,
+     "sys": "SA",
+     "sys_from": "label",
+     "pts": [
+      [
+       16.67,
+       41.61
+      ],
+      [
+       77.78,
+       41.61
+      ]
+     ],
+     "sizes": [
+      [
+       24,
+       12
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "cap"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-104",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      300,
+      800,
+      1400,
+      800
+     ]
+    },
+    {
+     "id": "SA-2",
+     "src": 1,
+     "sys": "SA",
+     "sys_from": "label",
+     "pts": [
+      [
+       61.11,
+       41.61
+      ],
+      [
+       61.11,
+       52.72
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-104",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1100,
+      800,
+      1100,
+      1000
+     ]
+    },
+    {
+     "id": "SA-3",
+     "src": 2,
+     "sys": "SA",
+     "sys_from": "label",
+     "pts": [
+      [
+       38.89,
+       41.61
+      ],
+      [
+       38.89,
+       52.72
+      ]
+     ],
+     "sizes": [
+      [
+       14,
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-104",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      700,
+      800,
+      700,
+      1000
+     ]
+    }
+   ],
+   "vavs": [],
+   "terminals": [],
+   "collars": [],
+   "rooms": [],
+   "schedules": {
+    "vav": [],
+    "rtu": [],
+    "fans": [],
+    "air_devices": [],
+    "heaters": [],
+    "coils": [],
+    "other": []
+   },
+   "flags": [
+    "The duct sizes written on this view are drawn at 1/4\" = 1'-0\", not at its title's 1/8\" = 1'-0\": read at 1/4\" = 1'-0\". Check the sheet's scale against a dimension you know."
+   ],
+   "runouts": []
+  }
+ ],
+ "job": {
+  "job": {
+   "name": "rules-pens",
+   "source_files": [
+    "rules-pens.pdf"
+   ],
+   "created": "",
+   "engine_version": "1.22"
+  },
+  "sheets": [
+   {
+    "id": "M-103",
+    "page": 1,
+    "kind": "plan",
+    "title": "HVAC - THIRD FLOOR PLAN",
+    "scale": "1/4\" = 1'-0\"",
+    "text_gate_score": 0.92,
+    "lanes_used": [
+     "A",
+     "C"
+    ]
+   },
+   {
+    "id": "M-104",
+    "page": 2,
+    "kind": "plan",
+    "title": "HVAC - ROOF PLAN",
+    "scale": "1/8\" = 1'-0\"",
+    "text_gate_score": 0.9,
+    "lanes_used": [
+     "A",
+     "C"
+    ]
+   }
+  ],
+  "equipment": [],
+  "rooms": [],
+  "terminals": [],
+  "duct_runs": [
+   {
+    "id": "M-103:SA-2",
+    "service": "SA",
+    "shape": "rect",
+    "size": "6x6",
+    "polyline_ft": [
+     [
+      16.67,
+      25.19
+     ],
+     [
+      38.89,
+      25.19
+     ]
+    ],
+    "from": "",
+    "to": "",
+    "note": "size not labeled: taken as drawn (6\" wide, 22'-3\" long)",
+    "source_sheet": "M-103",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     300,
+     504.5,
+     700,
+     504.5
+    ]
+   },
+   {
+    "id": "M-103:SA-1.1",
+    "service": "SA",
+    "shape": "rect",
+    "size": "10x10",
+    "polyline_ft": [
+     [
+      88.89,
+      30.5
+     ],
+     [
+      88.89,
+      41.61
+     ]
+    ],
+    "from": "",
+    "to": "",
+    "note": "size not labeled: taken as drawn (piece 1 of 2, 10\" wide, 11'-1\" long)",
+    "source_sheet": "M-103",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     300,
+     600,
+     1600,
+     800
+    ]
+   },
+   {
+    "id": "M-103:SA-1.2",
+    "service": "SA",
+    "shape": "rect",
+    "size": "20x14",
+    "polyline_ft": [
+     [
+      88.89,
+      41.61
+     ],
+     [
+      16.67,
+      41.61
+     ]
+    ],
+    "from": "",
+    "to": "",
+    "note": "size not labeled: taken as drawn (piece 1 of 2, 10\" wide, 11'-1\" long)",
+    "source_sheet": "M-103",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     300,
+     600,
+     1600,
+     800
+    ]
+   },
+   {
+    "id": "M-103:SA-3",
+    "service": "SA",
+    "shape": "rect",
+    "size": "8x8",
+    "polyline_ft": [
+     [
+      77.78,
+      41.61
+     ],
+     [
+      77.78,
+      52.72
+     ]
+    ],
+    "from": "SA-1",
+    "to": "",
+    "note": "size not labeled: taken as drawn (8\" wide, 11'-1\" long)",
+    "source_sheet": "M-103",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     1400,
+     800,
+     1400,
+     1000
+    ]
+   },
+   {
+    "id": "M-103:SA-4",
+    "service": "SA",
+    "shape": "rect",
+    "size": "10x10",
+    "polyline_ft": [
+     [
+      61.11,
+      41.61
+     ],
+     [
+      61.11,
+      52.72
+     ]
+    ],
+    "from": "SA-1",
+    "to": "",
+    "note": "size not labeled: taken as drawn (10\" wide, 11'-1\" long)",
+    "source_sheet": "M-103",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     1100,
+     800,
+     1100,
+     1000
+    ]
+   },
+   {
+    "id": "M-103:SA-5",
+    "service": "SA",
+    "shape": "rect",
+    "size": "10x10",
+    "polyline_ft": [
+     [
+      44.44,
+      41.61
+     ],
+     [
+      44.44,
+      52.72
+     ]
+    ],
+    "from": "SA-1",
+    "to": "",
+    "note": "size not labeled: taken as drawn (10\" wide, 11'-1\" long)",
+    "source_sheet": "M-103",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     800,
+     800,
+     800,
+     1000
+    ]
+   },
+   {
+    "id": "M-103:SA-6",
+    "service": "SA",
+    "shape": "rect",
+    "size": "12x12",
+    "polyline_ft": [
+     [
+      27.78,
+      41.61
+     ],
+     [
+      27.78,
+      52.72
+     ]
+    ],
+    "from": "SA-1",
+    "to": "",
+    "note": "size not labeled: taken as drawn (12\" wide, 11'-1\" long)",
+    "source_sheet": "M-103",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     500,
+     800,
+     500,
+     1000
+    ]
+   },
+   {
+    "id": "M-104:SA-1",
+    "service": "SA",
+    "shape": "rect",
+    "size": "24x12",
+    "polyline_ft": [
+     [
+      16.67,
+      41.61
+     ],
+     [
+      77.78,
+      41.61
+     ]
+    ],
+    "from": "",
+    "to": "",
+    "note": "",
+    "source_sheet": "M-104",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     300,
+     800,
+     1400,
+     800
+    ]
+   },
+   {
+    "id": "M-104:SA-2",
+    "service": "SA",
+    "shape": "rect",
+    "size": "12x8",
+    "polyline_ft": [
+     [
+      61.11,
+      41.61
+     ],
+     [
+      61.11,
+      52.72
+     ]
+    ],
+    "from": "SA-1",
+    "to": "",
+    "note": "",
+    "source_sheet": "M-104",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     1100,
+     800,
+     1100,
+     1000
+    ]
+   },
+   {
+    "id": "M-104:SA-3",
+    "service": "SA",
+    "shape": "rect",
+    "size": "14x10",
+    "polyline_ft": [
+     [
+      38.89,
+      41.61
+     ],
+     [
+      38.89,
+      52.72
+     ]
+    ],
+    "from": "SA-1",
+    "to": "",
+    "note": "",
+    "source_sheet": "M-104",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     700,
+     800,
+     700,
+     1000
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "text": "No air device schedule was found: devices are counted by their tags only."
+   }
+  ]
+ },
+ "csv": "AlmostTakeoff 1.22,rules-pens.pdf\r\n\r\nSHEETS\r\nPage,Sheet,Title,Kind,Text\r\n1,M-103,HVAC - THIRD FLOOR PLAN,plan,text layer\r\n2,M-104,HVAC - ROOF PLAN,plan,text layer\r\n\r\n\"M-103 HVAC - THIRD FLOOR PLAN (1/4\"\" = 1'-0\"\")\"\r\nAIR DEVICES,Type,Service,CFM,Room,VAV,Status,Note\r\nTotals,Type,CFM,Count\r\nDUCT RUNS,System,Size,Length (ft),From,To,Status\r\nSA-2,SA,6×6,22.2,open,open,review\r\nSA-1,SA,10×10 > 20×14,83.3,open,cap,review\r\nSA-3,SA,8×8,11.1,tap SA-1,cap,review\r\nSA-4,SA,10×10,11.1,tap SA-1,cap,review\r\nSA-5,SA,10×10,11.1,tap SA-1,cap,review\r\nSA-6,SA,12×12,11.1,tap SA-1,cap,review\r\nDuct by size,Size,Length (ft)\r\n,SA 10×10,33.3\r\n,SA 12×12,11.1\r\n,SA 20×14,72.2\r\n,SA 6×6,22.2\r\n,SA 8×8,11.1\r\nFittings (as drawn),Kind,Count\r\n,Elbow 90°,1\r\n,Tap / tee,4\r\n,End cap,5\r\nVAV BOXES,Tag,Max CFM,Inlet\r\nROOMS,Number,Name\r\n\r\n\"M-104 HVAC - ROOF PLAN (1/8\"\" = 1'-0\"\")\"\r\nAIR DEVICES,Type,Service,CFM,Room,VAV,Status,Note\r\nTotals,Type,CFM,Count\r\nDUCT RUNS,System,Size,Length (ft),From,To,Status\r\nSA-1,SA,24×12,61.1,cap,cap,confirmed\r\nSA-2,SA,12×8,11.1,tap SA-1,cap,confirmed\r\nSA-3,SA,14×10,11.1,tap SA-1,cap,confirmed\r\nDuct by size,Size,Length (ft)\r\n,SA 12×8,11.1\r\n,SA 14×10,11.1\r\n,SA 24×12,61.1\r\nFittings (as drawn),Kind,Count\r\n,Tap / tee,2\r\n,End cap,4\r\nVAV BOXES,Tag,Max CFM,Inlet\r\nROOMS,Number,Name\r\n\r\nNOTES\r\nNo air device schedule was found: devices are counted by their tags only.\r\n"
+}

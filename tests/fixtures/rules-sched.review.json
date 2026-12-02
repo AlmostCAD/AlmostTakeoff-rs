@@ -1,0 +1,1152 @@
+{
+ "set": "rules-sched",
+ "sheets": [
+  {
+   "n": 1,
+   "number": "M-601",
+   "kindWord": "Schedules",
+   "read": true,
+   "chars": {
+    "read": 856,
+    "total": 856
+   }
+  },
+  {
+   "n": 2,
+   "number": "M-102",
+   "kindWord": "Plan",
+   "read": true,
+   "chars": {
+    "read": 186,
+    "total": 186
+   }
+  }
+ ],
+ "lists": [
+  {
+   "id": "s0",
+   "group": "schedules",
+   "kind": "rtu",
+   "label": "Rooftop units · M-601",
+   "title": "ROOFTOP UNIT SCHEDULE",
+   "unit": "rows",
+   "sheets": [
+    "M-601"
+   ],
+   "columns": [
+    "tag",
+    "max_supply_cfm",
+    "min_oa_cfm",
+    "tons"
+   ],
+   "rows": [
+    {
+     "id": "s0:RTU-1",
+     "label": "RTU-1",
+     "page": 1,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "tag": "RTU-1",
+      "area_served": "GYM",
+      "max_supply_cfm": "6,000",
+      "min_oa_cfm": "1,500",
+      "tons": "15"
+     },
+     "fields": [
+      {
+       "key": "tag",
+       "type": "text",
+       "rule": "tag"
+      },
+      {
+       "key": "area_served",
+       "type": "text",
+       "rule": "area_served"
+      },
+      {
+       "key": "max_supply_cfm",
+       "type": "num",
+       "rule": "max_supply_cfm"
+      },
+      {
+       "key": "min_oa_cfm",
+       "type": "num",
+       "rule": "min_oa_cfm"
+      },
+      {
+       "key": "tons",
+       "type": "num",
+       "rule": "tons"
+      }
+     ],
+     "box": [
+      700,
+      1384,
+      1070,
+      1406
+     ]
+    },
+    {
+     "id": "s0:RTU-3",
+     "label": "RTU-3",
+     "page": 1,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "check",
+     "why": [
+      "One row for RTU-3,4: read as RTU-3 and RTU-4"
+     ],
+     "cells": {
+      "tag": "RTU-3",
+      "area_served": "CLASSROOMS",
+      "max_supply_cfm": "2,400",
+      "min_oa_cfm": "600",
+      "tons": "6"
+     },
+     "fields": [
+      {
+       "key": "tag",
+       "type": "text",
+       "rule": "tag"
+      },
+      {
+       "key": "area_served",
+       "type": "text",
+       "rule": "area_served"
+      },
+      {
+       "key": "max_supply_cfm",
+       "type": "num",
+       "rule": "max_supply_cfm"
+      },
+      {
+       "key": "min_oa_cfm",
+       "type": "num",
+       "rule": "min_oa_cfm"
+      },
+      {
+       "key": "tons",
+       "type": "num",
+       "rule": "tons"
+      }
+     ],
+     "box": [
+      700,
+      1362,
+      1070,
+      1384
+     ]
+    },
+    {
+     "id": "s0:RTU-4",
+     "label": "RTU-4",
+     "page": 1,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "check",
+     "why": [
+      "One row for RTU-3,4: read as RTU-3 and RTU-4"
+     ],
+     "cells": {
+      "tag": "RTU-4",
+      "area_served": "CLASSROOMS",
+      "max_supply_cfm": "2,400",
+      "min_oa_cfm": "600",
+      "tons": "6"
+     },
+     "fields": [
+      {
+       "key": "tag",
+       "type": "text",
+       "rule": "tag"
+      },
+      {
+       "key": "area_served",
+       "type": "text",
+       "rule": "area_served"
+      },
+      {
+       "key": "max_supply_cfm",
+       "type": "num",
+       "rule": "max_supply_cfm"
+      },
+      {
+       "key": "min_oa_cfm",
+       "type": "num",
+       "rule": "min_oa_cfm"
+      },
+      {
+       "key": "tons",
+       "type": "num",
+       "rule": "tons"
+      }
+     ],
+     "box": [
+      700,
+      1362,
+      1070,
+      1384
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "group": "schedules",
+   "kind": "fcu",
+   "label": "Fan coils",
+   "title": "FAN COIL UNIT SCHEDULE",
+   "unit": "rows",
+   "sheets": [
+    "M-601"
+   ],
+   "columns": [
+    "tag",
+    "cfm",
+    "col4",
+    "col5"
+   ],
+   "rows": [
+    {
+     "id": "s1:FCU-1",
+     "label": "FCU-1",
+     "page": 1,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "tag": "FCU-1",
+      "area_served": "LOBBY",
+      "cfm": "400",
+      "col4": "1/4",
+      "col5": "120"
+     },
+     "fields": [
+      {
+       "key": "tag",
+       "type": "text",
+       "rule": "tag"
+      },
+      {
+       "key": "area_served",
+       "type": "text",
+       "rule": "area_served"
+      },
+      {
+       "key": "cfm",
+       "type": "num",
+       "rule": "cfm"
+      },
+      {
+       "key": "col4",
+       "type": "text",
+       "rule": "col4"
+      },
+      {
+       "key": "col5",
+       "type": "text",
+       "rule": "col5"
+      }
+     ],
+     "box": [
+      1300,
+      1296,
+      1560,
+      1450
+     ]
+    },
+    {
+     "id": "s1:FCU-2",
+     "label": "FCU-2",
+     "page": 1,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "tag": "FCU-2",
+      "area_served": "OFFICE",
+      "cfm": "600",
+      "col4": "1/3",
+      "col5": "120"
+     },
+     "fields": [
+      {
+       "key": "tag",
+       "type": "text",
+       "rule": "tag"
+      },
+      {
+       "key": "area_served",
+       "type": "text",
+       "rule": "area_served"
+      },
+      {
+       "key": "cfm",
+       "type": "num",
+       "rule": "cfm"
+      },
+      {
+       "key": "col4",
+       "type": "text",
+       "rule": "col4"
+      },
+      {
+       "key": "col5",
+       "type": "text",
+       "rule": "col5"
+      }
+     ],
+     "box": [
+      1300,
+      1296,
+      1560,
+      1450
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "group": "schedules",
+   "kind": "air_device",
+   "label": "Diffusers / grilles · Supply",
+   "title": "AIR DEVICE SCHEDULE - SUPPLY AIR DEVICE",
+   "unit": "types",
+   "sheets": [
+    "M-601"
+   ],
+   "columns": [
+    "symbol",
+    "type",
+    "face_in",
+    "neck_in",
+    "max_cfm"
+   ],
+   "rows": [
+    {
+     "id": "s2:S1",
+     "label": "S1",
+     "page": 1,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "symbol": "S1",
+      "max_cfm": "150",
+      "neck_in": "8\"",
+      "face_in": "24x24",
+      "type": "LOUVERED"
+     },
+     "fields": [
+      {
+       "key": "symbol",
+       "type": "text",
+       "rule": "symbol"
+      },
+      {
+       "key": "max_cfm",
+       "type": "num",
+       "rule": "max_cfm"
+      },
+      {
+       "key": "neck_in",
+       "type": "size",
+       "rule": "neck_in"
+      },
+      {
+       "key": "face_in",
+       "type": "size",
+       "rule": "face_in"
+      },
+      {
+       "key": "type",
+       "type": "text",
+       "rule": "type"
+      }
+     ],
+     "box": [
+      150,
+      1354,
+      520,
+      1376
+     ]
+    },
+    {
+     "id": "s2:S2",
+     "label": "S2",
+     "page": 1,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "symbol": "S2",
+      "max_cfm": "250",
+      "neck_in": "10\"",
+      "face_in": "24x24",
+      "type": "LOUVERED"
+     },
+     "fields": [
+      {
+       "key": "symbol",
+       "type": "text",
+       "rule": "symbol"
+      },
+      {
+       "key": "max_cfm",
+       "type": "num",
+       "rule": "max_cfm"
+      },
+      {
+       "key": "neck_in",
+       "type": "size",
+       "rule": "neck_in"
+      },
+      {
+       "key": "face_in",
+       "type": "size",
+       "rule": "face_in"
+      },
+      {
+       "key": "type",
+       "type": "text",
+       "rule": "type"
+      }
+     ],
+     "box": [
+      150,
+      1332,
+      520,
+      1354
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "group": "schedules",
+   "kind": "air_device",
+   "label": "Diffusers / grilles · Return",
+   "title": "AIR DEVICE SCHEDULE - RETURN AIR DEVICE",
+   "unit": "types",
+   "sheets": [
+    "M-601"
+   ],
+   "columns": [
+    "symbol",
+    "type",
+    "face_in",
+    "neck_in",
+    "max_cfm"
+   ],
+   "rows": [
+    {
+     "id": "s3:R1",
+     "label": "R1",
+     "page": 1,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "symbol": "R1",
+      "max_cfm": "400",
+      "neck_in": "22x22",
+      "face_in": "24x24",
+      "type": "PERFORATED"
+     },
+     "fields": [
+      {
+       "key": "symbol",
+       "type": "text",
+       "rule": "symbol"
+      },
+      {
+       "key": "max_cfm",
+       "type": "num",
+       "rule": "max_cfm"
+      },
+      {
+       "key": "neck_in",
+       "type": "size",
+       "rule": "neck_in"
+      },
+      {
+       "key": "face_in",
+       "type": "size",
+       "rule": "face_in"
+      },
+      {
+       "key": "type",
+       "type": "text",
+       "rule": "type"
+      }
+     ],
+     "box": [
+      150,
+      1280,
+      520,
+      1302
+     ]
+    },
+    {
+     "id": "s3:R2",
+     "label": "R2",
+     "page": 1,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "symbol": "R2",
+      "max_cfm": "600",
+      "neck_in": "22x10",
+      "face_in": "24x12",
+      "type": "EGG CRATE"
+     },
+     "fields": [
+      {
+       "key": "symbol",
+       "type": "text",
+       "rule": "symbol"
+      },
+      {
+       "key": "max_cfm",
+       "type": "num",
+       "rule": "max_cfm"
+      },
+      {
+       "key": "neck_in",
+       "type": "size",
+       "rule": "neck_in"
+      },
+      {
+       "key": "face_in",
+       "type": "size",
+       "rule": "face_in"
+      },
+      {
+       "key": "type",
+       "type": "text",
+       "rule": "type"
+      }
+     ],
+     "box": [
+      150,
+      1258,
+      520,
+      1280
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "group": "schedules",
+   "kind": "vav",
+   "label": "VAV boxes",
+   "title": "VAV BOX SCHEDULE",
+   "unit": "rows",
+   "sheets": [
+    "M-601"
+   ],
+   "columns": [
+    "tag",
+    "cooling_cfm_max",
+    "cooling_cfm_min",
+    "inlet_dia_in"
+   ],
+   "rows": [
+    {
+     "id": "s4:VAV-1",
+     "label": "VAV-1",
+     "page": 1,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "tag": "VAV-1",
+      "space_served": "101 OFFICE",
+      "cooling_cfm_max": "800",
+      "cooling_cfm_min": "250",
+      "inlet_dia_in": "8"
+     },
+     "fields": [
+      {
+       "key": "tag",
+       "type": "text",
+       "rule": "tag"
+      },
+      {
+       "key": "space_served",
+       "type": "text",
+       "rule": "space_served"
+      },
+      {
+       "key": "cooling_cfm_max",
+       "type": "num",
+       "rule": "cooling_cfm_max"
+      },
+      {
+       "key": "cooling_cfm_min",
+       "type": "num",
+       "rule": "cooling_cfm_min"
+      },
+      {
+       "key": "inlet_dia_in",
+       "type": "num",
+       "rule": "inlet_dia_in"
+      }
+     ],
+     "box": [
+      700,
+      1206,
+      1070,
+      1228
+     ]
+    },
+    {
+     "id": "s4:VAV-2",
+     "label": "VAV-2",
+     "page": 1,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "tag": "VAV-2",
+      "space_served": "102 OFFICE",
+      "cooling_cfm_max": "1,000",
+      "cooling_cfm_min": "300",
+      "inlet_dia_in": "10"
+     },
+     "fields": [
+      {
+       "key": "tag",
+       "type": "text",
+       "rule": "tag"
+      },
+      {
+       "key": "space_served",
+       "type": "text",
+       "rule": "space_served"
+      },
+      {
+       "key": "cooling_cfm_max",
+       "type": "num",
+       "rule": "cooling_cfm_max"
+      },
+      {
+       "key": "cooling_cfm_min",
+       "type": "num",
+       "rule": "cooling_cfm_min"
+      },
+      {
+       "key": "inlet_dia_in",
+       "type": "num",
+       "rule": "inlet_dia_in"
+      }
+     ],
+     "box": [
+      700,
+      1184,
+      1070,
+      1206
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "group": "schedules",
+   "kind": "heater",
+   "label": "Heaters",
+   "title": "UNIT HEATER SCHEDULE",
+   "unit": "rows",
+   "sheets": [
+    "M-601"
+   ],
+   "columns": [
+    "tag",
+    "cfm",
+    "mbh"
+   ],
+   "rows": [
+    {
+     "id": "s5:UH-1",
+     "label": "UH-1",
+     "page": 1,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "tag": "UH-1",
+      "area_served": "STORAGE",
+      "cfm": "400",
+      "mbh": "20"
+     },
+     "fields": [
+      {
+       "key": "tag",
+       "type": "text",
+       "rule": "tag"
+      },
+      {
+       "key": "area_served",
+       "type": "text",
+       "rule": "area_served"
+      },
+      {
+       "key": "cfm",
+       "type": "num",
+       "rule": "cfm"
+      },
+      {
+       "key": "mbh",
+       "type": "num",
+       "rule": "mbh"
+      }
+     ],
+     "box": [
+      1300,
+      1184,
+      1570,
+      1206
+     ]
+    },
+    {
+     "id": "s5:UH-2",
+     "label": "UH-2",
+     "page": 1,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "tag": "UH-2",
+      "area_served": "MECH ROOM",
+      "cfm": "600",
+      "mbh": "30"
+     },
+     "fields": [
+      {
+       "key": "tag",
+       "type": "text",
+       "rule": "tag"
+      },
+      {
+       "key": "area_served",
+       "type": "text",
+       "rule": "area_served"
+      },
+      {
+       "key": "cfm",
+       "type": "num",
+       "rule": "cfm"
+      },
+      {
+       "key": "mbh",
+       "type": "num",
+       "rule": "mbh"
+      }
+     ],
+     "box": [
+      1300,
+      1162,
+      1570,
+      1184
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "group": "schedules",
+   "kind": "air_device",
+   "label": "Diffusers / grilles · Exhaust",
+   "title": "AIR DEVICE SCHEDULE - EXHAUST AIR DEVICE",
+   "unit": "types",
+   "sheets": [
+    "M-601"
+   ],
+   "columns": [
+    "symbol",
+    "type",
+    "face_in",
+    "neck_in",
+    "max_cfm"
+   ],
+   "rows": [
+    {
+     "id": "s6:E1",
+     "label": "E1",
+     "page": 1,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "symbol": "E1",
+      "max_cfm": "100",
+      "neck_in": "10x6",
+      "face_in": "12x8",
+      "type": "GRILLE"
+     },
+     "fields": [
+      {
+       "key": "symbol",
+       "type": "text",
+       "rule": "symbol"
+      },
+      {
+       "key": "max_cfm",
+       "type": "num",
+       "rule": "max_cfm"
+      },
+      {
+       "key": "neck_in",
+       "type": "size",
+       "rule": "neck_in"
+      },
+      {
+       "key": "face_in",
+       "type": "size",
+       "rule": "face_in"
+      },
+      {
+       "key": "type",
+       "type": "text",
+       "rule": "type"
+      }
+     ],
+     "box": [
+      150,
+      1206,
+      520,
+      1228
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "group": "schedules",
+   "kind": "other",
+   "label": "Dual Duct Terminal Schedule",
+   "title": "DUAL DUCT TERMINAL SCHEDULE",
+   "unit": "rows",
+   "sheets": [
+    "M-601"
+   ],
+   "columns": [
+    "tag",
+    "cfm",
+    "col3",
+    "col4"
+   ],
+   "rows": [
+    {
+     "id": "s7:DDT-1",
+     "label": "DDT-1",
+     "page": 1,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "tag": "DDT-1",
+      "cfm": "900",
+      "col3": "10",
+      "col4": "8",
+      "notes": "1"
+     },
+     "fields": [
+      {
+       "key": "tag",
+       "type": "text",
+       "rule": "tag"
+      },
+      {
+       "key": "cfm",
+       "type": "num",
+       "rule": "cfm"
+      },
+      {
+       "key": "col3",
+       "type": "text",
+       "rule": "col3"
+      },
+      {
+       "key": "col4",
+       "type": "text",
+       "rule": "col4"
+      },
+      {
+       "key": "notes",
+       "type": "text",
+       "rule": "notes"
+      }
+     ],
+     "box": [
+      700,
+      1014,
+      1070,
+      1036
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "group": "schedules",
+   "kind": "rtu",
+   "label": "Rooftop units · M-601",
+   "title": "STAIR PRESSURIZATION UNIT SCHEDULE",
+   "unit": "rows",
+   "sheets": [
+    "M-601"
+   ],
+   "columns": [
+    "tag",
+    "max_supply_cfm",
+    "service"
+   ],
+   "rows": [
+    {
+     "id": "s8:PU-1",
+     "label": "PU-1",
+     "page": 1,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "tag": "PU-1",
+      "service": "STAIR",
+      "max_supply_cfm": "3,000"
+     },
+     "fields": [
+      {
+       "key": "tag",
+       "type": "text",
+       "rule": "tag"
+      },
+      {
+       "key": "service",
+       "type": "text",
+       "rule": "service"
+      },
+      {
+       "key": "max_supply_cfm",
+       "type": "num",
+       "rule": "max_supply_cfm"
+      }
+     ],
+     "box": [
+      1300,
+      1014,
+      1530,
+      1036
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "group": "schedules",
+   "kind": "other",
+   "label": "Duct Accessory Schedule",
+   "title": "DUCT ACCESSORY SCHEDULE",
+   "unit": "rows",
+   "sheets": [
+    "M-601"
+   ],
+   "columns": [
+    "tag",
+    "col2",
+    "col3"
+   ],
+   "rows": [
+    {
+     "id": "s9:GS-DW",
+     "label": "GS-DW",
+     "page": 1,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "tag": "GS-DW",
+      "col2": "GREASE DUCT",
+      "col3": "12x12"
+     },
+     "fields": [
+      {
+       "key": "tag",
+       "type": "text",
+       "rule": "tag"
+      },
+      {
+       "key": "col2",
+       "type": "text",
+       "rule": "col2"
+      },
+      {
+       "key": "col3",
+       "type": "text",
+       "rule": "col3"
+      }
+     ],
+     "box": [
+      150,
+      834,
+      440,
+      856
+     ]
+    },
+    {
+     "id": "s9:FD-1",
+     "label": "FD-1",
+     "page": 1,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "tag": "FD-1",
+      "col2": "FIRE DAMPER",
+      "col3": "24x12"
+     },
+     "fields": [
+      {
+       "key": "tag",
+       "type": "text",
+       "rule": "tag"
+      },
+      {
+       "key": "col2",
+       "type": "text",
+       "rule": "col2"
+      },
+      {
+       "key": "col3",
+       "type": "text",
+       "rule": "col3"
+      }
+     ],
+     "box": [
+      150,
+      812,
+      440,
+      834
+     ]
+    }
+   ]
+  },
+  {
+   "id": "runs",
+   "group": "plans",
+   "kind": "runs",
+   "label": "Duct runs",
+   "title": "DUCT RUNS ON THE PLANS",
+   "unit": "runs",
+   "sheets": [
+    "M-102"
+   ],
+   "columns": [
+    "id",
+    "sys",
+    "size",
+    "len",
+    "to",
+    "sheet"
+   ],
+   "rows": [
+    {
+     "id": "p0:r:0",
+     "label": "SA-1",
+     "page": 2,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "id": "SA-1",
+      "sys": "SA",
+      "size": "28×14",
+      "len": "38'-11\"",
+      "from": "open end",
+      "to": "end cap",
+      "sheet": "M-102 / 2",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      399.96,
+      899.96,
+      1099.98,
+      899.96
+     ]
+    },
+    {
+     "id": "p0:r:1",
+     "label": "SA-2",
+     "page": 2,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "size not labeled: taken as drawn (16\" wide, 13'-11\" long)"
+     ],
+     "cells": {
+      "id": "SA-2",
+      "sys": "SA",
+      "size": "16×16",
+      "len": "13'-11\"",
+      "from": "tap on SA-1",
+      "to": "open end",
+      "sheet": "M-102 / 2",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      1000.08,
+      899.96,
+      1000.08,
+      1149.98
+     ]
+    }
+   ]
+  }
+ ]
+}

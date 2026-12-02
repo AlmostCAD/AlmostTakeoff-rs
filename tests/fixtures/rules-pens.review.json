@@ -1,0 +1,394 @@
+{
+ "set": "rules-pens",
+ "sheets": [
+  {
+   "n": 1,
+   "number": "M-103",
+   "kindWord": "Plan",
+   "read": true,
+   "chars": {
+    "read": 203,
+    "total": 203
+   }
+  },
+  {
+   "n": 2,
+   "number": "M-104",
+   "kindWord": "Plan",
+   "read": true,
+   "chars": {
+    "read": 110,
+    "total": 110
+   }
+  }
+ ],
+ "lists": [
+  {
+   "id": "runs",
+   "group": "plans",
+   "kind": "runs",
+   "label": "Duct runs",
+   "title": "DUCT RUNS ON THE PLANS",
+   "unit": "runs",
+   "sheets": [
+    "M-103",
+    "M-104"
+   ],
+   "columns": [
+    "id",
+    "sys",
+    "size",
+    "len",
+    "to",
+    "sheet"
+   ],
+   "rows": [
+    {
+     "id": "p0:r:0",
+     "label": "SA-2",
+     "page": 1,
+     "sheet": "M-103",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "size not labeled: taken as drawn (6\" wide, 22'-3\" long)"
+     ],
+     "cells": {
+      "id": "SA-2",
+      "sys": "SA",
+      "size": "6×6",
+      "len": "22'-3\"",
+      "from": "open end",
+      "to": "open end",
+      "sheet": "M-103 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      300.06000000000006,
+      504.42,
+      700.02,
+      504.42
+     ]
+    },
+    {
+     "id": "p0:r:1",
+     "label": "SA-1",
+     "page": 1,
+     "sheet": "M-103",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "size not labeled: taken as drawn (piece 1 of 2, 10\" wide, 11'-1\" long)"
+     ],
+     "cells": {
+      "id": "SA-1",
+      "sys": "SA",
+      "size": "10×10 > 20×14",
+      "len": "83'-4\"",
+      "from": "open end",
+      "to": "end cap",
+      "sheet": "M-103 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      300.06000000000006,
+      600,
+      1600.02,
+      799.98
+     ]
+    },
+    {
+     "id": "p0:r:2",
+     "label": "SA-3",
+     "page": 1,
+     "sheet": "M-103",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "size not labeled: taken as drawn (8\" wide, 11'-1\" long)"
+     ],
+     "cells": {
+      "id": "SA-3",
+      "sys": "SA",
+      "size": "8×8",
+      "len": "11'-1\"",
+      "from": "tap on SA-1",
+      "to": "end cap",
+      "sheet": "M-103 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      1400.04,
+      799.98,
+      1400.04,
+      999.96
+     ]
+    },
+    {
+     "id": "p0:r:3",
+     "label": "SA-4",
+     "page": 1,
+     "sheet": "M-103",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "size not labeled: taken as drawn (10\" wide, 11'-1\" long)"
+     ],
+     "cells": {
+      "id": "SA-4",
+      "sys": "SA",
+      "size": "10×10",
+      "len": "11'-1\"",
+      "from": "tap on SA-1",
+      "to": "end cap",
+      "sheet": "M-103 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      1099.98,
+      799.98,
+      1099.98,
+      999.96
+     ]
+    },
+    {
+     "id": "p0:r:4",
+     "label": "SA-5",
+     "page": 1,
+     "sheet": "M-103",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "size not labeled: taken as drawn (10\" wide, 11'-1\" long)"
+     ],
+     "cells": {
+      "id": "SA-5",
+      "sys": "SA",
+      "size": "10×10",
+      "len": "11'-1\"",
+      "from": "tap on SA-1",
+      "to": "end cap",
+      "sheet": "M-103 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      799.92,
+      799.98,
+      799.92,
+      999.96
+     ]
+    },
+    {
+     "id": "p0:r:5",
+     "label": "SA-6",
+     "page": 1,
+     "sheet": "M-103",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "size not labeled: taken as drawn (12\" wide, 11'-1\" long)"
+     ],
+     "cells": {
+      "id": "SA-6",
+      "sys": "SA",
+      "size": "12×12",
+      "len": "11'-1\"",
+      "from": "tap on SA-1",
+      "to": "end cap",
+      "sheet": "M-103 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      500.04,
+      799.98,
+      500.04,
+      999.96
+     ]
+    },
+    {
+     "id": "p1:r:0",
+     "label": "SA-1",
+     "page": 2,
+     "sheet": "M-104",
+     "plan": 1,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "id": "SA-1",
+      "sys": "SA",
+      "size": "24×12",
+      "len": "61'-1\"",
+      "from": "end cap",
+      "to": "end cap",
+      "sheet": "M-104 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      300.06000000000006,
+      799.98,
+      1400.04,
+      799.98
+     ]
+    },
+    {
+     "id": "p1:r:1",
+     "label": "SA-2",
+     "page": 2,
+     "sheet": "M-104",
+     "plan": 1,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "id": "SA-2",
+      "sys": "SA",
+      "size": "12×8",
+      "len": "11'-1\"",
+      "from": "tap on SA-1",
+      "to": "end cap",
+      "sheet": "M-104 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      1099.98,
+      799.98,
+      1099.98,
+      999.96
+     ]
+    },
+    {
+     "id": "p1:r:2",
+     "label": "SA-3",
+     "page": 2,
+     "sheet": "M-104",
+     "plan": 1,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "id": "SA-3",
+      "sys": "SA",
+      "size": "14×10",
+      "len": "11'-1\"",
+      "from": "tap on SA-1",
+      "to": "end cap",
+      "sheet": "M-104 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      700.02,
+      799.98,
+      700.02,
+      999.96
+     ]
+    }
+   ]
+  }
+ ]
+}

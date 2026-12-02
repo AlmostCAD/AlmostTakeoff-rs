@@ -1,0 +1,133 @@
+{
+ "fixture": "layered.pdf",
+ "pages": [
+  {
+   "n": 1,
+   "view": [
+    0,
+    0,
+    1000,
+    600
+   ],
+   "rotate": 0,
+   "turn": 0,
+   "segs": [
+    [
+     100,
+     100,
+     900,
+     100
+    ],
+    [
+     100,
+     300,
+     900,
+     300
+    ],
+    [
+     100,
+     318,
+     900,
+     318
+    ],
+    [
+     500,
+     50,
+     500,
+     550
+    ],
+    [
+     950,
+     50,
+     950,
+     550
+    ]
+   ],
+   "paths": [
+    {
+     "n": 1,
+     "nc": 0,
+     "paint": "s",
+     "w": 2,
+     "color": "#000000",
+     "fill": "#000000",
+     "dash": false,
+     "closed": false,
+     "oc": "2R"
+    },
+    {
+     "n": 1,
+     "nc": 0,
+     "paint": "s",
+     "w": 1.2,
+     "color": "#000000",
+     "fill": "#000000",
+     "dash": false,
+     "closed": false,
+     "oc": "3R"
+    },
+    {
+     "n": 1,
+     "nc": 0,
+     "paint": "s",
+     "w": 1.2,
+     "color": "#000000",
+     "fill": "#000000",
+     "dash": false,
+     "closed": false,
+     "oc": "3R"
+    },
+    {
+     "n": 1,
+     "nc": 0,
+     "paint": "s",
+     "w": 0.5,
+     "color": "#000000",
+     "fill": "#000000",
+     "dash": true,
+     "closed": false,
+     "oc": "4R"
+    },
+    {
+     "n": 1,
+     "nc": 0,
+     "paint": "s",
+     "w": 0.3,
+     "color": "#000000",
+     "fill": "#000000",
+     "dash": false,
+     "closed": false,
+     "oc": null
+    }
+   ],
+   "glyphs": [],
+   "counts": {
+    "glyphs": 0,
+    "segs": 5,
+    "curves": 0,
+    "paths": 5,
+    "images": 0,
+    "unknown": 0
+   },
+   "fonts": [],
+   "sheet": {
+    "number": "",
+    "title": "",
+    "kind": "other",
+    "discipline": "",
+    "views": []
+   },
+   "words": [],
+   "lines": []
+  }
+ ],
+ "sheets": [
+  {
+   "n": 1,
+   "number": "",
+   "title": "",
+   "kind": "other"
+  }
+ ],
+ "schedules": []
+}

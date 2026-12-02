@@ -1,0 +1,16 @@
+[package]
+name = "almosttakeoff-cli"
+description = "AlmostTakeoff's command line: the almosttakeoff tool on the new engine, one request at a time (run) or as an MCP server over stdio (mcp), inside the folders it is given."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "almosttakeoff-cli"
+path = "src/main.rs"
+
+[dependencies]
+almosttakeoff-review = { workspace = true }
+almosttakeoff-fonts = { workspace = true }
+serde_json = { workspace = true }

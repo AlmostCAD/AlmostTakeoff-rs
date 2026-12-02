@@ -1,0 +1,457 @@
+{
+ "set": "sample-set-noscale",
+ "sheets": [
+  {
+   "n": 1,
+   "number": "M-001",
+   "kindWord": "Legend",
+   "read": true,
+   "chars": {
+    "read": 161,
+    "total": 161
+   }
+  },
+  {
+   "n": 2,
+   "number": "M-101",
+   "kindWord": "Plan",
+   "read": true,
+   "chars": {
+    "read": 174,
+    "total": 174
+   }
+  },
+  {
+   "n": 3,
+   "number": "M-601",
+   "kindWord": "Schedules",
+   "read": true,
+   "chars": {
+    "read": 434,
+    "total": 434
+   }
+  }
+ ],
+ "lists": [
+  {
+   "id": "s0",
+   "group": "schedules",
+   "kind": "air_device",
+   "label": "Diffusers / grilles",
+   "title": "AIR DEVICE SCHEDULE",
+   "unit": "types",
+   "sheets": [
+    "M-601"
+   ],
+   "columns": [
+    "symbol",
+    "type",
+    "face_in",
+    "neck_in",
+    "max_cfm",
+    "service"
+   ],
+   "rows": [
+    {
+     "id": "s0:A",
+     "label": "A",
+     "page": 3,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "symbol": "A",
+      "max_cfm": "190",
+      "service": "SUPPLY",
+      "type": "DIFFUSER",
+      "face_in": "24 x 24",
+      "neck_in": "6\" DIA",
+      "mfr": "ACME",
+      "model": "SQ-1"
+     },
+     "fields": [
+      {
+       "key": "symbol",
+       "type": "text",
+       "rule": "symbol"
+      },
+      {
+       "key": "max_cfm",
+       "type": "num",
+       "rule": "max_cfm"
+      },
+      {
+       "key": "service",
+       "type": "text",
+       "rule": "service"
+      },
+      {
+       "key": "type",
+       "type": "text",
+       "rule": "type"
+      },
+      {
+       "key": "face_in",
+       "type": "size",
+       "rule": "face_in"
+      },
+      {
+       "key": "neck_in",
+       "type": "size",
+       "rule": "neck_in"
+      },
+      {
+       "key": "mfr",
+       "type": "text",
+       "rule": "mfr"
+      },
+      {
+       "key": "model",
+       "type": "text",
+       "rule": "model"
+      }
+     ],
+     "box": [
+      200,
+      1312,
+      750,
+      1334
+     ]
+    },
+    {
+     "id": "s0:B",
+     "label": "B",
+     "page": 3,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "symbol": "B",
+      "max_cfm": "290",
+      "service": "SUPPLY",
+      "type": "DIFFUSER",
+      "face_in": "24 x 24",
+      "neck_in": "8\" DIA",
+      "mfr": "ACME",
+      "model": "SQ-1"
+     },
+     "fields": [
+      {
+       "key": "symbol",
+       "type": "text",
+       "rule": "symbol"
+      },
+      {
+       "key": "max_cfm",
+       "type": "num",
+       "rule": "max_cfm"
+      },
+      {
+       "key": "service",
+       "type": "text",
+       "rule": "service"
+      },
+      {
+       "key": "type",
+       "type": "text",
+       "rule": "type"
+      },
+      {
+       "key": "face_in",
+       "type": "size",
+       "rule": "face_in"
+      },
+      {
+       "key": "neck_in",
+       "type": "size",
+       "rule": "neck_in"
+      },
+      {
+       "key": "mfr",
+       "type": "text",
+       "rule": "mfr"
+      },
+      {
+       "key": "model",
+       "type": "text",
+       "rule": "model"
+      }
+     ],
+     "box": [
+      200,
+      1290,
+      750,
+      1312
+     ]
+    },
+    {
+     "id": "s0:R",
+     "label": "R",
+     "page": 3,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "symbol": "R",
+      "max_cfm": "800",
+      "service": "RETURN",
+      "type": "GRILLE",
+      "face_in": "24 x 24",
+      "neck_in": "22 x 22",
+      "mfr": "ACME",
+      "model": "RG-2"
+     },
+     "fields": [
+      {
+       "key": "symbol",
+       "type": "text",
+       "rule": "symbol"
+      },
+      {
+       "key": "max_cfm",
+       "type": "num",
+       "rule": "max_cfm"
+      },
+      {
+       "key": "service",
+       "type": "text",
+       "rule": "service"
+      },
+      {
+       "key": "type",
+       "type": "text",
+       "rule": "type"
+      },
+      {
+       "key": "face_in",
+       "type": "size",
+       "rule": "face_in"
+      },
+      {
+       "key": "neck_in",
+       "type": "size",
+       "rule": "neck_in"
+      },
+      {
+       "key": "mfr",
+       "type": "text",
+       "rule": "mfr"
+      },
+      {
+       "key": "model",
+       "type": "text",
+       "rule": "model"
+      }
+     ],
+     "box": [
+      200,
+      1268,
+      750,
+      1290
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "group": "schedules",
+   "kind": "fan",
+   "label": "Fans",
+   "title": "EXHAUST FAN SCHEDULE",
+   "unit": "rows",
+   "sheets": [
+    "M-601"
+   ],
+   "columns": [
+    "tag",
+    "cfm",
+    "esp_in_wg",
+    "service",
+    "col5"
+   ],
+   "rows": [
+    {
+     "id": "s1:EF-1",
+     "label": "EF-1",
+     "page": 3,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "tag": "EF-1",
+      "service": "EXHAUST",
+      "cfm": "250",
+      "esp_in_wg": "0.25",
+      "col5": "1,200"
+     },
+     "fields": [
+      {
+       "key": "tag",
+       "type": "text",
+       "rule": "tag"
+      },
+      {
+       "key": "service",
+       "type": "text",
+       "rule": "service"
+      },
+      {
+       "key": "cfm",
+       "type": "num",
+       "rule": "cfm"
+      },
+      {
+       "key": "esp_in_wg",
+       "type": "num",
+       "rule": "esp_in_wg"
+      },
+      {
+       "key": "col5",
+       "type": "text",
+       "rule": "col5"
+      }
+     ],
+     "box": [
+      900,
+      1334,
+      1220,
+      1356
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "group": "schedules",
+   "kind": "vav",
+   "label": "VAV boxes",
+   "title": "VAV BOX SCHEDULE",
+   "unit": "rows",
+   "sheets": [
+    "M-601"
+   ],
+   "columns": [
+    "tag",
+    "cooling_cfm_max",
+    "cooling_cfm_min",
+    "inlet_dia_in"
+   ],
+   "rows": [
+    {
+     "id": "s2:VAV-1",
+     "label": "VAV-1",
+     "page": 3,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "tag": "VAV-1",
+      "space_served": "101 OFFICE",
+      "cooling_cfm_max": "1,000",
+      "cooling_cfm_min": "400",
+      "inlet_dia_in": "10",
+      "notes": "1-3"
+     },
+     "fields": [
+      {
+       "key": "tag",
+       "type": "text",
+       "rule": "tag"
+      },
+      {
+       "key": "space_served",
+       "type": "text",
+       "rule": "space_served"
+      },
+      {
+       "key": "cooling_cfm_max",
+       "type": "num",
+       "rule": "cooling_cfm_max"
+      },
+      {
+       "key": "cooling_cfm_min",
+       "type": "num",
+       "rule": "cooling_cfm_min"
+      },
+      {
+       "key": "inlet_dia_in",
+       "type": "num",
+       "rule": "inlet_dia_in"
+      },
+      {
+       "key": "notes",
+       "type": "text",
+       "rule": "notes"
+      }
+     ],
+     "box": [
+      200,
+      1062,
+      670,
+      1084
+     ]
+    },
+    {
+     "id": "s2:VAV-2",
+     "label": "VAV-2",
+     "page": 3,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "tag": "VAV-2",
+      "space_served": "103 CONFERENCE",
+      "cooling_cfm_max": "600",
+      "cooling_cfm_min": "250",
+      "inlet_dia_in": "8",
+      "notes": "1-3"
+     },
+     "fields": [
+      {
+       "key": "tag",
+       "type": "text",
+       "rule": "tag"
+      },
+      {
+       "key": "space_served",
+       "type": "text",
+       "rule": "space_served"
+      },
+      {
+       "key": "cooling_cfm_max",
+       "type": "num",
+       "rule": "cooling_cfm_max"
+      },
+      {
+       "key": "cooling_cfm_min",
+       "type": "num",
+       "rule": "cooling_cfm_min"
+      },
+      {
+       "key": "inlet_dia_in",
+       "type": "num",
+       "rule": "inlet_dia_in"
+      },
+      {
+       "key": "notes",
+       "type": "text",
+       "rule": "notes"
+      }
+     ],
+     "box": [
+      200,
+      1040,
+      670,
+      1062
+     ]
+    }
+   ]
+  }
+ ]
+}

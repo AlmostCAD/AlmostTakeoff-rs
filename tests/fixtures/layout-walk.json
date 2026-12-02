@@ -1,0 +1,4170 @@
+{
+ "note": "made by tools/layout-walk.mjs: the classic exportlayout.js on made-up sets",
+ "root": "jdcad-c129",
+ "layouts": [
+  {
+   "title": [
+    "[Job Name] TAKEOFF",
+    "Date: [Date]"
+   ],
+   "fileName": "[Job Name] takeoff",
+   "sections": [
+    {
+     "key": "sheets",
+     "on": true,
+     "title": "SHEETS",
+     "columns": [
+      {
+       "key": "page",
+       "label": "Page",
+       "on": true
+      },
+      {
+       "key": "sheet",
+       "label": "Sheet",
+       "on": true
+      },
+      {
+       "key": "title",
+       "label": "Title",
+       "on": true
+      },
+      {
+       "key": "kind",
+       "label": "Kind",
+       "on": true
+      },
+      {
+       "key": "text",
+       "label": "Text",
+       "on": true
+      }
+     ]
+    },
+    {
+     "key": "schedules",
+     "on": true,
+     "title": "SCHEDULES",
+     "columns": []
+    },
+    {
+     "key": "devices",
+     "on": true,
+     "title": "AIR DEVICES",
+     "columns": [
+      {
+       "key": "tag",
+       "label": "Tag",
+       "on": true
+      },
+      {
+       "key": "type",
+       "label": "Type",
+       "on": true
+      },
+      {
+       "key": "sys",
+       "label": "Service",
+       "on": true
+      },
+      {
+       "key": "cfm",
+       "label": "CFM",
+       "on": true
+      },
+      {
+       "key": "room",
+       "label": "Room",
+       "on": true
+      },
+      {
+       "key": "vav",
+       "label": "VAV",
+       "on": true
+      },
+      {
+       "key": "status",
+       "label": "Status",
+       "on": true
+      },
+      {
+       "key": "note",
+       "label": "Note",
+       "on": true
+      }
+     ]
+    },
+    {
+     "key": "totals",
+     "on": true,
+     "title": "AIR DEVICE TOTALS",
+     "columns": [
+      {
+       "key": "type",
+       "label": "Type",
+       "on": true
+      },
+      {
+       "key": "cfm",
+       "label": "CFM",
+       "on": true
+      },
+      {
+       "key": "count",
+       "label": "Count",
+       "on": true
+      }
+     ]
+    },
+    {
+     "key": "runs",
+     "on": true,
+     "title": "DUCT RUNS",
+     "columns": [
+      {
+       "key": "id",
+       "label": "Run",
+       "on": true
+      },
+      {
+       "key": "sys",
+       "label": "System",
+       "on": true
+      },
+      {
+       "key": "size",
+       "label": "Size",
+       "on": true
+      },
+      {
+       "key": "length",
+       "label": "Length (ft)",
+       "on": true
+      },
+      {
+       "key": "from",
+       "label": "From",
+       "on": true
+      },
+      {
+       "key": "to",
+       "label": "To",
+       "on": true
+      },
+      {
+       "key": "status",
+       "label": "Status",
+       "on": true
+      }
+     ]
+    },
+    {
+     "key": "bySize",
+     "on": true,
+     "title": "DUCT BY SIZE",
+     "columns": [
+      {
+       "key": "size",
+       "label": "Size",
+       "on": true
+      },
+      {
+       "key": "length",
+       "label": "Length (ft)",
+       "on": true
+      }
+     ]
+    },
+    {
+     "key": "fittings",
+     "on": true,
+     "title": "FITTINGS (AS DRAWN)",
+     "columns": [
+      {
+       "key": "kind",
+       "label": "Kind",
+       "on": true
+      },
+      {
+       "key": "count",
+       "label": "Count",
+       "on": true
+      }
+     ]
+    },
+    {
+     "key": "vavs",
+     "on": true,
+     "title": "VAV BOXES",
+     "columns": [
+      {
+       "key": "tag",
+       "label": "Tag",
+       "on": true
+      },
+      {
+       "key": "cfm",
+       "label": "Max CFM",
+       "on": true
+      },
+      {
+       "key": "inlet",
+       "label": "Inlet",
+       "on": true
+      }
+     ]
+    },
+    {
+     "key": "rooms",
+     "on": true,
+     "title": "ROOMS",
+     "columns": [
+      {
+       "key": "number",
+       "label": "Number",
+       "on": true
+      },
+      {
+       "key": "name",
+       "label": "Name",
+       "on": true
+      }
+     ]
+    },
+    {
+     "key": "notes",
+     "on": true,
+     "title": "NOTES",
+     "columns": []
+    }
+   ]
+  },
+  {
+   "title": [
+    "[Job Name] ESTIMATE",
+    "Estimator: [Estimator]",
+    "",
+    "Bid #[Bid No]"
+   ],
+   "fileName": "[Job Name] estimate [Bid No]",
+   "sections": [
+    {
+     "key": "runs",
+     "on": true,
+     "title": "DUCT FOR [Job Name]",
+     "columns": [
+      {
+       "key": "size",
+       "label": "Duct size",
+       "on": true
+      },
+      {
+       "key": "length",
+       "label": "Feet",
+       "on": true
+      },
+      {
+       "key": "id",
+       "label": "Line",
+       "on": false
+      },
+      {
+       "key": "sys",
+       "label": "Sys",
+       "on": true
+      }
+     ]
+    },
+    {
+     "key": "bySize",
+     "on": true,
+     "title": "BY SIZE",
+     "columns": [
+      {
+       "key": "length",
+       "label": "Ft",
+       "on": true
+      },
+      {
+       "key": "size",
+       "label": "Size",
+       "on": true
+      }
+     ]
+    },
+    {
+     "key": "devices",
+     "on": true,
+     "title": "GRILLES",
+     "columns": [
+      {
+       "key": "tag",
+       "label": "Mark"
+      },
+      {
+       "key": "cfm",
+       "label": "Airflow",
+       "on": true
+      }
+     ]
+    },
+    {
+     "key": "sheets",
+     "on": false,
+     "title": "SHEETS",
+     "columns": []
+    },
+    {
+     "key": "notes",
+     "on": true,
+     "title": "READ ME",
+     "columns": []
+    }
+   ]
+  },
+  {
+   "title": [],
+   "fileName": "",
+   "sections": [
+    {
+     "key": "schedules",
+     "on": true
+    },
+    {
+     "key": "vavs",
+     "on": true,
+     "title": "",
+     "columns": [
+      {
+       "key": "inlet",
+       "label": "Inlet size",
+       "on": true
+      },
+      {
+       "key": "nope",
+       "label": "x"
+      }
+     ]
+    },
+    {
+     "key": "vavs",
+     "on": false
+    },
+    {
+     "key": "bogus"
+    }
+   ]
+  },
+  {
+   "title": "not a list",
+   "sections": "none"
+  }
+ ],
+ "cases": [
+  {
+   "set": "sample-set",
+   "layout": 0,
+   "values": {
+    "Job Name": "Sample Job",
+    "Date": "11/30/2026"
+   },
+   "checked": {
+    "title": [
+     "[Job Name] TAKEOFF",
+     "Date: [Date]"
+    ],
+    "fileName": "[Job Name] takeoff",
+    "sections": [
+     {
+      "key": "sheets",
+      "on": true,
+      "title": "SHEETS",
+      "columns": [
+       {
+        "key": "page",
+        "label": "Page",
+        "on": true
+       },
+       {
+        "key": "sheet",
+        "label": "Sheet",
+        "on": true
+       },
+       {
+        "key": "title",
+        "label": "Title",
+        "on": true
+       },
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": true
+       },
+       {
+        "key": "text",
+        "label": "Text",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "schedules",
+      "on": true,
+      "title": "SCHEDULES",
+      "columns": []
+     },
+     {
+      "key": "devices",
+      "on": true,
+      "title": "AIR DEVICES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": true
+       },
+       {
+        "key": "type",
+        "label": "Type",
+        "on": true
+       },
+       {
+        "key": "sys",
+        "label": "Service",
+        "on": true
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": true
+       },
+       {
+        "key": "room",
+        "label": "Room",
+        "on": true
+       },
+       {
+        "key": "vav",
+        "label": "VAV",
+        "on": true
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": true
+       },
+       {
+        "key": "note",
+        "label": "Note",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "on": true,
+      "title": "AIR DEVICE TOTALS",
+      "columns": [
+       {
+        "key": "type",
+        "label": "Type",
+        "on": true
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": true
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "runs",
+      "on": true,
+      "title": "DUCT RUNS",
+      "columns": [
+       {
+        "key": "id",
+        "label": "Run",
+        "on": true
+       },
+       {
+        "key": "sys",
+        "label": "System",
+        "on": true
+       },
+       {
+        "key": "size",
+        "label": "Size",
+        "on": true
+       },
+       {
+        "key": "length",
+        "label": "Length (ft)",
+        "on": true
+       },
+       {
+        "key": "from",
+        "label": "From",
+        "on": true
+       },
+       {
+        "key": "to",
+        "label": "To",
+        "on": true
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "bySize",
+      "on": true,
+      "title": "DUCT BY SIZE",
+      "columns": [
+       {
+        "key": "size",
+        "label": "Size",
+        "on": true
+       },
+       {
+        "key": "length",
+        "label": "Length (ft)",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "fittings",
+      "on": true,
+      "title": "FITTINGS (AS DRAWN)",
+      "columns": [
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": true
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "vavs",
+      "on": true,
+      "title": "VAV BOXES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": true
+       },
+       {
+        "key": "cfm",
+        "label": "Max CFM",
+        "on": true
+       },
+       {
+        "key": "inlet",
+        "label": "Inlet",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "rooms",
+      "on": true,
+      "title": "ROOMS",
+      "columns": [
+       {
+        "key": "number",
+        "label": "Number",
+        "on": true
+       },
+       {
+        "key": "name",
+        "label": "Name",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "notes",
+      "on": true,
+      "title": "NOTES",
+      "columns": []
+     }
+    ]
+   },
+   "fields": [
+    "Job Name",
+    "Date"
+   ],
+   "fileName": "Sample Job takeoff.csv",
+   "csv": "Sample Job TAKEOFF\r\nDate: 11/30/2026\r\n\r\nSHEETS\r\nPage,Sheet,Title,Kind,Text\r\n1,M-001,MECHANICAL - LEGEND,legend,decoded from glyphs\r\n2,M-101,HVAC - FLOOR PLAN,plan,decoded from glyphs\r\n3,M-601,MECHANICAL - SCHEDULES,schedule,decoded from glyphs\r\n\r\nAIR DEVICE SCHEDULE (M-601)\r\nTAG,MAX CFM,SERVICE,TYPE,SIZE (INCHES) / FACE,SIZE (INCHES) / NECK,MANUF,MODEL\r\nA,190,SUPPLY,DIFFUSER,24 x 24,\"6\"\" DIA\",ACME,SQ-1\r\nB,290,SUPPLY,DIFFUSER,24 x 24,\"8\"\" DIA\",ACME,SQ-1\r\nR,800,RETURN,GRILLE,24 x 24,22 x 22,ACME,RG-2\r\n\r\nEXHAUST FAN SCHEDULE (M-601)\r\nTAG,SERVICE,CFM,E.S.P. IN. W.,GR .PM\r\nEF-1,EXHAUST,250,0.25,\"1,200\"\r\n\r\nVAV BOX SCHEDULE (M-601)\r\nTAG,SPACE SERVED,COOLING CFM / MAX,COOLING CFM / MIN,INLET SIZE,NOTES\r\nVAV-1,101 OFFICE,\"1,000\",400,10,1-3\r\nVAV-2,103 CONFERENCE,600,250,8,1-3\r\n\r\n\"M-101 HVAC - FLOOR PLAN (1/8\"\" = 1'-0\"\")\"\r\n\r\nAIR DEVICES\r\nTag,Type,Service,CFM,Room,VAV,Status,Note\r\nA-1,A,SA,150,101,VAV-1,confirmed,\r\nA-2,A,SA,150,102,VAV-1,confirmed,\r\nB-1,B,SA,250,103,,confirmed,\r\nB-2,B,SA,250,103,,confirmed,\r\nR-1,R,RA,400,,,confirmed,\r\n\r\nAIR DEVICE TOTALS\r\nType,CFM,Count\r\nA,150,2\r\nB,250,2\r\nR,400,1\r\n\r\nDUCT RUNS\r\nRun,System,Size,Length (ft),From,To,Status\r\nSA-6,SA,10Ø,14.4,open,vav_in VAV-1,confirmed\r\nSA-1,SA,16×12,131.3,vav_out VAV-1,cap,confirmed\r\nSA-3,SA,12×12,17.8,open,open,review\r\nSA-7,SA,8Ø,6.6,open,drop B-2,confirmed\r\nSA-2,SA,12×8,22.2,tap SA-1,tap,confirmed\r\nSA-8,SA,8Ø,6.6,open,drop B-1,confirmed\r\nSA-4,SA,10×8,17.7,tap SA-1,drop A-2,confirmed\r\nSA-5,SA,10×8,17.7,tap SA-1,drop A-1,confirmed\r\n\r\nDUCT BY SIZE\r\nSize,Length (ft)\r\nSA 10×8,35.3\r\nSA 10Ø,14.4\r\nSA 12×12,17.8\r\nSA 12×8,22.2\r\nSA 16×12,131.3\r\nSA 8Ø,13.1\r\n\r\nFITTINGS (AS DRAWN)\r\nKind,Count\r\nElbow 90°,1\r\nTap / tee,3\r\nEnd cap,1\r\n\r\nVAV BOXES\r\nTag,Max CFM,Inlet\r\nVAV-1,1000,10\r\n\r\nROOMS\r\nNumber,Name\r\n101,OFFICE\r\n102,OFFICE\r\n103,CONFERENCE\r\n104,CORRIDOR\r\n\r\nNOTES\r\n3 sheets had text with no character map: read from the fonts' glyphs.\r\n",
+   "error": null
+  },
+  {
+   "set": "sample-set",
+   "layout": 1,
+   "values": {
+    "Job Name": "Sample Job",
+    "Estimator": "A. Person",
+    "Bid No": "12"
+   },
+   "checked": {
+    "title": [
+     "[Job Name] ESTIMATE",
+     "Estimator: [Estimator]",
+     "",
+     "Bid #[Bid No]"
+    ],
+    "fileName": "[Job Name] estimate [Bid No]",
+    "sections": [
+     {
+      "key": "runs",
+      "on": true,
+      "title": "DUCT FOR [Job Name]",
+      "columns": [
+       {
+        "key": "size",
+        "label": "Duct size",
+        "on": true
+       },
+       {
+        "key": "length",
+        "label": "Feet",
+        "on": true
+       },
+       {
+        "key": "id",
+        "label": "Line",
+        "on": false
+       },
+       {
+        "key": "sys",
+        "label": "Sys",
+        "on": true
+       },
+       {
+        "key": "from",
+        "label": "From",
+        "on": false
+       },
+       {
+        "key": "to",
+        "label": "To",
+        "on": false
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "bySize",
+      "on": true,
+      "title": "BY SIZE",
+      "columns": [
+       {
+        "key": "length",
+        "label": "Ft",
+        "on": true
+       },
+       {
+        "key": "size",
+        "label": "Size",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "devices",
+      "on": true,
+      "title": "GRILLES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Mark",
+        "on": true
+       },
+       {
+        "key": "cfm",
+        "label": "Airflow",
+        "on": true
+       },
+       {
+        "key": "type",
+        "label": "Type",
+        "on": false
+       },
+       {
+        "key": "sys",
+        "label": "Service",
+        "on": false
+       },
+       {
+        "key": "room",
+        "label": "Room",
+        "on": false
+       },
+       {
+        "key": "vav",
+        "label": "VAV",
+        "on": false
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": false
+       },
+       {
+        "key": "note",
+        "label": "Note",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "sheets",
+      "on": false,
+      "title": "SHEETS",
+      "columns": [
+       {
+        "key": "page",
+        "label": "Page",
+        "on": false
+       },
+       {
+        "key": "sheet",
+        "label": "Sheet",
+        "on": false
+       },
+       {
+        "key": "title",
+        "label": "Title",
+        "on": false
+       },
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": false
+       },
+       {
+        "key": "text",
+        "label": "Text",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "notes",
+      "on": true,
+      "title": "READ ME",
+      "columns": []
+     },
+     {
+      "key": "schedules",
+      "on": false,
+      "title": "SCHEDULES",
+      "columns": []
+     },
+     {
+      "key": "totals",
+      "on": false,
+      "title": "AIR DEVICE TOTALS",
+      "columns": [
+       {
+        "key": "type",
+        "label": "Type",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": false
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "fittings",
+      "on": false,
+      "title": "FITTINGS (AS DRAWN)",
+      "columns": [
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": false
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "vavs",
+      "on": false,
+      "title": "VAV BOXES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "Max CFM",
+        "on": false
+       },
+       {
+        "key": "inlet",
+        "label": "Inlet",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "rooms",
+      "on": false,
+      "title": "ROOMS",
+      "columns": [
+       {
+        "key": "number",
+        "label": "Number",
+        "on": false
+       },
+       {
+        "key": "name",
+        "label": "Name",
+        "on": false
+       }
+      ]
+     }
+    ]
+   },
+   "fields": [
+    "Job Name",
+    "Estimator",
+    "Bid No"
+   ],
+   "fileName": "Sample Job estimate 12.csv",
+   "csv": "Sample Job ESTIMATE\r\nEstimator: A. Person\r\nBid #12\r\n\r\n\"M-101 HVAC - FLOOR PLAN (1/8\"\" = 1'-0\"\")\"\r\n\r\nDUCT FOR Sample Job\r\nDuct size,Feet,Sys\r\n10Ø,14.4,SA\r\n16×12,131.3,SA\r\n12×12,17.8,SA\r\n8Ø,6.6,SA\r\n12×8,22.2,SA\r\n8Ø,6.6,SA\r\n10×8,17.7,SA\r\n10×8,17.7,SA\r\n\r\nBY SIZE\r\nFt,Size\r\n35.3,SA 10×8\r\n14.4,SA 10Ø\r\n17.8,SA 12×12\r\n22.2,SA 12×8\r\n131.3,SA 16×12\r\n13.1,SA 8Ø\r\n\r\nGRILLES\r\nMark,Airflow\r\nA-1,150\r\nA-2,150\r\nB-1,250\r\nB-2,250\r\nR-1,400\r\n\r\nREAD ME\r\n3 sheets had text with no character map: read from the fonts' glyphs.\r\n",
+   "error": null
+  },
+  {
+   "set": "sample-set",
+   "layout": 2,
+   "values": {},
+   "checked": {
+    "title": [],
+    "fileName": "",
+    "sections": [
+     {
+      "key": "schedules",
+      "on": true,
+      "title": "SCHEDULES",
+      "columns": []
+     },
+     {
+      "key": "vavs",
+      "on": true,
+      "title": "VAV BOXES",
+      "columns": [
+       {
+        "key": "inlet",
+        "label": "Inlet size",
+        "on": true
+       },
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "Max CFM",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "sheets",
+      "on": false,
+      "title": "SHEETS",
+      "columns": [
+       {
+        "key": "page",
+        "label": "Page",
+        "on": false
+       },
+       {
+        "key": "sheet",
+        "label": "Sheet",
+        "on": false
+       },
+       {
+        "key": "title",
+        "label": "Title",
+        "on": false
+       },
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": false
+       },
+       {
+        "key": "text",
+        "label": "Text",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "devices",
+      "on": false,
+      "title": "AIR DEVICES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": false
+       },
+       {
+        "key": "type",
+        "label": "Type",
+        "on": false
+       },
+       {
+        "key": "sys",
+        "label": "Service",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": false
+       },
+       {
+        "key": "room",
+        "label": "Room",
+        "on": false
+       },
+       {
+        "key": "vav",
+        "label": "VAV",
+        "on": false
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": false
+       },
+       {
+        "key": "note",
+        "label": "Note",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "on": false,
+      "title": "AIR DEVICE TOTALS",
+      "columns": [
+       {
+        "key": "type",
+        "label": "Type",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": false
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "runs",
+      "on": false,
+      "title": "DUCT RUNS",
+      "columns": [
+       {
+        "key": "id",
+        "label": "Run",
+        "on": false
+       },
+       {
+        "key": "sys",
+        "label": "System",
+        "on": false
+       },
+       {
+        "key": "size",
+        "label": "Size",
+        "on": false
+       },
+       {
+        "key": "length",
+        "label": "Length (ft)",
+        "on": false
+       },
+       {
+        "key": "from",
+        "label": "From",
+        "on": false
+       },
+       {
+        "key": "to",
+        "label": "To",
+        "on": false
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "bySize",
+      "on": false,
+      "title": "DUCT BY SIZE",
+      "columns": [
+       {
+        "key": "size",
+        "label": "Size",
+        "on": false
+       },
+       {
+        "key": "length",
+        "label": "Length (ft)",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "fittings",
+      "on": false,
+      "title": "FITTINGS (AS DRAWN)",
+      "columns": [
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": false
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "rooms",
+      "on": false,
+      "title": "ROOMS",
+      "columns": [
+       {
+        "key": "number",
+        "label": "Number",
+        "on": false
+       },
+       {
+        "key": "name",
+        "label": "Name",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "notes",
+      "on": false,
+      "title": "NOTES",
+      "columns": []
+     }
+    ]
+   },
+   "fields": [],
+   "fileName": "sample-set takeoff.csv",
+   "csv": "AIR DEVICE SCHEDULE (M-601)\r\nTAG,MAX CFM,SERVICE,TYPE,SIZE (INCHES) / FACE,SIZE (INCHES) / NECK,MANUF,MODEL\r\nA,190,SUPPLY,DIFFUSER,24 x 24,\"6\"\" DIA\",ACME,SQ-1\r\nB,290,SUPPLY,DIFFUSER,24 x 24,\"8\"\" DIA\",ACME,SQ-1\r\nR,800,RETURN,GRILLE,24 x 24,22 x 22,ACME,RG-2\r\n\r\nEXHAUST FAN SCHEDULE (M-601)\r\nTAG,SERVICE,CFM,E.S.P. IN. W.,GR .PM\r\nEF-1,EXHAUST,250,0.25,\"1,200\"\r\n\r\nVAV BOX SCHEDULE (M-601)\r\nTAG,SPACE SERVED,COOLING CFM / MAX,COOLING CFM / MIN,INLET SIZE,NOTES\r\nVAV-1,101 OFFICE,\"1,000\",400,10,1-3\r\nVAV-2,103 CONFERENCE,600,250,8,1-3\r\n\r\n\"M-101 HVAC - FLOOR PLAN (1/8\"\" = 1'-0\"\")\"\r\n\r\nVAV BOXES\r\nInlet size\r\n10\r\n",
+   "error": null
+  },
+  {
+   "set": "sample-set",
+   "layout": 3,
+   "values": {},
+   "checked": null,
+   "fields": [],
+   "fileName": "",
+   "csv": null,
+   "error": "This export template is damaged"
+  },
+  {
+   "set": "sample-set-rev",
+   "layout": 0,
+   "values": {
+    "Job Name": "Sample Job",
+    "Date": "11/30/2026"
+   },
+   "checked": {
+    "title": [
+     "[Job Name] TAKEOFF",
+     "Date: [Date]"
+    ],
+    "fileName": "[Job Name] takeoff",
+    "sections": [
+     {
+      "key": "sheets",
+      "on": true,
+      "title": "SHEETS",
+      "columns": [
+       {
+        "key": "page",
+        "label": "Page",
+        "on": true
+       },
+       {
+        "key": "sheet",
+        "label": "Sheet",
+        "on": true
+       },
+       {
+        "key": "title",
+        "label": "Title",
+        "on": true
+       },
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": true
+       },
+       {
+        "key": "text",
+        "label": "Text",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "schedules",
+      "on": true,
+      "title": "SCHEDULES",
+      "columns": []
+     },
+     {
+      "key": "devices",
+      "on": true,
+      "title": "AIR DEVICES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": true
+       },
+       {
+        "key": "type",
+        "label": "Type",
+        "on": true
+       },
+       {
+        "key": "sys",
+        "label": "Service",
+        "on": true
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": true
+       },
+       {
+        "key": "room",
+        "label": "Room",
+        "on": true
+       },
+       {
+        "key": "vav",
+        "label": "VAV",
+        "on": true
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": true
+       },
+       {
+        "key": "note",
+        "label": "Note",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "on": true,
+      "title": "AIR DEVICE TOTALS",
+      "columns": [
+       {
+        "key": "type",
+        "label": "Type",
+        "on": true
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": true
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "runs",
+      "on": true,
+      "title": "DUCT RUNS",
+      "columns": [
+       {
+        "key": "id",
+        "label": "Run",
+        "on": true
+       },
+       {
+        "key": "sys",
+        "label": "System",
+        "on": true
+       },
+       {
+        "key": "size",
+        "label": "Size",
+        "on": true
+       },
+       {
+        "key": "length",
+        "label": "Length (ft)",
+        "on": true
+       },
+       {
+        "key": "from",
+        "label": "From",
+        "on": true
+       },
+       {
+        "key": "to",
+        "label": "To",
+        "on": true
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "bySize",
+      "on": true,
+      "title": "DUCT BY SIZE",
+      "columns": [
+       {
+        "key": "size",
+        "label": "Size",
+        "on": true
+       },
+       {
+        "key": "length",
+        "label": "Length (ft)",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "fittings",
+      "on": true,
+      "title": "FITTINGS (AS DRAWN)",
+      "columns": [
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": true
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "vavs",
+      "on": true,
+      "title": "VAV BOXES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": true
+       },
+       {
+        "key": "cfm",
+        "label": "Max CFM",
+        "on": true
+       },
+       {
+        "key": "inlet",
+        "label": "Inlet",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "rooms",
+      "on": true,
+      "title": "ROOMS",
+      "columns": [
+       {
+        "key": "number",
+        "label": "Number",
+        "on": true
+       },
+       {
+        "key": "name",
+        "label": "Name",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "notes",
+      "on": true,
+      "title": "NOTES",
+      "columns": []
+     }
+    ]
+   },
+   "fields": [
+    "Job Name",
+    "Date"
+   ],
+   "fileName": "Sample Job takeoff.csv",
+   "csv": "Sample Job TAKEOFF\r\nDate: 11/30/2026\r\n\r\nSHEETS\r\nPage,Sheet,Title,Kind,Text\r\n1,M-001,MECHANICAL - LEGEND,legend,decoded from glyphs\r\n2,M-101,HVAC - FLOOR PLAN - ADDENDUM 1,plan,decoded from glyphs\r\n3,M-601,MECHANICAL - SCHEDULES,schedule,decoded from glyphs\r\n\r\nAIR DEVICE SCHEDULE (M-601)\r\nTAG,MAX CFM,SERVICE,TYPE,SIZE (INCHES) / FACE,SIZE (INCHES) / NECK,MANUF,MODEL\r\nA,190,SUPPLY,DIFFUSER,24 x 24,\"6\"\" DIA\",ACME,SQ-1\r\nB,290,SUPPLY,DIFFUSER,24 x 24,\"8\"\" DIA\",ACME,SQ-1\r\nR,800,RETURN,GRILLE,24 x 24,22 x 22,ACME,RG-2\r\n\r\nEXHAUST FAN SCHEDULE (M-601)\r\nTAG,SERVICE,CFM,E.S.P. IN. W.,GR .PM\r\nEF-1,EXHAUST,250,0.25,\"1,200\"\r\n\r\nVAV BOX SCHEDULE (M-601)\r\nTAG,SPACE SERVED,COOLING CFM / MAX,COOLING CFM / MIN,INLET SIZE,NOTES\r\nVAV-1,101 OFFICE,\"1,100\",400,10,1-3\r\nVAV-2,103 CONFERENCE,600,250,8,1-3\r\nVAV-3,102 OFFICE,450,150,8,1-3\r\n\r\n\"M-101 HVAC - FLOOR PLAN (1/8\"\" = 1'-0\"\")\"\r\n\r\nAIR DEVICES\r\nTag,Type,Service,CFM,Room,VAV,Status,Note\r\nA-1,A,SA,150,101,VAV-1,confirmed,\r\nA-2,A,SA,150,102,VAV-1,confirmed,\r\nA-3,A,SA,150,102,VAV-1,confirmed,\r\nB-1,B,SA,250,103,,confirmed,\r\nB-2,B,SA,250,103,,confirmed,\r\n\r\nAIR DEVICE TOTALS\r\nType,CFM,Count\r\nA,150,3\r\nB,250,2\r\n\r\nDUCT RUNS\r\nRun,System,Size,Length (ft),From,To,Status\r\nSA-7,SA,10Ø,14.4,open,vav_in VAV-1,confirmed\r\nSA-1,SA,16×12,131.3,vav_out VAV-1,cap,confirmed\r\nSA-3,SA,12×12,17.8,open,open,review\r\nSA-8,SA,8Ø,6.6,open,drop B-2,confirmed\r\nSA-2,SA,12×8,22.2,tap SA-1,tap,confirmed\r\nSA-9,SA,8Ø,6.6,open,drop B-1,confirmed\r\nSA-4,SA,12×8,17.7,tap SA-1,drop A-3,confirmed\r\nSA-5,SA,10×8,17.7,tap SA-1,drop A-2,confirmed\r\nSA-6,SA,10×8,17.7,tap SA-1,drop A-1,confirmed\r\n\r\nDUCT BY SIZE\r\nSize,Length (ft)\r\nSA 10×8,35.3\r\nSA 10Ø,14.4\r\nSA 12×12,17.8\r\nSA 12×8,39.9\r\nSA 16×12,131.3\r\nSA 8Ø,13.1\r\n\r\nFITTINGS (AS DRAWN)\r\nKind,Count\r\nElbow 90°,1\r\nTap / tee,4\r\nEnd cap,1\r\n\r\nVAV BOXES\r\nTag,Max CFM,Inlet\r\nVAV-1,1100,10\r\n\r\nROOMS\r\nNumber,Name\r\n101,OFFICE\r\n102,OFFICE\r\n103,CONFERENCE\r\n104,CORRIDOR\r\n\r\nNOTES\r\n3 sheets had text with no character map: read from the fonts' glyphs.\r\n",
+   "error": null
+  },
+  {
+   "set": "sample-set-rev",
+   "layout": 1,
+   "values": {
+    "Job Name": "Sample Job",
+    "Estimator": "A. Person",
+    "Bid No": "12"
+   },
+   "checked": {
+    "title": [
+     "[Job Name] ESTIMATE",
+     "Estimator: [Estimator]",
+     "",
+     "Bid #[Bid No]"
+    ],
+    "fileName": "[Job Name] estimate [Bid No]",
+    "sections": [
+     {
+      "key": "runs",
+      "on": true,
+      "title": "DUCT FOR [Job Name]",
+      "columns": [
+       {
+        "key": "size",
+        "label": "Duct size",
+        "on": true
+       },
+       {
+        "key": "length",
+        "label": "Feet",
+        "on": true
+       },
+       {
+        "key": "id",
+        "label": "Line",
+        "on": false
+       },
+       {
+        "key": "sys",
+        "label": "Sys",
+        "on": true
+       },
+       {
+        "key": "from",
+        "label": "From",
+        "on": false
+       },
+       {
+        "key": "to",
+        "label": "To",
+        "on": false
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "bySize",
+      "on": true,
+      "title": "BY SIZE",
+      "columns": [
+       {
+        "key": "length",
+        "label": "Ft",
+        "on": true
+       },
+       {
+        "key": "size",
+        "label": "Size",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "devices",
+      "on": true,
+      "title": "GRILLES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Mark",
+        "on": true
+       },
+       {
+        "key": "cfm",
+        "label": "Airflow",
+        "on": true
+       },
+       {
+        "key": "type",
+        "label": "Type",
+        "on": false
+       },
+       {
+        "key": "sys",
+        "label": "Service",
+        "on": false
+       },
+       {
+        "key": "room",
+        "label": "Room",
+        "on": false
+       },
+       {
+        "key": "vav",
+        "label": "VAV",
+        "on": false
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": false
+       },
+       {
+        "key": "note",
+        "label": "Note",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "sheets",
+      "on": false,
+      "title": "SHEETS",
+      "columns": [
+       {
+        "key": "page",
+        "label": "Page",
+        "on": false
+       },
+       {
+        "key": "sheet",
+        "label": "Sheet",
+        "on": false
+       },
+       {
+        "key": "title",
+        "label": "Title",
+        "on": false
+       },
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": false
+       },
+       {
+        "key": "text",
+        "label": "Text",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "notes",
+      "on": true,
+      "title": "READ ME",
+      "columns": []
+     },
+     {
+      "key": "schedules",
+      "on": false,
+      "title": "SCHEDULES",
+      "columns": []
+     },
+     {
+      "key": "totals",
+      "on": false,
+      "title": "AIR DEVICE TOTALS",
+      "columns": [
+       {
+        "key": "type",
+        "label": "Type",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": false
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "fittings",
+      "on": false,
+      "title": "FITTINGS (AS DRAWN)",
+      "columns": [
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": false
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "vavs",
+      "on": false,
+      "title": "VAV BOXES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "Max CFM",
+        "on": false
+       },
+       {
+        "key": "inlet",
+        "label": "Inlet",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "rooms",
+      "on": false,
+      "title": "ROOMS",
+      "columns": [
+       {
+        "key": "number",
+        "label": "Number",
+        "on": false
+       },
+       {
+        "key": "name",
+        "label": "Name",
+        "on": false
+       }
+      ]
+     }
+    ]
+   },
+   "fields": [
+    "Job Name",
+    "Estimator",
+    "Bid No"
+   ],
+   "fileName": "Sample Job estimate 12.csv",
+   "csv": "Sample Job ESTIMATE\r\nEstimator: A. Person\r\nBid #12\r\n\r\n\"M-101 HVAC - FLOOR PLAN (1/8\"\" = 1'-0\"\")\"\r\n\r\nDUCT FOR Sample Job\r\nDuct size,Feet,Sys\r\n10Ø,14.4,SA\r\n16×12,131.3,SA\r\n12×12,17.8,SA\r\n8Ø,6.6,SA\r\n12×8,22.2,SA\r\n8Ø,6.6,SA\r\n12×8,17.7,SA\r\n10×8,17.7,SA\r\n10×8,17.7,SA\r\n\r\nBY SIZE\r\nFt,Size\r\n35.3,SA 10×8\r\n14.4,SA 10Ø\r\n17.8,SA 12×12\r\n39.9,SA 12×8\r\n131.3,SA 16×12\r\n13.1,SA 8Ø\r\n\r\nGRILLES\r\nMark,Airflow\r\nA-1,150\r\nA-2,150\r\nA-3,150\r\nB-1,250\r\nB-2,250\r\n\r\nREAD ME\r\n3 sheets had text with no character map: read from the fonts' glyphs.\r\n",
+   "error": null
+  },
+  {
+   "set": "sample-set-rev",
+   "layout": 2,
+   "values": {},
+   "checked": {
+    "title": [],
+    "fileName": "",
+    "sections": [
+     {
+      "key": "schedules",
+      "on": true,
+      "title": "SCHEDULES",
+      "columns": []
+     },
+     {
+      "key": "vavs",
+      "on": true,
+      "title": "VAV BOXES",
+      "columns": [
+       {
+        "key": "inlet",
+        "label": "Inlet size",
+        "on": true
+       },
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "Max CFM",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "sheets",
+      "on": false,
+      "title": "SHEETS",
+      "columns": [
+       {
+        "key": "page",
+        "label": "Page",
+        "on": false
+       },
+       {
+        "key": "sheet",
+        "label": "Sheet",
+        "on": false
+       },
+       {
+        "key": "title",
+        "label": "Title",
+        "on": false
+       },
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": false
+       },
+       {
+        "key": "text",
+        "label": "Text",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "devices",
+      "on": false,
+      "title": "AIR DEVICES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": false
+       },
+       {
+        "key": "type",
+        "label": "Type",
+        "on": false
+       },
+       {
+        "key": "sys",
+        "label": "Service",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": false
+       },
+       {
+        "key": "room",
+        "label": "Room",
+        "on": false
+       },
+       {
+        "key": "vav",
+        "label": "VAV",
+        "on": false
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": false
+       },
+       {
+        "key": "note",
+        "label": "Note",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "on": false,
+      "title": "AIR DEVICE TOTALS",
+      "columns": [
+       {
+        "key": "type",
+        "label": "Type",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": false
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "runs",
+      "on": false,
+      "title": "DUCT RUNS",
+      "columns": [
+       {
+        "key": "id",
+        "label": "Run",
+        "on": false
+       },
+       {
+        "key": "sys",
+        "label": "System",
+        "on": false
+       },
+       {
+        "key": "size",
+        "label": "Size",
+        "on": false
+       },
+       {
+        "key": "length",
+        "label": "Length (ft)",
+        "on": false
+       },
+       {
+        "key": "from",
+        "label": "From",
+        "on": false
+       },
+       {
+        "key": "to",
+        "label": "To",
+        "on": false
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "bySize",
+      "on": false,
+      "title": "DUCT BY SIZE",
+      "columns": [
+       {
+        "key": "size",
+        "label": "Size",
+        "on": false
+       },
+       {
+        "key": "length",
+        "label": "Length (ft)",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "fittings",
+      "on": false,
+      "title": "FITTINGS (AS DRAWN)",
+      "columns": [
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": false
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "rooms",
+      "on": false,
+      "title": "ROOMS",
+      "columns": [
+       {
+        "key": "number",
+        "label": "Number",
+        "on": false
+       },
+       {
+        "key": "name",
+        "label": "Name",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "notes",
+      "on": false,
+      "title": "NOTES",
+      "columns": []
+     }
+    ]
+   },
+   "fields": [],
+   "fileName": "sample-set-rev takeoff.csv",
+   "csv": "AIR DEVICE SCHEDULE (M-601)\r\nTAG,MAX CFM,SERVICE,TYPE,SIZE (INCHES) / FACE,SIZE (INCHES) / NECK,MANUF,MODEL\r\nA,190,SUPPLY,DIFFUSER,24 x 24,\"6\"\" DIA\",ACME,SQ-1\r\nB,290,SUPPLY,DIFFUSER,24 x 24,\"8\"\" DIA\",ACME,SQ-1\r\nR,800,RETURN,GRILLE,24 x 24,22 x 22,ACME,RG-2\r\n\r\nEXHAUST FAN SCHEDULE (M-601)\r\nTAG,SERVICE,CFM,E.S.P. IN. W.,GR .PM\r\nEF-1,EXHAUST,250,0.25,\"1,200\"\r\n\r\nVAV BOX SCHEDULE (M-601)\r\nTAG,SPACE SERVED,COOLING CFM / MAX,COOLING CFM / MIN,INLET SIZE,NOTES\r\nVAV-1,101 OFFICE,\"1,100\",400,10,1-3\r\nVAV-2,103 CONFERENCE,600,250,8,1-3\r\nVAV-3,102 OFFICE,450,150,8,1-3\r\n\r\n\"M-101 HVAC - FLOOR PLAN (1/8\"\" = 1'-0\"\")\"\r\n\r\nVAV BOXES\r\nInlet size\r\n10\r\n",
+   "error": null
+  },
+  {
+   "set": "sample-set-rev",
+   "layout": 3,
+   "values": {},
+   "checked": null,
+   "fields": [],
+   "fileName": "",
+   "csv": null,
+   "error": "This export template is damaged"
+  },
+  {
+   "set": "arch-rcp",
+   "layout": 0,
+   "values": {
+    "Job Name": "Sample Job",
+    "Date": "11/30/2026"
+   },
+   "checked": {
+    "title": [
+     "[Job Name] TAKEOFF",
+     "Date: [Date]"
+    ],
+    "fileName": "[Job Name] takeoff",
+    "sections": [
+     {
+      "key": "sheets",
+      "on": true,
+      "title": "SHEETS",
+      "columns": [
+       {
+        "key": "page",
+        "label": "Page",
+        "on": true
+       },
+       {
+        "key": "sheet",
+        "label": "Sheet",
+        "on": true
+       },
+       {
+        "key": "title",
+        "label": "Title",
+        "on": true
+       },
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": true
+       },
+       {
+        "key": "text",
+        "label": "Text",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "schedules",
+      "on": true,
+      "title": "SCHEDULES",
+      "columns": []
+     },
+     {
+      "key": "devices",
+      "on": true,
+      "title": "AIR DEVICES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": true
+       },
+       {
+        "key": "type",
+        "label": "Type",
+        "on": true
+       },
+       {
+        "key": "sys",
+        "label": "Service",
+        "on": true
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": true
+       },
+       {
+        "key": "room",
+        "label": "Room",
+        "on": true
+       },
+       {
+        "key": "vav",
+        "label": "VAV",
+        "on": true
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": true
+       },
+       {
+        "key": "note",
+        "label": "Note",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "on": true,
+      "title": "AIR DEVICE TOTALS",
+      "columns": [
+       {
+        "key": "type",
+        "label": "Type",
+        "on": true
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": true
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "runs",
+      "on": true,
+      "title": "DUCT RUNS",
+      "columns": [
+       {
+        "key": "id",
+        "label": "Run",
+        "on": true
+       },
+       {
+        "key": "sys",
+        "label": "System",
+        "on": true
+       },
+       {
+        "key": "size",
+        "label": "Size",
+        "on": true
+       },
+       {
+        "key": "length",
+        "label": "Length (ft)",
+        "on": true
+       },
+       {
+        "key": "from",
+        "label": "From",
+        "on": true
+       },
+       {
+        "key": "to",
+        "label": "To",
+        "on": true
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "bySize",
+      "on": true,
+      "title": "DUCT BY SIZE",
+      "columns": [
+       {
+        "key": "size",
+        "label": "Size",
+        "on": true
+       },
+       {
+        "key": "length",
+        "label": "Length (ft)",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "fittings",
+      "on": true,
+      "title": "FITTINGS (AS DRAWN)",
+      "columns": [
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": true
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "vavs",
+      "on": true,
+      "title": "VAV BOXES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": true
+       },
+       {
+        "key": "cfm",
+        "label": "Max CFM",
+        "on": true
+       },
+       {
+        "key": "inlet",
+        "label": "Inlet",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "rooms",
+      "on": true,
+      "title": "ROOMS",
+      "columns": [
+       {
+        "key": "number",
+        "label": "Number",
+        "on": true
+       },
+       {
+        "key": "name",
+        "label": "Name",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "notes",
+      "on": true,
+      "title": "NOTES",
+      "columns": []
+     }
+    ]
+   },
+   "fields": [
+    "Job Name",
+    "Date"
+   ],
+   "fileName": "Sample Job takeoff.csv",
+   "csv": "Sample Job TAKEOFF\r\nDate: 11/30/2026\r\n\r\nSHEETS\r\nPage,Sheet,Title,Kind,Text\r\n1,A-121,SAMPLE MECHANICAL SET,plan,decoded from glyphs\r\n\r\n\"A-121 REFLECTED CEILING PLAN (1/8\"\" = 1'-0\"\")\"\r\n\r\nAIR DEVICES\r\nTag,Type,Service,CFM,Room,VAV,Status,Note\r\n\r\nAIR DEVICE TOTALS\r\nType,CFM,Count\r\n\r\nDUCT RUNS\r\nRun,System,Size,Length (ft),From,To,Status\r\nSA-1,SA,6×6,143.4,open,open,review\r\nSA-2,SA,6×6,32.8,open,open,review\r\nSA-3,SA,6×6,32.8,open,open,review\r\n\r\nDUCT BY SIZE\r\nSize,Length (ft)\r\nSA 6×6,209.1\r\n\r\nFITTINGS (AS DRAWN)\r\nKind,Count\r\nTap / tee,0\r\nEnd cap,0\r\n\r\nVAV BOXES\r\nTag,Max CFM,Inlet\r\n\r\nROOMS\r\nNumber,Name\r\n101,OFFICE\r\n102,OFFICE\r\n103,CONFERENCE\r\n104,CORRIDOR\r\n\r\nNOTES\r\nNo air device schedule was found: devices are counted by their tags only.\r\n1 sheet had text with no character map: read from the fonts' glyphs.\r\n",
+   "error": null
+  },
+  {
+   "set": "arch-rcp",
+   "layout": 1,
+   "values": {
+    "Job Name": "Sample Job",
+    "Estimator": "A. Person",
+    "Bid No": "12"
+   },
+   "checked": {
+    "title": [
+     "[Job Name] ESTIMATE",
+     "Estimator: [Estimator]",
+     "",
+     "Bid #[Bid No]"
+    ],
+    "fileName": "[Job Name] estimate [Bid No]",
+    "sections": [
+     {
+      "key": "runs",
+      "on": true,
+      "title": "DUCT FOR [Job Name]",
+      "columns": [
+       {
+        "key": "size",
+        "label": "Duct size",
+        "on": true
+       },
+       {
+        "key": "length",
+        "label": "Feet",
+        "on": true
+       },
+       {
+        "key": "id",
+        "label": "Line",
+        "on": false
+       },
+       {
+        "key": "sys",
+        "label": "Sys",
+        "on": true
+       },
+       {
+        "key": "from",
+        "label": "From",
+        "on": false
+       },
+       {
+        "key": "to",
+        "label": "To",
+        "on": false
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "bySize",
+      "on": true,
+      "title": "BY SIZE",
+      "columns": [
+       {
+        "key": "length",
+        "label": "Ft",
+        "on": true
+       },
+       {
+        "key": "size",
+        "label": "Size",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "devices",
+      "on": true,
+      "title": "GRILLES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Mark",
+        "on": true
+       },
+       {
+        "key": "cfm",
+        "label": "Airflow",
+        "on": true
+       },
+       {
+        "key": "type",
+        "label": "Type",
+        "on": false
+       },
+       {
+        "key": "sys",
+        "label": "Service",
+        "on": false
+       },
+       {
+        "key": "room",
+        "label": "Room",
+        "on": false
+       },
+       {
+        "key": "vav",
+        "label": "VAV",
+        "on": false
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": false
+       },
+       {
+        "key": "note",
+        "label": "Note",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "sheets",
+      "on": false,
+      "title": "SHEETS",
+      "columns": [
+       {
+        "key": "page",
+        "label": "Page",
+        "on": false
+       },
+       {
+        "key": "sheet",
+        "label": "Sheet",
+        "on": false
+       },
+       {
+        "key": "title",
+        "label": "Title",
+        "on": false
+       },
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": false
+       },
+       {
+        "key": "text",
+        "label": "Text",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "notes",
+      "on": true,
+      "title": "READ ME",
+      "columns": []
+     },
+     {
+      "key": "schedules",
+      "on": false,
+      "title": "SCHEDULES",
+      "columns": []
+     },
+     {
+      "key": "totals",
+      "on": false,
+      "title": "AIR DEVICE TOTALS",
+      "columns": [
+       {
+        "key": "type",
+        "label": "Type",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": false
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "fittings",
+      "on": false,
+      "title": "FITTINGS (AS DRAWN)",
+      "columns": [
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": false
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "vavs",
+      "on": false,
+      "title": "VAV BOXES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "Max CFM",
+        "on": false
+       },
+       {
+        "key": "inlet",
+        "label": "Inlet",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "rooms",
+      "on": false,
+      "title": "ROOMS",
+      "columns": [
+       {
+        "key": "number",
+        "label": "Number",
+        "on": false
+       },
+       {
+        "key": "name",
+        "label": "Name",
+        "on": false
+       }
+      ]
+     }
+    ]
+   },
+   "fields": [
+    "Job Name",
+    "Estimator",
+    "Bid No"
+   ],
+   "fileName": "Sample Job estimate 12.csv",
+   "csv": "Sample Job ESTIMATE\r\nEstimator: A. Person\r\nBid #12\r\n\r\n\"A-121 REFLECTED CEILING PLAN (1/8\"\" = 1'-0\"\")\"\r\n\r\nDUCT FOR Sample Job\r\nDuct size,Feet,Sys\r\n6×6,143.4,SA\r\n6×6,32.8,SA\r\n6×6,32.8,SA\r\n\r\nBY SIZE\r\nFt,Size\r\n209.1,SA 6×6\r\n\r\nGRILLES\r\nMark,Airflow\r\n\r\nREAD ME\r\nNo air device schedule was found: devices are counted by their tags only.\r\n1 sheet had text with no character map: read from the fonts' glyphs.\r\n",
+   "error": null
+  },
+  {
+   "set": "arch-rcp",
+   "layout": 2,
+   "values": {},
+   "checked": {
+    "title": [],
+    "fileName": "",
+    "sections": [
+     {
+      "key": "schedules",
+      "on": true,
+      "title": "SCHEDULES",
+      "columns": []
+     },
+     {
+      "key": "vavs",
+      "on": true,
+      "title": "VAV BOXES",
+      "columns": [
+       {
+        "key": "inlet",
+        "label": "Inlet size",
+        "on": true
+       },
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "Max CFM",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "sheets",
+      "on": false,
+      "title": "SHEETS",
+      "columns": [
+       {
+        "key": "page",
+        "label": "Page",
+        "on": false
+       },
+       {
+        "key": "sheet",
+        "label": "Sheet",
+        "on": false
+       },
+       {
+        "key": "title",
+        "label": "Title",
+        "on": false
+       },
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": false
+       },
+       {
+        "key": "text",
+        "label": "Text",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "devices",
+      "on": false,
+      "title": "AIR DEVICES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": false
+       },
+       {
+        "key": "type",
+        "label": "Type",
+        "on": false
+       },
+       {
+        "key": "sys",
+        "label": "Service",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": false
+       },
+       {
+        "key": "room",
+        "label": "Room",
+        "on": false
+       },
+       {
+        "key": "vav",
+        "label": "VAV",
+        "on": false
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": false
+       },
+       {
+        "key": "note",
+        "label": "Note",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "on": false,
+      "title": "AIR DEVICE TOTALS",
+      "columns": [
+       {
+        "key": "type",
+        "label": "Type",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": false
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "runs",
+      "on": false,
+      "title": "DUCT RUNS",
+      "columns": [
+       {
+        "key": "id",
+        "label": "Run",
+        "on": false
+       },
+       {
+        "key": "sys",
+        "label": "System",
+        "on": false
+       },
+       {
+        "key": "size",
+        "label": "Size",
+        "on": false
+       },
+       {
+        "key": "length",
+        "label": "Length (ft)",
+        "on": false
+       },
+       {
+        "key": "from",
+        "label": "From",
+        "on": false
+       },
+       {
+        "key": "to",
+        "label": "To",
+        "on": false
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "bySize",
+      "on": false,
+      "title": "DUCT BY SIZE",
+      "columns": [
+       {
+        "key": "size",
+        "label": "Size",
+        "on": false
+       },
+       {
+        "key": "length",
+        "label": "Length (ft)",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "fittings",
+      "on": false,
+      "title": "FITTINGS (AS DRAWN)",
+      "columns": [
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": false
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "rooms",
+      "on": false,
+      "title": "ROOMS",
+      "columns": [
+       {
+        "key": "number",
+        "label": "Number",
+        "on": false
+       },
+       {
+        "key": "name",
+        "label": "Name",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "notes",
+      "on": false,
+      "title": "NOTES",
+      "columns": []
+     }
+    ]
+   },
+   "fields": [],
+   "fileName": "arch-rcp takeoff.csv",
+   "csv": "\"A-121 REFLECTED CEILING PLAN (1/8\"\" = 1'-0\"\")\"\r\n\r\nVAV BOXES\r\nInlet size\r\n",
+   "error": null
+  },
+  {
+   "set": "arch-rcp",
+   "layout": 3,
+   "values": {},
+   "checked": null,
+   "fields": [],
+   "fileName": "",
+   "csv": null,
+   "error": "This export template is damaged"
+  },
+  {
+   "set": "rules-ducts",
+   "layout": 0,
+   "values": {
+    "Job Name": "Sample Job",
+    "Date": "11/30/2026"
+   },
+   "checked": {
+    "title": [
+     "[Job Name] TAKEOFF",
+     "Date: [Date]"
+    ],
+    "fileName": "[Job Name] takeoff",
+    "sections": [
+     {
+      "key": "sheets",
+      "on": true,
+      "title": "SHEETS",
+      "columns": [
+       {
+        "key": "page",
+        "label": "Page",
+        "on": true
+       },
+       {
+        "key": "sheet",
+        "label": "Sheet",
+        "on": true
+       },
+       {
+        "key": "title",
+        "label": "Title",
+        "on": true
+       },
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": true
+       },
+       {
+        "key": "text",
+        "label": "Text",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "schedules",
+      "on": true,
+      "title": "SCHEDULES",
+      "columns": []
+     },
+     {
+      "key": "devices",
+      "on": true,
+      "title": "AIR DEVICES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": true
+       },
+       {
+        "key": "type",
+        "label": "Type",
+        "on": true
+       },
+       {
+        "key": "sys",
+        "label": "Service",
+        "on": true
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": true
+       },
+       {
+        "key": "room",
+        "label": "Room",
+        "on": true
+       },
+       {
+        "key": "vav",
+        "label": "VAV",
+        "on": true
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": true
+       },
+       {
+        "key": "note",
+        "label": "Note",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "on": true,
+      "title": "AIR DEVICE TOTALS",
+      "columns": [
+       {
+        "key": "type",
+        "label": "Type",
+        "on": true
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": true
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "runs",
+      "on": true,
+      "title": "DUCT RUNS",
+      "columns": [
+       {
+        "key": "id",
+        "label": "Run",
+        "on": true
+       },
+       {
+        "key": "sys",
+        "label": "System",
+        "on": true
+       },
+       {
+        "key": "size",
+        "label": "Size",
+        "on": true
+       },
+       {
+        "key": "length",
+        "label": "Length (ft)",
+        "on": true
+       },
+       {
+        "key": "from",
+        "label": "From",
+        "on": true
+       },
+       {
+        "key": "to",
+        "label": "To",
+        "on": true
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "bySize",
+      "on": true,
+      "title": "DUCT BY SIZE",
+      "columns": [
+       {
+        "key": "size",
+        "label": "Size",
+        "on": true
+       },
+       {
+        "key": "length",
+        "label": "Length (ft)",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "fittings",
+      "on": true,
+      "title": "FITTINGS (AS DRAWN)",
+      "columns": [
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": true
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "vavs",
+      "on": true,
+      "title": "VAV BOXES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": true
+       },
+       {
+        "key": "cfm",
+        "label": "Max CFM",
+        "on": true
+       },
+       {
+        "key": "inlet",
+        "label": "Inlet",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "rooms",
+      "on": true,
+      "title": "ROOMS",
+      "columns": [
+       {
+        "key": "number",
+        "label": "Number",
+        "on": true
+       },
+       {
+        "key": "name",
+        "label": "Name",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "notes",
+      "on": true,
+      "title": "NOTES",
+      "columns": []
+     }
+    ]
+   },
+   "fields": [
+    "Job Name",
+    "Date"
+   ],
+   "fileName": "Sample Job takeoff.csv",
+   "csv": "Sample Job TAKEOFF\r\nDate: 11/30/2026\r\n\r\nSHEETS\r\nPage,Sheet,Title,Kind,Text\r\n1,M-001,MECHANICAL - GENERAL NOTES,legend,text layer\r\n2,M-101,HVAC - FIRST FLOOR PLAN,plan,text layer\r\n3,M-601,MECHANICAL - SCHEDULES,schedule,text layer\r\n\r\nAIR DEVICE SCHEDULE (M-601)\r\nTAG,MAX CFM,SERVICE,TYPE,SIZE (INCHES) / FACE,SIZE (INCHES) / NECK,MANUF,MODEL\r\nA,250,SUPPLY,DIFFUSER,24 x 24,\"8\"\" DIA\",ACME,SQ-2\r\nR,800,RETURN,GRILLE,24 x 24,22 x 22,ACME,RG-2\r\n\r\nEXHAUST FAN SCHEDULE (M-601)\r\nTAG,SERVICE,CFM,E.S.P. IN. W.,GR .PM\r\nEF-1,EXHAUST,300,0.25,\"1,200\"\r\n\r\nROOFTOP UNIT SCHEDULE (M-601)\r\nTAG,AREA SERVED,SUPPLY CFM,OA CFM,TONS\r\nRTU-1,BUILDING,\"1,200\",300,5\r\n\r\nVAV BOX SCHEDULE (M-601)\r\nTAG,SPACE SERVED,COOLING CFM / MAX,COOLING CFM / MIN,INLET SIZE,NOTES\r\nVAV-1,110 OFFICE,\"1,200\",400,12,1-3\r\n\r\n\"M-101 HVAC - FIRST FLOOR PLAN (1/4\"\" = 1'-0\"\")\"\r\n\r\nAIR DEVICES\r\nTag,Type,Service,CFM,Room,VAV,Status,Note\r\nA-1,A,SA,200,110,VAV-1,confirmed,\r\nA-2,A,SA,200,110,VAV-1,confirmed,\r\nA-3,A,SA,180,111,,confirmed,\r\nR-1,R,RA,600,112,,confirmed,\r\n\r\nAIR DEVICE TOTALS\r\nType,CFM,Count\r\nA,180,1\r\nA,200,2\r\nR,600,1\r\n\r\nDUCT RUNS\r\nRun,System,Size,Length (ft),From,To,Status\r\nOA-1,OA,20×12,11.7,open,cap,confirmed\r\nSA-7,SA,12Ø,6.7,open,vav_in VAV-1,confirmed\r\nSA-1,SA,24×14 > 18×12,73.2,vav_out VAV-1,cap,confirmed\r\nRA-1,RA,16×10,24.3,drop,cap,confirmed\r\nSA-5,SA,14×14,9.5,tap SA-1,riser,review\r\nEA-1,EA,10Ø,7.2,riser,cap,review\r\nSA-6,SA,8Ø,7.8,tap SA-1,open,confirmed\r\nSA-3,SA,12×8,11,tap SA-1,drop A-2,confirmed\r\nSA-4,SA,10×8,11,tap SA-1,drop A-1,confirmed\r\nSA-8,SA,7×7,1.7,tap SA-7,open,review\r\n\r\nDUCT BY SIZE\r\nSize,Length (ft)\r\nEA 10Ø,7.2\r\nOA 20×12,11.7\r\nRA 16×10,24.3\r\nSA 10×8,11\r\nSA 12×8,11\r\nSA 12Ø,6.7\r\nSA 14×14,9.5\r\nSA 18×12,33.3\r\nSA 24×14,39.9\r\nSA 7×7,1.7\r\nSA 8Ø,7.8\r\n\r\nFITTINGS (AS DRAWN)\r\nKind,Count\r\nElbow 90°,1\r\nTransition,1\r\nTap / tee,5\r\nEnd cap,4\r\n\r\nVAV BOXES\r\nTag,Max CFM,Inlet\r\nVAV-1,1200,12\r\n\r\nROOMS\r\nNumber,Name\r\n110,OFFICE\r\n111,OPEN OFFICE\r\n112,CORRIDOR\r\n\r\nNOTES\r\nThe notes ask for a volume damper in every runout: each diffuser's runout gets one.\r\nThe notes say the duct sizes shown are clear inside: in AlmostCAD a lined duct is made bigger by its liner on every side.\r\n\"The notes give the duct liner as 1\"\" thick.\"\r\n",
+   "error": null
+  },
+  {
+   "set": "rules-ducts",
+   "layout": 1,
+   "values": {
+    "Job Name": "Sample Job",
+    "Estimator": "A. Person",
+    "Bid No": "12"
+   },
+   "checked": {
+    "title": [
+     "[Job Name] ESTIMATE",
+     "Estimator: [Estimator]",
+     "",
+     "Bid #[Bid No]"
+    ],
+    "fileName": "[Job Name] estimate [Bid No]",
+    "sections": [
+     {
+      "key": "runs",
+      "on": true,
+      "title": "DUCT FOR [Job Name]",
+      "columns": [
+       {
+        "key": "size",
+        "label": "Duct size",
+        "on": true
+       },
+       {
+        "key": "length",
+        "label": "Feet",
+        "on": true
+       },
+       {
+        "key": "id",
+        "label": "Line",
+        "on": false
+       },
+       {
+        "key": "sys",
+        "label": "Sys",
+        "on": true
+       },
+       {
+        "key": "from",
+        "label": "From",
+        "on": false
+       },
+       {
+        "key": "to",
+        "label": "To",
+        "on": false
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "bySize",
+      "on": true,
+      "title": "BY SIZE",
+      "columns": [
+       {
+        "key": "length",
+        "label": "Ft",
+        "on": true
+       },
+       {
+        "key": "size",
+        "label": "Size",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "devices",
+      "on": true,
+      "title": "GRILLES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Mark",
+        "on": true
+       },
+       {
+        "key": "cfm",
+        "label": "Airflow",
+        "on": true
+       },
+       {
+        "key": "type",
+        "label": "Type",
+        "on": false
+       },
+       {
+        "key": "sys",
+        "label": "Service",
+        "on": false
+       },
+       {
+        "key": "room",
+        "label": "Room",
+        "on": false
+       },
+       {
+        "key": "vav",
+        "label": "VAV",
+        "on": false
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": false
+       },
+       {
+        "key": "note",
+        "label": "Note",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "sheets",
+      "on": false,
+      "title": "SHEETS",
+      "columns": [
+       {
+        "key": "page",
+        "label": "Page",
+        "on": false
+       },
+       {
+        "key": "sheet",
+        "label": "Sheet",
+        "on": false
+       },
+       {
+        "key": "title",
+        "label": "Title",
+        "on": false
+       },
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": false
+       },
+       {
+        "key": "text",
+        "label": "Text",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "notes",
+      "on": true,
+      "title": "READ ME",
+      "columns": []
+     },
+     {
+      "key": "schedules",
+      "on": false,
+      "title": "SCHEDULES",
+      "columns": []
+     },
+     {
+      "key": "totals",
+      "on": false,
+      "title": "AIR DEVICE TOTALS",
+      "columns": [
+       {
+        "key": "type",
+        "label": "Type",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": false
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "fittings",
+      "on": false,
+      "title": "FITTINGS (AS DRAWN)",
+      "columns": [
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": false
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "vavs",
+      "on": false,
+      "title": "VAV BOXES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "Max CFM",
+        "on": false
+       },
+       {
+        "key": "inlet",
+        "label": "Inlet",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "rooms",
+      "on": false,
+      "title": "ROOMS",
+      "columns": [
+       {
+        "key": "number",
+        "label": "Number",
+        "on": false
+       },
+       {
+        "key": "name",
+        "label": "Name",
+        "on": false
+       }
+      ]
+     }
+    ]
+   },
+   "fields": [
+    "Job Name",
+    "Estimator",
+    "Bid No"
+   ],
+   "fileName": "Sample Job estimate 12.csv",
+   "csv": "Sample Job ESTIMATE\r\nEstimator: A. Person\r\nBid #12\r\n\r\n\"M-101 HVAC - FIRST FLOOR PLAN (1/4\"\" = 1'-0\"\")\"\r\n\r\nDUCT FOR Sample Job\r\nDuct size,Feet,Sys\r\n20×12,11.7,OA\r\n12Ø,6.7,SA\r\n24×14 > 18×12,73.2,SA\r\n16×10,24.3,RA\r\n14×14,9.5,SA\r\n10Ø,7.2,EA\r\n8Ø,7.8,SA\r\n12×8,11,SA\r\n10×8,11,SA\r\n7×7,1.7,SA\r\n\r\nBY SIZE\r\nFt,Size\r\n7.2,EA 10Ø\r\n11.7,OA 20×12\r\n24.3,RA 16×10\r\n11,SA 10×8\r\n11,SA 12×8\r\n6.7,SA 12Ø\r\n9.5,SA 14×14\r\n33.3,SA 18×12\r\n39.9,SA 24×14\r\n1.7,SA 7×7\r\n7.8,SA 8Ø\r\n\r\nGRILLES\r\nMark,Airflow\r\nA-1,200\r\nA-2,200\r\nA-3,180\r\nR-1,600\r\n\r\nREAD ME\r\nThe notes ask for a volume damper in every runout: each diffuser's runout gets one.\r\nThe notes say the duct sizes shown are clear inside: in AlmostCAD a lined duct is made bigger by its liner on every side.\r\n\"The notes give the duct liner as 1\"\" thick.\"\r\n",
+   "error": null
+  },
+  {
+   "set": "rules-ducts",
+   "layout": 2,
+   "values": {},
+   "checked": {
+    "title": [],
+    "fileName": "",
+    "sections": [
+     {
+      "key": "schedules",
+      "on": true,
+      "title": "SCHEDULES",
+      "columns": []
+     },
+     {
+      "key": "vavs",
+      "on": true,
+      "title": "VAV BOXES",
+      "columns": [
+       {
+        "key": "inlet",
+        "label": "Inlet size",
+        "on": true
+       },
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "Max CFM",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "sheets",
+      "on": false,
+      "title": "SHEETS",
+      "columns": [
+       {
+        "key": "page",
+        "label": "Page",
+        "on": false
+       },
+       {
+        "key": "sheet",
+        "label": "Sheet",
+        "on": false
+       },
+       {
+        "key": "title",
+        "label": "Title",
+        "on": false
+       },
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": false
+       },
+       {
+        "key": "text",
+        "label": "Text",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "devices",
+      "on": false,
+      "title": "AIR DEVICES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": false
+       },
+       {
+        "key": "type",
+        "label": "Type",
+        "on": false
+       },
+       {
+        "key": "sys",
+        "label": "Service",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": false
+       },
+       {
+        "key": "room",
+        "label": "Room",
+        "on": false
+       },
+       {
+        "key": "vav",
+        "label": "VAV",
+        "on": false
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": false
+       },
+       {
+        "key": "note",
+        "label": "Note",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "on": false,
+      "title": "AIR DEVICE TOTALS",
+      "columns": [
+       {
+        "key": "type",
+        "label": "Type",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": false
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "runs",
+      "on": false,
+      "title": "DUCT RUNS",
+      "columns": [
+       {
+        "key": "id",
+        "label": "Run",
+        "on": false
+       },
+       {
+        "key": "sys",
+        "label": "System",
+        "on": false
+       },
+       {
+        "key": "size",
+        "label": "Size",
+        "on": false
+       },
+       {
+        "key": "length",
+        "label": "Length (ft)",
+        "on": false
+       },
+       {
+        "key": "from",
+        "label": "From",
+        "on": false
+       },
+       {
+        "key": "to",
+        "label": "To",
+        "on": false
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "bySize",
+      "on": false,
+      "title": "DUCT BY SIZE",
+      "columns": [
+       {
+        "key": "size",
+        "label": "Size",
+        "on": false
+       },
+       {
+        "key": "length",
+        "label": "Length (ft)",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "fittings",
+      "on": false,
+      "title": "FITTINGS (AS DRAWN)",
+      "columns": [
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": false
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "rooms",
+      "on": false,
+      "title": "ROOMS",
+      "columns": [
+       {
+        "key": "number",
+        "label": "Number",
+        "on": false
+       },
+       {
+        "key": "name",
+        "label": "Name",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "notes",
+      "on": false,
+      "title": "NOTES",
+      "columns": []
+     }
+    ]
+   },
+   "fields": [],
+   "fileName": "rules-ducts takeoff.csv",
+   "csv": "AIR DEVICE SCHEDULE (M-601)\r\nTAG,MAX CFM,SERVICE,TYPE,SIZE (INCHES) / FACE,SIZE (INCHES) / NECK,MANUF,MODEL\r\nA,250,SUPPLY,DIFFUSER,24 x 24,\"8\"\" DIA\",ACME,SQ-2\r\nR,800,RETURN,GRILLE,24 x 24,22 x 22,ACME,RG-2\r\n\r\nEXHAUST FAN SCHEDULE (M-601)\r\nTAG,SERVICE,CFM,E.S.P. IN. W.,GR .PM\r\nEF-1,EXHAUST,300,0.25,\"1,200\"\r\n\r\nROOFTOP UNIT SCHEDULE (M-601)\r\nTAG,AREA SERVED,SUPPLY CFM,OA CFM,TONS\r\nRTU-1,BUILDING,\"1,200\",300,5\r\n\r\nVAV BOX SCHEDULE (M-601)\r\nTAG,SPACE SERVED,COOLING CFM / MAX,COOLING CFM / MIN,INLET SIZE,NOTES\r\nVAV-1,110 OFFICE,\"1,200\",400,12,1-3\r\n\r\n\"M-101 HVAC - FIRST FLOOR PLAN (1/4\"\" = 1'-0\"\")\"\r\n\r\nVAV BOXES\r\nInlet size\r\n12\r\n",
+   "error": null
+  },
+  {
+   "set": "rules-ducts",
+   "layout": 3,
+   "values": {},
+   "checked": null,
+   "fields": [],
+   "fileName": "",
+   "csv": null,
+   "error": "This export template is damaged"
+  },
+  {
+   "set": "rules-tags",
+   "layout": 0,
+   "values": {
+    "Job Name": "Sample Job",
+    "Date": "11/30/2026"
+   },
+   "checked": {
+    "title": [
+     "[Job Name] TAKEOFF",
+     "Date: [Date]"
+    ],
+    "fileName": "[Job Name] takeoff",
+    "sections": [
+     {
+      "key": "sheets",
+      "on": true,
+      "title": "SHEETS",
+      "columns": [
+       {
+        "key": "page",
+        "label": "Page",
+        "on": true
+       },
+       {
+        "key": "sheet",
+        "label": "Sheet",
+        "on": true
+       },
+       {
+        "key": "title",
+        "label": "Title",
+        "on": true
+       },
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": true
+       },
+       {
+        "key": "text",
+        "label": "Text",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "schedules",
+      "on": true,
+      "title": "SCHEDULES",
+      "columns": []
+     },
+     {
+      "key": "devices",
+      "on": true,
+      "title": "AIR DEVICES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": true
+       },
+       {
+        "key": "type",
+        "label": "Type",
+        "on": true
+       },
+       {
+        "key": "sys",
+        "label": "Service",
+        "on": true
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": true
+       },
+       {
+        "key": "room",
+        "label": "Room",
+        "on": true
+       },
+       {
+        "key": "vav",
+        "label": "VAV",
+        "on": true
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": true
+       },
+       {
+        "key": "note",
+        "label": "Note",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "on": true,
+      "title": "AIR DEVICE TOTALS",
+      "columns": [
+       {
+        "key": "type",
+        "label": "Type",
+        "on": true
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": true
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "runs",
+      "on": true,
+      "title": "DUCT RUNS",
+      "columns": [
+       {
+        "key": "id",
+        "label": "Run",
+        "on": true
+       },
+       {
+        "key": "sys",
+        "label": "System",
+        "on": true
+       },
+       {
+        "key": "size",
+        "label": "Size",
+        "on": true
+       },
+       {
+        "key": "length",
+        "label": "Length (ft)",
+        "on": true
+       },
+       {
+        "key": "from",
+        "label": "From",
+        "on": true
+       },
+       {
+        "key": "to",
+        "label": "To",
+        "on": true
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "bySize",
+      "on": true,
+      "title": "DUCT BY SIZE",
+      "columns": [
+       {
+        "key": "size",
+        "label": "Size",
+        "on": true
+       },
+       {
+        "key": "length",
+        "label": "Length (ft)",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "fittings",
+      "on": true,
+      "title": "FITTINGS (AS DRAWN)",
+      "columns": [
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": true
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "vavs",
+      "on": true,
+      "title": "VAV BOXES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": true
+       },
+       {
+        "key": "cfm",
+        "label": "Max CFM",
+        "on": true
+       },
+       {
+        "key": "inlet",
+        "label": "Inlet",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "rooms",
+      "on": true,
+      "title": "ROOMS",
+      "columns": [
+       {
+        "key": "number",
+        "label": "Number",
+        "on": true
+       },
+       {
+        "key": "name",
+        "label": "Name",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "notes",
+      "on": true,
+      "title": "NOTES",
+      "columns": []
+     }
+    ]
+   },
+   "fields": [
+    "Job Name",
+    "Date"
+   ],
+   "fileName": "Sample Job takeoff.csv",
+   "csv": "Sample Job TAKEOFF\r\nDate: 11/30/2026\r\n\r\nSHEETS\r\nPage,Sheet,Title,Kind,Text\r\n1,M-102,HVAC - SECOND FLOOR DUCTWORK PLAN,plan,text layer\r\n2,M-601,MECHANICAL - SCHEDULES,schedule,text layer\r\n\r\nFAN SCHEDULE (M-601)\r\nTAG,SERVICE,CFM,E.S.P. IN. W.,GR .PM\r\nEF-1,EXHAUST,300,0.25,\"1,200\"\r\nRF-1,RETURN,\"1,400\",0.50,\"1,100\"\r\n\r\n\"M-102 SECOND FLOOR DUCTWORK PLAN (1/8\"\" = 1'-0\"\")\"\r\n\r\nAIR DEVICES\r\nTag,Type,Service,CFM,Room,VAV,Status,Note\r\nS1-1-1,S1-1,SA,210,,,confirmed,\r\nS2-1,S2,SA,250,,,confirmed,\r\nS1-3-1,S1-3,SA,180,,,confirmed,\r\nR1-1-1,R1-1,RA,400,,,confirmed,\r\nU-1,,SA,150,,,review,counted from its tag: the symbol was not found\r\nSR-1,SR,SA,1750,,,review,counted from its tag: the symbol was not found\r\nSR-2,SR,SA,1750,,,review,counted from its tag: the symbol was not found\r\nSR-3,SR,SA,1750,,,review,counted from its tag: the symbol was not found\r\nSR-4,SR,SA,1750,,,review,counted from its tag: the symbol was not found\r\nU-2,,SA,545,,,review,counted from its tag: the symbol was not found\r\n\r\nAIR DEVICE TOTALS\r\nType,CFM,Count\r\n?,150,1\r\n?,545,1\r\nR1-1,400,1\r\nS1-1,210,1\r\nS1-3,180,1\r\nS2,250,1\r\nSR,1750,4\r\n\r\nDUCT RUNS\r\nRun,System,Size,Length (ft),From,To,Status\r\nRA-1,RA,16×10,133.3,unit RF-1,cap,confirmed\r\nRA-4,RA,16×16,12.2,unit RF-1,cap,review\r\nSA-1,SA,20×12,133.3,cap,cap,confirmed\r\nSA-5,SA,10×10,14.5,tap SA-1,cap,review\r\nSA-2,SA,10×10,15.5,tap SA-1,drop S1-3-1,review\r\nRA-3,RA,10×10,6.7,tap RA-1,open,review\r\nSA-6,SA,10×10,14.5,tap SA-1,cap,review\r\nSA-3,SA,10×10,15.5,tap SA-1,drop S2-1,review\r\nRA-2,RA,10×10,7.7,tap RA-1,drop R1-1-1,review\r\nSA-4,SA,10×10,15.5,tap SA-1,drop S1-1-1,review\r\n\r\nDUCT BY SIZE\r\nSize,Length (ft)\r\nRA 10×10,14.3\r\nRA 16×10,133.3\r\nRA 16×16,12.2\r\nSA 10×10,75.7\r\nSA 20×12,133.3\r\n\r\nFITTINGS (AS DRAWN)\r\nKind,Count\r\nTap / tee,7\r\nEnd cap,6\r\n\r\nVAV BOXES\r\nTag,Max CFM,Inlet\r\n\r\nROOMS\r\nNumber,Name\r\n201,CLASSROOM\r\n202,CLASSROOM\r\n203,CORRIDOR\r\n\r\nNOTES\r\nThe notes say the duct sizes shown are sheet metal sizes: a lined duct is made as drawn.\r\nNo air device schedule was found: devices are counted by their tags only.\r\n",
+   "error": null
+  },
+  {
+   "set": "rules-tags",
+   "layout": 1,
+   "values": {
+    "Job Name": "Sample Job",
+    "Estimator": "A. Person",
+    "Bid No": "12"
+   },
+   "checked": {
+    "title": [
+     "[Job Name] ESTIMATE",
+     "Estimator: [Estimator]",
+     "",
+     "Bid #[Bid No]"
+    ],
+    "fileName": "[Job Name] estimate [Bid No]",
+    "sections": [
+     {
+      "key": "runs",
+      "on": true,
+      "title": "DUCT FOR [Job Name]",
+      "columns": [
+       {
+        "key": "size",
+        "label": "Duct size",
+        "on": true
+       },
+       {
+        "key": "length",
+        "label": "Feet",
+        "on": true
+       },
+       {
+        "key": "id",
+        "label": "Line",
+        "on": false
+       },
+       {
+        "key": "sys",
+        "label": "Sys",
+        "on": true
+       },
+       {
+        "key": "from",
+        "label": "From",
+        "on": false
+       },
+       {
+        "key": "to",
+        "label": "To",
+        "on": false
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "bySize",
+      "on": true,
+      "title": "BY SIZE",
+      "columns": [
+       {
+        "key": "length",
+        "label": "Ft",
+        "on": true
+       },
+       {
+        "key": "size",
+        "label": "Size",
+        "on": true
+       }
+      ]
+     },
+     {
+      "key": "devices",
+      "on": true,
+      "title": "GRILLES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Mark",
+        "on": true
+       },
+       {
+        "key": "cfm",
+        "label": "Airflow",
+        "on": true
+       },
+       {
+        "key": "type",
+        "label": "Type",
+        "on": false
+       },
+       {
+        "key": "sys",
+        "label": "Service",
+        "on": false
+       },
+       {
+        "key": "room",
+        "label": "Room",
+        "on": false
+       },
+       {
+        "key": "vav",
+        "label": "VAV",
+        "on": false
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": false
+       },
+       {
+        "key": "note",
+        "label": "Note",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "sheets",
+      "on": false,
+      "title": "SHEETS",
+      "columns": [
+       {
+        "key": "page",
+        "label": "Page",
+        "on": false
+       },
+       {
+        "key": "sheet",
+        "label": "Sheet",
+        "on": false
+       },
+       {
+        "key": "title",
+        "label": "Title",
+        "on": false
+       },
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": false
+       },
+       {
+        "key": "text",
+        "label": "Text",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "notes",
+      "on": true,
+      "title": "READ ME",
+      "columns": []
+     },
+     {
+      "key": "schedules",
+      "on": false,
+      "title": "SCHEDULES",
+      "columns": []
+     },
+     {
+      "key": "totals",
+      "on": false,
+      "title": "AIR DEVICE TOTALS",
+      "columns": [
+       {
+        "key": "type",
+        "label": "Type",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": false
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "fittings",
+      "on": false,
+      "title": "FITTINGS (AS DRAWN)",
+      "columns": [
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": false
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "vavs",
+      "on": false,
+      "title": "VAV BOXES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "Max CFM",
+        "on": false
+       },
+       {
+        "key": "inlet",
+        "label": "Inlet",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "rooms",
+      "on": false,
+      "title": "ROOMS",
+      "columns": [
+       {
+        "key": "number",
+        "label": "Number",
+        "on": false
+       },
+       {
+        "key": "name",
+        "label": "Name",
+        "on": false
+       }
+      ]
+     }
+    ]
+   },
+   "fields": [
+    "Job Name",
+    "Estimator",
+    "Bid No"
+   ],
+   "fileName": "Sample Job estimate 12.csv",
+   "csv": "Sample Job ESTIMATE\r\nEstimator: A. Person\r\nBid #12\r\n\r\n\"M-102 SECOND FLOOR DUCTWORK PLAN (1/8\"\" = 1'-0\"\")\"\r\n\r\nDUCT FOR Sample Job\r\nDuct size,Feet,Sys\r\n16×10,133.3,RA\r\n16×16,12.2,RA\r\n20×12,133.3,SA\r\n10×10,14.5,SA\r\n10×10,15.5,SA\r\n10×10,6.7,RA\r\n10×10,14.5,SA\r\n10×10,15.5,SA\r\n10×10,7.7,RA\r\n10×10,15.5,SA\r\n\r\nBY SIZE\r\nFt,Size\r\n14.3,RA 10×10\r\n133.3,RA 16×10\r\n12.2,RA 16×16\r\n75.7,SA 10×10\r\n133.3,SA 20×12\r\n\r\nGRILLES\r\nMark,Airflow\r\nS1-1-1,210\r\nS2-1,250\r\nS1-3-1,180\r\nR1-1-1,400\r\nU-1,150\r\nSR-1,1750\r\nSR-2,1750\r\nSR-3,1750\r\nSR-4,1750\r\nU-2,545\r\n\r\nREAD ME\r\nThe notes say the duct sizes shown are sheet metal sizes: a lined duct is made as drawn.\r\nNo air device schedule was found: devices are counted by their tags only.\r\n",
+   "error": null
+  },
+  {
+   "set": "rules-tags",
+   "layout": 2,
+   "values": {},
+   "checked": {
+    "title": [],
+    "fileName": "",
+    "sections": [
+     {
+      "key": "schedules",
+      "on": true,
+      "title": "SCHEDULES",
+      "columns": []
+     },
+     {
+      "key": "vavs",
+      "on": true,
+      "title": "VAV BOXES",
+      "columns": [
+       {
+        "key": "inlet",
+        "label": "Inlet size",
+        "on": true
+       },
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "Max CFM",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "sheets",
+      "on": false,
+      "title": "SHEETS",
+      "columns": [
+       {
+        "key": "page",
+        "label": "Page",
+        "on": false
+       },
+       {
+        "key": "sheet",
+        "label": "Sheet",
+        "on": false
+       },
+       {
+        "key": "title",
+        "label": "Title",
+        "on": false
+       },
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": false
+       },
+       {
+        "key": "text",
+        "label": "Text",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "devices",
+      "on": false,
+      "title": "AIR DEVICES",
+      "columns": [
+       {
+        "key": "tag",
+        "label": "Tag",
+        "on": false
+       },
+       {
+        "key": "type",
+        "label": "Type",
+        "on": false
+       },
+       {
+        "key": "sys",
+        "label": "Service",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": false
+       },
+       {
+        "key": "room",
+        "label": "Room",
+        "on": false
+       },
+       {
+        "key": "vav",
+        "label": "VAV",
+        "on": false
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": false
+       },
+       {
+        "key": "note",
+        "label": "Note",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "on": false,
+      "title": "AIR DEVICE TOTALS",
+      "columns": [
+       {
+        "key": "type",
+        "label": "Type",
+        "on": false
+       },
+       {
+        "key": "cfm",
+        "label": "CFM",
+        "on": false
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "runs",
+      "on": false,
+      "title": "DUCT RUNS",
+      "columns": [
+       {
+        "key": "id",
+        "label": "Run",
+        "on": false
+       },
+       {
+        "key": "sys",
+        "label": "System",
+        "on": false
+       },
+       {
+        "key": "size",
+        "label": "Size",
+        "on": false
+       },
+       {
+        "key": "length",
+        "label": "Length (ft)",
+        "on": false
+       },
+       {
+        "key": "from",
+        "label": "From",
+        "on": false
+       },
+       {
+        "key": "to",
+        "label": "To",
+        "on": false
+       },
+       {
+        "key": "status",
+        "label": "Status",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "bySize",
+      "on": false,
+      "title": "DUCT BY SIZE",
+      "columns": [
+       {
+        "key": "size",
+        "label": "Size",
+        "on": false
+       },
+       {
+        "key": "length",
+        "label": "Length (ft)",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "fittings",
+      "on": false,
+      "title": "FITTINGS (AS DRAWN)",
+      "columns": [
+       {
+        "key": "kind",
+        "label": "Kind",
+        "on": false
+       },
+       {
+        "key": "count",
+        "label": "Count",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "rooms",
+      "on": false,
+      "title": "ROOMS",
+      "columns": [
+       {
+        "key": "number",
+        "label": "Number",
+        "on": false
+       },
+       {
+        "key": "name",
+        "label": "Name",
+        "on": false
+       }
+      ]
+     },
+     {
+      "key": "notes",
+      "on": false,
+      "title": "NOTES",
+      "columns": []
+     }
+    ]
+   },
+   "fields": [],
+   "fileName": "rules-tags takeoff.csv",
+   "csv": "FAN SCHEDULE (M-601)\r\nTAG,SERVICE,CFM,E.S.P. IN. W.,GR .PM\r\nEF-1,EXHAUST,300,0.25,\"1,200\"\r\nRF-1,RETURN,\"1,400\",0.50,\"1,100\"\r\n\r\n\"M-102 SECOND FLOOR DUCTWORK PLAN (1/8\"\" = 1'-0\"\")\"\r\n\r\nVAV BOXES\r\nInlet size\r\n",
+   "error": null
+  },
+  {
+   "set": "rules-tags",
+   "layout": 3,
+   "values": {},
+   "checked": null,
+   "fields": [],
+   "fileName": "",
+   "csv": null,
+   "error": "This export template is damaged"
+  }
+ ]
+}

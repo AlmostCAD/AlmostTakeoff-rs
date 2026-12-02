@@ -1,0 +1,804 @@
+{
+ "set": "arch-rcp",
+ "file": "arch-rcp.pdf",
+ "takeoffSchedules": {
+  "vav": [],
+  "rtu": [],
+  "fans": [],
+  "air_devices": [],
+  "heaters": [],
+  "coils": [],
+  "other": []
+ },
+ "vdRunouts": false,
+ "spec": null,
+ "sheets": [
+  {
+   "n": 1,
+   "number": "A-121",
+   "kind": "plan",
+   "planWhy": "",
+   "turned": 0,
+   "w": 2448,
+   "h": 1584,
+   "frame": {
+    "rotate": 0,
+    "shown": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "userView": [
+     0,
+     0,
+     2448,
+     1584
+    ]
+   }
+  }
+ ],
+ "flags": [
+  "No air device schedule was found: devices are counted by their tags only.",
+  "1 sheet had text with no character map: read from the fonts' glyphs."
+ ],
+ "designs": [
+  {
+   "job": "A-121 REFLECTED CEILING PLAN",
+   "job_no": "",
+   "rev": "",
+   "engine": "AlmostTakeoff 1.22",
+   "source": "arch-rcp.pdf A-121 (REFLECTED CEILING PLAN)",
+   "ref": "",
+   "sheet": {
+    "name": "A-121",
+    "file": "arch-rcp.pdf",
+    "page": 1,
+    "scale": "1/8\" = 1'-0\"",
+    "origin_pt": [
+     0,
+     60
+    ],
+    "pt_per_ft": 9,
+    "view_pt": [
+     0,
+     60.1,
+     2249.5,
+     1555.5
+    ]
+   },
+   "scope": {
+    "drawing": "A-121"
+   },
+   "air_types": {},
+   "runs": [
+    {
+     "id": "SA-1",
+     "src": 0,
+     "sys": "SA",
+     "sys_from": "default",
+     "pts": [
+      [
+       37.17,
+       93.36
+      ],
+      [
+       180.61,
+       93.36
+      ]
+     ],
+     "sizes": [
+      [
+       6,
+       6
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "open"
+     },
+     "note": "size not labeled: taken as drawn (6\" wide, 143'-5\" long)",
+     "dtype": null,
+     "source_sheet": "A-121",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      334.5,
+      900.3,
+      1625.5,
+      900.3
+     ]
+    },
+    {
+     "id": "SA-2",
+     "src": 1,
+     "sys": "SA",
+     "sys_from": "default",
+     "pts": [
+      [
+       125.81,
+       93.11
+      ],
+      [
+       125.81,
+       125.94
+      ]
+     ],
+     "sizes": [
+      [
+       6,
+       6
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "open"
+     },
+     "note": "size not labeled: taken as drawn (6\" wide, 32'-10\" long)",
+     "dtype": null,
+     "source_sheet": "A-121",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1132.3,
+      898,
+      1132.3,
+      1193.5
+     ]
+    },
+    {
+     "id": "SA-3",
+     "src": 2,
+     "sys": "SA",
+     "sys_from": "default",
+     "pts": [
+      [
+       81.36,
+       93.11
+      ],
+      [
+       81.36,
+       125.94
+      ]
+     ],
+     "sizes": [
+      [
+       6,
+       6
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "open"
+     },
+     "note": "size not labeled: taken as drawn (6\" wide, 32'-10\" long)",
+     "dtype": null,
+     "source_sheet": "A-121",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      732.3,
+      898,
+      732.3,
+      1193.5
+     ]
+    }
+   ],
+   "vavs": [],
+   "terminals": [],
+   "collars": [],
+   "rooms": [
+    [
+     "101",
+     "OFFICE",
+     58.89,
+     118.95
+    ],
+    [
+     "102",
+     "OFFICE",
+     103.33,
+     118.95
+    ],
+    [
+     "103",
+     "CONFERENCE",
+     153.33,
+     118.95
+    ],
+    [
+     "104",
+     "CORRIDOR",
+     164.44,
+     80.06
+    ]
+   ],
+   "schedules": {
+    "vav": [],
+    "rtu": [],
+    "fans": [],
+    "air_devices": [],
+    "heaters": [],
+    "coils": [],
+    "other": []
+   },
+   "flags": [
+    "3 duct runs need a look (a size not labeled, or carried from a neighbor)."
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "page": 1,
+   "sheet": "A-121",
+   "title": "SAMPLE MECHANICAL SET",
+   "ppf": 9,
+   "plans": [
+    0
+   ]
+  }
+ ],
+ "sheetDesigns": [
+  {
+   "job": "A-121 REFLECTED CEILING PLAN",
+   "job_no": "",
+   "rev": "",
+   "engine": "AlmostTakeoff 1.22",
+   "source": "arch-rcp.pdf A-121 (REFLECTED CEILING PLAN)",
+   "ref": "",
+   "sheet": {
+    "name": "A-121",
+    "file": "arch-rcp.pdf",
+    "page": 1,
+    "scale": "1/8\" = 1'-0\"",
+    "origin_pt": [
+     0,
+     60
+    ],
+    "pt_per_ft": 9
+   },
+   "scope": {
+    "drawing": "A-121"
+   },
+   "air_types": {},
+   "runs": [
+    {
+     "id": "SA-1",
+     "src": 0,
+     "sys": "SA",
+     "sys_from": "default",
+     "pts": [
+      [
+       37.17,
+       93.36
+      ],
+      [
+       180.61,
+       93.36
+      ]
+     ],
+     "sizes": [
+      [
+       6,
+       6
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "open"
+     },
+     "note": "size not labeled: taken as drawn (6\" wide, 143'-5\" long)",
+     "dtype": null,
+     "source_sheet": "A-121",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      334.5,
+      900.3,
+      1625.5,
+      900.3
+     ]
+    },
+    {
+     "id": "SA-2",
+     "src": 1,
+     "sys": "SA",
+     "sys_from": "default",
+     "pts": [
+      [
+       125.81,
+       93.11
+      ],
+      [
+       125.81,
+       125.94
+      ]
+     ],
+     "sizes": [
+      [
+       6,
+       6
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "open"
+     },
+     "note": "size not labeled: taken as drawn (6\" wide, 32'-10\" long)",
+     "dtype": null,
+     "source_sheet": "A-121",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1132.3,
+      898,
+      1132.3,
+      1193.5
+     ]
+    },
+    {
+     "id": "SA-3",
+     "src": 2,
+     "sys": "SA",
+     "sys_from": "default",
+     "pts": [
+      [
+       81.36,
+       93.11
+      ],
+      [
+       81.36,
+       125.94
+      ]
+     ],
+     "sizes": [
+      [
+       6,
+       6
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "open"
+     },
+     "note": "size not labeled: taken as drawn (6\" wide, 32'-10\" long)",
+     "dtype": null,
+     "source_sheet": "A-121",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      732.3,
+      898,
+      732.3,
+      1193.5
+     ]
+    }
+   ],
+   "vavs": [],
+   "terminals": [],
+   "collars": [],
+   "rooms": [
+    [
+     "101",
+     "OFFICE",
+     58.89,
+     118.95
+    ],
+    [
+     "102",
+     "OFFICE",
+     103.33,
+     118.95
+    ],
+    [
+     "103",
+     "CONFERENCE",
+     153.33,
+     118.95
+    ],
+    [
+     "104",
+     "CORRIDOR",
+     164.44,
+     80.06
+    ]
+   ],
+   "schedules": {
+    "vav": [],
+    "rtu": [],
+    "fans": [],
+    "air_devices": [],
+    "heaters": [],
+    "coils": [],
+    "other": []
+   },
+   "flags": [
+    "3 duct runs need a look (a size not labeled, or carried from a neighbor)."
+   ]
+  }
+ ],
+ "forAlmostcad": [
+  {
+   "job": "A-121 REFLECTED CEILING PLAN",
+   "job_no": "",
+   "rev": "",
+   "engine": "AlmostTakeoff 1.22",
+   "source": "arch-rcp.pdf A-121 (REFLECTED CEILING PLAN)",
+   "ref": "",
+   "sheet": {
+    "name": "A-121",
+    "file": "arch-rcp.pdf",
+    "page": 1,
+    "scale": "1/8\" = 1'-0\"",
+    "origin_pt": [
+     0,
+     60
+    ],
+    "pt_per_ft": 9
+   },
+   "scope": {
+    "drawing": "A-121"
+   },
+   "air_types": {},
+   "runs": [
+    {
+     "id": "SA-1",
+     "src": 0,
+     "sys": "SA",
+     "sys_from": "default",
+     "pts": [
+      [
+       37.17,
+       93.36
+      ],
+      [
+       180.61,
+       93.36
+      ]
+     ],
+     "sizes": [
+      [
+       6,
+       6
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "open"
+     },
+     "note": "size not labeled: taken as drawn (6\" wide, 143'-5\" long)",
+     "dtype": null,
+     "source_sheet": "A-121",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      334.5,
+      900.3,
+      1625.5,
+      900.3
+     ]
+    },
+    {
+     "id": "SA-2",
+     "src": 1,
+     "sys": "SA",
+     "sys_from": "default",
+     "pts": [
+      [
+       125.81,
+       93.11
+      ],
+      [
+       125.81,
+       125.94
+      ]
+     ],
+     "sizes": [
+      [
+       6,
+       6
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "open"
+     },
+     "note": "size not labeled: taken as drawn (6\" wide, 32'-10\" long)",
+     "dtype": null,
+     "source_sheet": "A-121",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1132.3,
+      898,
+      1132.3,
+      1193.5
+     ]
+    },
+    {
+     "id": "SA-3",
+     "src": 2,
+     "sys": "SA",
+     "sys_from": "default",
+     "pts": [
+      [
+       81.36,
+       93.11
+      ],
+      [
+       81.36,
+       125.94
+      ]
+     ],
+     "sizes": [
+      [
+       6,
+       6
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "open"
+     },
+     "note": "size not labeled: taken as drawn (6\" wide, 32'-10\" long)",
+     "dtype": null,
+     "source_sheet": "A-121",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      732.3,
+      898,
+      732.3,
+      1193.5
+     ]
+    }
+   ],
+   "vavs": [],
+   "terminals": [],
+   "collars": [],
+   "rooms": [
+    [
+     "101",
+     "OFFICE",
+     58.89,
+     118.95
+    ],
+    [
+     "102",
+     "OFFICE",
+     103.33,
+     118.95
+    ],
+    [
+     "103",
+     "CONFERENCE",
+     153.33,
+     118.95
+    ],
+    [
+     "104",
+     "CORRIDOR",
+     164.44,
+     80.06
+    ]
+   ],
+   "schedules": {
+    "vav": [],
+    "rtu": [],
+    "fans": [],
+    "air_devices": [],
+    "heaters": [],
+    "coils": [],
+    "other": []
+   },
+   "flags": [
+    "3 duct runs need a look (a size not labeled, or carried from a neighbor)."
+   ],
+   "runouts": []
+  }
+ ],
+ "job": {
+  "job": {
+   "name": "arch-rcp",
+   "source_files": [
+    "arch-rcp.pdf"
+   ],
+   "created": "",
+   "engine_version": "1.22"
+  },
+  "sheets": [
+   {
+    "id": "A-121",
+    "page": 1,
+    "kind": "plan",
+    "title": "SAMPLE MECHANICAL SET",
+    "scale": "1/8\" = 1'-0\"",
+    "text_gate_score": 0.9,
+    "lanes_used": [
+     "A",
+     "C"
+    ]
+   }
+  ],
+  "equipment": [],
+  "rooms": [
+   {
+    "number": "101",
+    "name": "OFFICE",
+    "source_sheet": "A-121",
+    "lane": "A",
+    "confidence": "confirmed",
+    "bbox": [
+     511.6,
+     1125,
+     548.4,
+     1149
+    ]
+   },
+   {
+    "number": "102",
+    "name": "OFFICE",
+    "source_sheet": "A-121",
+    "lane": "A",
+    "confidence": "confirmed",
+    "bbox": [
+     911.6,
+     1125,
+     948.4,
+     1149
+    ]
+   },
+   {
+    "number": "103",
+    "name": "CONFERENCE",
+    "source_sheet": "A-121",
+    "lane": "A",
+    "confidence": "confirmed",
+    "bbox": [
+     1345.7,
+     1125,
+     1414.2,
+     1149
+    ]
+   },
+   {
+    "number": "104",
+    "name": "CORRIDOR",
+    "source_sheet": "A-121",
+    "lane": "A",
+    "confidence": "confirmed",
+    "bbox": [
+     1453.1,
+     775,
+     1506.9,
+     799
+    ]
+   }
+  ],
+  "terminals": [],
+  "duct_runs": [
+   {
+    "id": "A-121:SA-1",
+    "service": "SA",
+    "shape": "rect",
+    "size": "6x6",
+    "polyline_ft": [
+     [
+      37.17,
+      93.36
+     ],
+     [
+      180.61,
+      93.36
+     ]
+    ],
+    "from": "",
+    "to": "",
+    "note": "size not labeled: taken as drawn (6\" wide, 143'-5\" long)",
+    "source_sheet": "A-121",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     334.5,
+     900.3,
+     1625.5,
+     900.3
+    ]
+   },
+   {
+    "id": "A-121:SA-2",
+    "service": "SA",
+    "shape": "rect",
+    "size": "6x6",
+    "polyline_ft": [
+     [
+      125.81,
+      93.11
+     ],
+     [
+      125.81,
+      125.94
+     ]
+    ],
+    "from": "",
+    "to": "",
+    "note": "size not labeled: taken as drawn (6\" wide, 32'-10\" long)",
+    "source_sheet": "A-121",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     1132.3,
+     898,
+     1132.3,
+     1193.5
+    ]
+   },
+   {
+    "id": "A-121:SA-3",
+    "service": "SA",
+    "shape": "rect",
+    "size": "6x6",
+    "polyline_ft": [
+     [
+      81.36,
+      93.11
+     ],
+     [
+      81.36,
+      125.94
+     ]
+    ],
+    "from": "",
+    "to": "",
+    "note": "size not labeled: taken as drawn (6\" wide, 32'-10\" long)",
+    "source_sheet": "A-121",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     732.3,
+     898,
+     732.3,
+     1193.5
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "text": "No air device schedule was found: devices are counted by their tags only."
+   },
+   {
+    "text": "1 sheet had text with no character map: read from the fonts' glyphs."
+   }
+  ]
+ },
+ "csv": "AlmostTakeoff 1.22,arch-rcp.pdf\r\n\r\nSHEETS\r\nPage,Sheet,Title,Kind,Text\r\n1,A-121,SAMPLE MECHANICAL SET,plan,decoded from glyphs\r\n\r\n\"A-121 REFLECTED CEILING PLAN (1/8\"\" = 1'-0\"\")\"\r\nAIR DEVICES,Type,Service,CFM,Room,VAV,Status,Note\r\nTotals,Type,CFM,Count\r\nDUCT RUNS,System,Size,Length (ft),From,To,Status\r\nSA-1,SA,6×6,143.4,open,open,review\r\nSA-2,SA,6×6,32.8,open,open,review\r\nSA-3,SA,6×6,32.8,open,open,review\r\nDuct by size,Size,Length (ft)\r\n,SA 6×6,209.1\r\nFittings (as drawn),Kind,Count\r\n,Tap / tee,0\r\n,End cap,0\r\nVAV BOXES,Tag,Max CFM,Inlet\r\nROOMS,Number,Name\r\n,101,OFFICE\r\n,102,OFFICE\r\n,103,CONFERENCE\r\n,104,CORRIDOR\r\n\r\nNOTES\r\nNo air device schedule was found: devices are counted by their tags only.\r\n1 sheet had text with no character map: read from the fonts' glyphs.\r\n"
+}

@@ -1,0 +1,2670 @@
+{
+ "set": "sample-set-r90",
+ "file": "sample-set-r90.pdf",
+ "takeoffSchedules": {
+  "vav": [
+   {
+    "tag": "VAV-1",
+    "space_served": "101 OFFICE",
+    "cooling_cfm_max": 1000,
+    "cooling_cfm_min": 400,
+    "inlet_dia_in": 10,
+    "notes": "1-3",
+    "source_sheet": "M-601",
+    "page": 3,
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "VAV-2",
+    "space_served": "103 CONFERENCE",
+    "cooling_cfm_max": 600,
+    "cooling_cfm_min": 250,
+    "inlet_dia_in": 8,
+    "notes": "1-3",
+    "source_sheet": "M-601",
+    "page": 3,
+    "confidence": "confirmed"
+   }
+  ],
+  "rtu": [],
+  "fans": [
+   {
+    "tag": "EF-1",
+    "service": "EXHAUST",
+    "cfm": 250,
+    "esp_in_wg": 0.25,
+    "source_sheet": "M-601",
+    "page": 3,
+    "confidence": "confirmed"
+   }
+  ],
+  "air_devices": [
+   {
+    "symbol": "A",
+    "max_cfm": 190,
+    "service": "SUPPLY",
+    "type": "DIFFUSER",
+    "mfr": "ACME",
+    "model": "SQ-1",
+    "face_in": "24 x 24",
+    "neck_in": "6\" DIA",
+    "source_sheet": "M-601",
+    "page": 3,
+    "confidence": "confirmed"
+   },
+   {
+    "symbol": "B",
+    "max_cfm": 290,
+    "service": "SUPPLY",
+    "type": "DIFFUSER",
+    "mfr": "ACME",
+    "model": "SQ-1",
+    "face_in": "24 x 24",
+    "neck_in": "8\" DIA",
+    "source_sheet": "M-601",
+    "page": 3,
+    "confidence": "confirmed"
+   },
+   {
+    "symbol": "R",
+    "max_cfm": 800,
+    "service": "RETURN",
+    "type": "GRILLE",
+    "mfr": "ACME",
+    "model": "RG-2",
+    "face_in": "24 x 24",
+    "neck_in": "22 x 22",
+    "source_sheet": "M-601",
+    "page": 3,
+    "confidence": "confirmed"
+   }
+  ],
+  "heaters": [],
+  "coils": [],
+  "other": []
+ },
+ "vdRunouts": false,
+ "spec": null,
+ "sheets": [
+  {
+   "n": 1,
+   "number": "M-001",
+   "kind": "legend",
+   "planWhy": "",
+   "turned": 0,
+   "w": 2448,
+   "h": 1584,
+   "frame": {
+    "rotate": 90,
+    "shown": [
+     0,
+     -1,
+     1,
+     0,
+     0,
+     1584
+    ],
+    "userView": [
+     0,
+     0,
+     1584,
+     2448
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "number": "M-101",
+   "kind": "plan",
+   "planWhy": "",
+   "turned": 0,
+   "w": 2448,
+   "h": 1584,
+   "frame": {
+    "rotate": 90,
+    "shown": [
+     0,
+     -1,
+     1,
+     0,
+     0,
+     1584
+    ],
+    "userView": [
+     0,
+     0,
+     1584,
+     2448
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "number": "M-601",
+   "kind": "schedule",
+   "planWhy": "",
+   "turned": 0,
+   "w": 2448,
+   "h": 1584,
+   "frame": {
+    "rotate": 90,
+    "shown": [
+     0,
+     -1,
+     1,
+     0,
+     0,
+     1584
+    ],
+    "userView": [
+     0,
+     0,
+     1584,
+     2448
+    ]
+   }
+  }
+ ],
+ "flags": [
+  "3 sheets had text with no character map: read from the fonts' glyphs."
+ ],
+ "designs": [
+  {
+   "job": "M-101 HVAC - FLOOR PLAN",
+   "job_no": "",
+   "rev": "",
+   "engine": "AlmostTakeoff 1.22",
+   "source": "sample-set-r90.pdf M-101 (HVAC - FLOOR PLAN)",
+   "ref": "",
+   "sheet": {
+    "name": "M-101",
+    "file": "sample-set-r90.pdf",
+    "page": 2,
+    "scale": "1/8\" = 1'-0\"",
+    "origin_pt": [
+     1533,
+     0
+    ],
+    "rotation_deg": 90,
+    "pt_per_ft": 9,
+    "view_pt": [
+     37.5,
+     0,
+     1532.9,
+     2249.5
+    ]
+   },
+   "scope": {
+    "drawing": "M-101"
+   },
+   "air_types": {
+    "A": {
+     "service": "SUPPLY",
+     "type": "DIFFUSER",
+     "face_in": "24 x 24",
+     "neck_in": "6\" DIA",
+     "max_cfm": 190,
+     "mfr": "ACME",
+     "model": "SQ-1"
+    },
+    "B": {
+     "service": "SUPPLY",
+     "type": "DIFFUSER",
+     "face_in": "24 x 24",
+     "neck_in": "8\" DIA",
+     "max_cfm": 290,
+     "mfr": "ACME",
+     "model": "SQ-1"
+    },
+    "R": {
+     "service": "RETURN",
+     "type": "GRILLE",
+     "face_in": "24 x 24",
+     "neck_in": "22 x 22",
+     "max_cfm": 800,
+     "mfr": "ACME",
+     "model": "RG-2"
+    }
+   },
+   "runs": [
+    {
+     "id": "SA-6",
+     "src": 0,
+     "sys": "SA",
+     "sys_from": "vav",
+     "pts": [
+      [
+       27.78,
+       83.22
+      ],
+      [
+       42.22,
+       83.22
+      ]
+     ],
+     "sizes": [
+      [
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "vav_in",
+      "tag": "VAV-1"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      250,
+      800,
+      380,
+      800
+     ]
+    },
+    {
+     "id": "SA-1",
+     "src": 1,
+     "sys": "SA",
+     "sys_from": "label",
+     "pts": [
+      [
+       45.56,
+       83.22
+      ],
+      [
+       154.67,
+       83.22
+      ],
+      [
+       154.67,
+       61
+      ]
+     ],
+     "sizes": [
+      [
+       16,
+       12
+      ],
+      [
+       16,
+       12
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "vav_out",
+      "tag": "VAV-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      410,
+      600,
+      1392,
+      800
+     ]
+    },
+    {
+     "id": "SA-3",
+     "src": 2,
+     "sys": "SA",
+     "sys_from": "carried",
+     "pts": [
+      [
+       130,
+       105.94
+      ],
+      [
+       147.78,
+       105.94
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       12
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "open"
+     },
+     "note": "size not labeled: taken as drawn (12\" wide, 17'-9\" long)",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1170,
+      1004.5,
+      1330,
+      1004.5
+     ]
+    },
+    {
+     "id": "SA-7",
+     "src": 3,
+     "sys": "SA",
+     "sys_from": "device",
+     "pts": [
+      [
+       147.78,
+       105.44
+      ],
+      [
+       147.78,
+       112
+      ]
+     ],
+     "sizes": [
+      [
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "drop",
+      "grille": "B-2"
+     },
+     "note": "its unlabeled end at its B device's neck (the air device schedule)",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1330,
+      1000,
+      1330,
+      1059
+     ]
+    },
+    {
+     "id": "SA-2",
+     "src": 4,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       138.89,
+       83.22
+      ],
+      [
+       138.89,
+       105.44
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "tap",
+      "on": "SA-3"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1250,
+      800,
+      1250,
+      1000
+     ]
+    },
+    {
+     "id": "SA-8",
+     "src": 5,
+     "sys": "SA",
+     "sys_from": "device",
+     "pts": [
+      [
+       130,
+       105.44
+      ],
+      [
+       130,
+       112
+      ]
+     ],
+     "sizes": [
+      [
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "drop",
+      "grille": "B-1"
+     },
+     "note": "its unlabeled end at its B device's neck (the air device schedule)",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1170,
+      1000,
+      1170,
+      1059
+     ]
+    },
+    {
+     "id": "SA-4",
+     "src": 6,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       111.11,
+       83.22
+      ],
+      [
+       111.11,
+       100.89
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "drop",
+      "grille": "A-2"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1000,
+      800,
+      1000,
+      959
+     ]
+    },
+    {
+     "id": "SA-5",
+     "src": 7,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       66.67,
+       83.22
+      ],
+      [
+       66.67,
+       100.89
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "drop",
+      "grille": "A-1"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      600,
+      800,
+      600,
+      959
+     ]
+    }
+   ],
+   "vavs": [
+    {
+     "tag": "VAV-1",
+     "src": 0,
+     "cfm": 1000,
+     "min": 400,
+     "inlet": 10,
+     "xy": [
+      43.89,
+      83.22
+     ],
+     "dir": [
+      1,
+      0
+     ],
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      372,
+      827.4,
+      408.1,
+      839.3
+     ]
+    }
+   ],
+   "terminals": [
+    {
+     "tag": "A-1",
+     "src": 0,
+     "type": "A",
+     "sys": "SA",
+     "cfm": 150,
+     "xy": [
+      66.67,
+      100.89
+     ],
+     "vav": "VAV-1",
+     "neck": 6,
+     "vd": false,
+     "room": "101",
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      591,
+      950,
+      609,
+      968
+     ]
+    },
+    {
+     "tag": "A-2",
+     "src": 1,
+     "type": "A",
+     "sys": "SA",
+     "cfm": 150,
+     "xy": [
+      111.11,
+      100.89
+     ],
+     "vav": "VAV-1",
+     "neck": 6,
+     "vd": false,
+     "room": "102",
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      991,
+      950,
+      1009,
+      968
+     ]
+    },
+    {
+     "tag": "B-1",
+     "src": 2,
+     "type": "B",
+     "sys": "SA",
+     "cfm": 250,
+     "xy": [
+      130,
+      112
+     ],
+     "vav": null,
+     "neck": 8,
+     "vd": false,
+     "room": "103",
+     "how": "near",
+     "flags": [],
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1161,
+      1050,
+      1179,
+      1068
+     ]
+    },
+    {
+     "tag": "B-2",
+     "src": 3,
+     "type": "B",
+     "sys": "SA",
+     "cfm": 250,
+     "xy": [
+      147.78,
+      112
+     ],
+     "vav": null,
+     "neck": 8,
+     "vd": false,
+     "room": "103",
+     "how": "typ",
+     "flags": [],
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1321,
+      1050,
+      1339,
+      1068
+     ]
+    },
+    {
+     "tag": "R-1",
+     "src": 4,
+     "type": "R",
+     "sys": "RA",
+     "cfm": 400,
+     "xy": [
+      88.89,
+      74.33
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      791,
+      711,
+      809,
+      729
+     ]
+    }
+   ],
+   "collars": [],
+   "rooms": [
+    [
+     "101",
+     "OFFICE",
+     55.56,
+     116.84
+    ],
+    [
+     "102",
+     "OFFICE",
+     100,
+     116.84
+    ],
+    [
+     "103",
+     "CONFERENCE",
+     150,
+     116.84
+    ],
+    [
+     "104",
+     "CORRIDOR",
+     161.11,
+     76.84
+    ]
+   ],
+   "schedules": {
+    "vav": [
+     {
+      "tag": "VAV-1",
+      "space_served": "101 OFFICE",
+      "cooling_cfm_max": 1000,
+      "cooling_cfm_min": 400,
+      "inlet_dia_in": 10,
+      "notes": "1-3",
+      "source_sheet": "M-601",
+      "page": 3,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "VAV-2",
+      "space_served": "103 CONFERENCE",
+      "cooling_cfm_max": 600,
+      "cooling_cfm_min": 250,
+      "inlet_dia_in": 8,
+      "notes": "1-3",
+      "source_sheet": "M-601",
+      "page": 3,
+      "confidence": "confirmed"
+     }
+    ],
+    "rtu": [],
+    "fans": [
+     {
+      "tag": "EF-1",
+      "service": "EXHAUST",
+      "cfm": 250,
+      "esp_in_wg": 0.25,
+      "source_sheet": "M-601",
+      "page": 3,
+      "confidence": "confirmed"
+     }
+    ],
+    "air_devices": [
+     {
+      "symbol": "A",
+      "max_cfm": 190,
+      "service": "SUPPLY",
+      "type": "DIFFUSER",
+      "mfr": "ACME",
+      "model": "SQ-1",
+      "face_in": "24 x 24",
+      "neck_in": "6\" DIA",
+      "source_sheet": "M-601",
+      "page": 3,
+      "confidence": "confirmed"
+     },
+     {
+      "symbol": "B",
+      "max_cfm": 290,
+      "service": "SUPPLY",
+      "type": "DIFFUSER",
+      "mfr": "ACME",
+      "model": "SQ-1",
+      "face_in": "24 x 24",
+      "neck_in": "8\" DIA",
+      "source_sheet": "M-601",
+      "page": 3,
+      "confidence": "confirmed"
+     },
+     {
+      "symbol": "R",
+      "max_cfm": 800,
+      "service": "RETURN",
+      "type": "GRILLE",
+      "mfr": "ACME",
+      "model": "RG-2",
+      "face_in": "24 x 24",
+      "neck_in": "22 x 22",
+      "source_sheet": "M-601",
+      "page": 3,
+      "confidence": "confirmed"
+     }
+    ],
+    "heaters": [],
+    "coils": [],
+    "other": []
+   },
+   "flags": [
+    "1 duct run needs a look (a size not labeled, or carried from a neighbor)."
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "page": 2,
+   "sheet": "M-101",
+   "title": "HVAC - FLOOR PLAN",
+   "ppf": 9,
+   "plans": [
+    0
+   ]
+  }
+ ],
+ "sheetDesigns": [
+  {
+   "job": "M-101 HVAC - FLOOR PLAN",
+   "job_no": "",
+   "rev": "",
+   "engine": "AlmostTakeoff 1.22",
+   "source": "sample-set-r90.pdf M-101 (HVAC - FLOOR PLAN)",
+   "ref": "",
+   "sheet": {
+    "name": "M-101",
+    "file": "sample-set-r90.pdf",
+    "page": 2,
+    "scale": "1/8\" = 1'-0\"",
+    "origin_pt": [
+     1533,
+     0
+    ],
+    "rotation_deg": 90,
+    "pt_per_ft": 9
+   },
+   "scope": {
+    "drawing": "M-101"
+   },
+   "air_types": {
+    "A": {
+     "service": "SUPPLY",
+     "type": "DIFFUSER",
+     "face_in": "24 x 24",
+     "neck_in": "6\" DIA",
+     "max_cfm": 190,
+     "mfr": "ACME",
+     "model": "SQ-1"
+    },
+    "B": {
+     "service": "SUPPLY",
+     "type": "DIFFUSER",
+     "face_in": "24 x 24",
+     "neck_in": "8\" DIA",
+     "max_cfm": 290,
+     "mfr": "ACME",
+     "model": "SQ-1"
+    },
+    "R": {
+     "service": "RETURN",
+     "type": "GRILLE",
+     "face_in": "24 x 24",
+     "neck_in": "22 x 22",
+     "max_cfm": 800,
+     "mfr": "ACME",
+     "model": "RG-2"
+    }
+   },
+   "runs": [
+    {
+     "id": "SA-6",
+     "src": 0,
+     "sys": "SA",
+     "sys_from": "vav",
+     "pts": [
+      [
+       27.78,
+       83.22
+      ],
+      [
+       42.22,
+       83.22
+      ]
+     ],
+     "sizes": [
+      [
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "vav_in",
+      "tag": "VAV-1"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      250,
+      800,
+      380,
+      800
+     ]
+    },
+    {
+     "id": "SA-1",
+     "src": 1,
+     "sys": "SA",
+     "sys_from": "label",
+     "pts": [
+      [
+       45.56,
+       83.22
+      ],
+      [
+       154.67,
+       83.22
+      ],
+      [
+       154.67,
+       61
+      ]
+     ],
+     "sizes": [
+      [
+       16,
+       12
+      ],
+      [
+       16,
+       12
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "vav_out",
+      "tag": "VAV-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      410,
+      600,
+      1392,
+      800
+     ]
+    },
+    {
+     "id": "SA-3",
+     "src": 2,
+     "sys": "SA",
+     "sys_from": "carried",
+     "pts": [
+      [
+       130,
+       105.94
+      ],
+      [
+       147.78,
+       105.94
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       12
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "open"
+     },
+     "note": "size not labeled: taken as drawn (12\" wide, 17'-9\" long)",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1170,
+      1004.5,
+      1330,
+      1004.5
+     ]
+    },
+    {
+     "id": "SA-7",
+     "src": 3,
+     "sys": "SA",
+     "sys_from": "device",
+     "pts": [
+      [
+       147.78,
+       105.44
+      ],
+      [
+       147.78,
+       112
+      ]
+     ],
+     "sizes": [
+      [
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "drop",
+      "grille": "B-2"
+     },
+     "note": "its unlabeled end at its B device's neck (the air device schedule)",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1330,
+      1000,
+      1330,
+      1059
+     ]
+    },
+    {
+     "id": "SA-2",
+     "src": 4,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       138.89,
+       83.22
+      ],
+      [
+       138.89,
+       105.44
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "tap",
+      "on": "SA-3"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1250,
+      800,
+      1250,
+      1000
+     ]
+    },
+    {
+     "id": "SA-8",
+     "src": 5,
+     "sys": "SA",
+     "sys_from": "device",
+     "pts": [
+      [
+       130,
+       105.44
+      ],
+      [
+       130,
+       112
+      ]
+     ],
+     "sizes": [
+      [
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "drop",
+      "grille": "B-1"
+     },
+     "note": "its unlabeled end at its B device's neck (the air device schedule)",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1170,
+      1000,
+      1170,
+      1059
+     ]
+    },
+    {
+     "id": "SA-4",
+     "src": 6,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       111.11,
+       83.22
+      ],
+      [
+       111.11,
+       100.89
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "drop",
+      "grille": "A-2"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1000,
+      800,
+      1000,
+      959
+     ]
+    },
+    {
+     "id": "SA-5",
+     "src": 7,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       66.67,
+       83.22
+      ],
+      [
+       66.67,
+       100.89
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "drop",
+      "grille": "A-1"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      600,
+      800,
+      600,
+      959
+     ]
+    }
+   ],
+   "vavs": [
+    {
+     "tag": "VAV-1",
+     "src": 0,
+     "cfm": 1000,
+     "min": 400,
+     "inlet": 10,
+     "xy": [
+      43.89,
+      83.22
+     ],
+     "dir": [
+      1,
+      0
+     ],
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      372,
+      827.4,
+      408.1,
+      839.3
+     ]
+    }
+   ],
+   "terminals": [
+    {
+     "tag": "A-1",
+     "src": 0,
+     "type": "A",
+     "sys": "SA",
+     "cfm": 150,
+     "xy": [
+      66.67,
+      100.89
+     ],
+     "vav": "VAV-1",
+     "neck": 6,
+     "vd": false,
+     "room": "101",
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      591,
+      950,
+      609,
+      968
+     ]
+    },
+    {
+     "tag": "A-2",
+     "src": 1,
+     "type": "A",
+     "sys": "SA",
+     "cfm": 150,
+     "xy": [
+      111.11,
+      100.89
+     ],
+     "vav": "VAV-1",
+     "neck": 6,
+     "vd": false,
+     "room": "102",
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      991,
+      950,
+      1009,
+      968
+     ]
+    },
+    {
+     "tag": "B-1",
+     "src": 2,
+     "type": "B",
+     "sys": "SA",
+     "cfm": 250,
+     "xy": [
+      130,
+      112
+     ],
+     "vav": null,
+     "neck": 8,
+     "vd": false,
+     "room": "103",
+     "how": "near",
+     "flags": [],
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1161,
+      1050,
+      1179,
+      1068
+     ]
+    },
+    {
+     "tag": "B-2",
+     "src": 3,
+     "type": "B",
+     "sys": "SA",
+     "cfm": 250,
+     "xy": [
+      147.78,
+      112
+     ],
+     "vav": null,
+     "neck": 8,
+     "vd": false,
+     "room": "103",
+     "how": "typ",
+     "flags": [],
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1321,
+      1050,
+      1339,
+      1068
+     ]
+    },
+    {
+     "tag": "R-1",
+     "src": 4,
+     "type": "R",
+     "sys": "RA",
+     "cfm": 400,
+     "xy": [
+      88.89,
+      74.33
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      791,
+      711,
+      809,
+      729
+     ]
+    }
+   ],
+   "collars": [],
+   "rooms": [
+    [
+     "101",
+     "OFFICE",
+     55.56,
+     116.84
+    ],
+    [
+     "102",
+     "OFFICE",
+     100,
+     116.84
+    ],
+    [
+     "103",
+     "CONFERENCE",
+     150,
+     116.84
+    ],
+    [
+     "104",
+     "CORRIDOR",
+     161.11,
+     76.84
+    ]
+   ],
+   "schedules": {
+    "vav": [
+     {
+      "tag": "VAV-1",
+      "space_served": "101 OFFICE",
+      "cooling_cfm_max": 1000,
+      "cooling_cfm_min": 400,
+      "inlet_dia_in": 10,
+      "notes": "1-3",
+      "source_sheet": "M-601",
+      "page": 3,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "VAV-2",
+      "space_served": "103 CONFERENCE",
+      "cooling_cfm_max": 600,
+      "cooling_cfm_min": 250,
+      "inlet_dia_in": 8,
+      "notes": "1-3",
+      "source_sheet": "M-601",
+      "page": 3,
+      "confidence": "confirmed"
+     }
+    ],
+    "rtu": [],
+    "fans": [
+     {
+      "tag": "EF-1",
+      "service": "EXHAUST",
+      "cfm": 250,
+      "esp_in_wg": 0.25,
+      "source_sheet": "M-601",
+      "page": 3,
+      "confidence": "confirmed"
+     }
+    ],
+    "air_devices": [
+     {
+      "symbol": "A",
+      "max_cfm": 190,
+      "service": "SUPPLY",
+      "type": "DIFFUSER",
+      "mfr": "ACME",
+      "model": "SQ-1",
+      "face_in": "24 x 24",
+      "neck_in": "6\" DIA",
+      "source_sheet": "M-601",
+      "page": 3,
+      "confidence": "confirmed"
+     },
+     {
+      "symbol": "B",
+      "max_cfm": 290,
+      "service": "SUPPLY",
+      "type": "DIFFUSER",
+      "mfr": "ACME",
+      "model": "SQ-1",
+      "face_in": "24 x 24",
+      "neck_in": "8\" DIA",
+      "source_sheet": "M-601",
+      "page": 3,
+      "confidence": "confirmed"
+     },
+     {
+      "symbol": "R",
+      "max_cfm": 800,
+      "service": "RETURN",
+      "type": "GRILLE",
+      "mfr": "ACME",
+      "model": "RG-2",
+      "face_in": "24 x 24",
+      "neck_in": "22 x 22",
+      "source_sheet": "M-601",
+      "page": 3,
+      "confidence": "confirmed"
+     }
+    ],
+    "heaters": [],
+    "coils": [],
+    "other": []
+   },
+   "flags": [
+    "1 duct run needs a look (a size not labeled, or carried from a neighbor)."
+   ]
+  }
+ ],
+ "forAlmostcad": [
+  {
+   "job": "M-101 HVAC - FLOOR PLAN",
+   "job_no": "",
+   "rev": "",
+   "engine": "AlmostTakeoff 1.22",
+   "source": "sample-set-r90.pdf M-101 (HVAC - FLOOR PLAN)",
+   "ref": "",
+   "sheet": {
+    "name": "M-101",
+    "file": "sample-set-r90.pdf",
+    "page": 2,
+    "scale": "1/8\" = 1'-0\"",
+    "origin_pt": [
+     1533,
+     0
+    ],
+    "rotation_deg": 90,
+    "pt_per_ft": 9
+   },
+   "scope": {
+    "drawing": "M-101"
+   },
+   "air_types": {
+    "A": {
+     "service": "SUPPLY",
+     "type": "DIFFUSER",
+     "face_in": "24 x 24",
+     "neck_in": "6\" DIA",
+     "max_cfm": 190,
+     "mfr": "ACME",
+     "model": "SQ-1"
+    },
+    "B": {
+     "service": "SUPPLY",
+     "type": "DIFFUSER",
+     "face_in": "24 x 24",
+     "neck_in": "8\" DIA",
+     "max_cfm": 290,
+     "mfr": "ACME",
+     "model": "SQ-1"
+    },
+    "R": {
+     "service": "RETURN",
+     "type": "GRILLE",
+     "face_in": "24 x 24",
+     "neck_in": "22 x 22",
+     "max_cfm": 800,
+     "mfr": "ACME",
+     "model": "RG-2"
+    }
+   },
+   "runs": [
+    {
+     "id": "SA-6",
+     "src": 0,
+     "sys": "SA",
+     "sys_from": "vav",
+     "pts": [
+      [
+       27.78,
+       83.22
+      ],
+      [
+       42.22,
+       83.22
+      ]
+     ],
+     "sizes": [
+      [
+       10
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "vav_in",
+      "tag": "VAV-1"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      250,
+      800,
+      380,
+      800
+     ]
+    },
+    {
+     "id": "SA-1",
+     "src": 1,
+     "sys": "SA",
+     "sys_from": "label",
+     "pts": [
+      [
+       45.56,
+       83.22
+      ],
+      [
+       154.67,
+       83.22
+      ],
+      [
+       154.67,
+       61
+      ]
+     ],
+     "sizes": [
+      [
+       16,
+       12
+      ],
+      [
+       16,
+       12
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "vav_out",
+      "tag": "VAV-1"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      410,
+      600,
+      1392,
+      800
+     ]
+    },
+    {
+     "id": "SA-3",
+     "src": 2,
+     "sys": "SA",
+     "sys_from": "carried",
+     "pts": [
+      [
+       130,
+       105.94
+      ],
+      [
+       147.78,
+       105.94
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       12
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "open"
+     },
+     "note": "size not labeled: taken as drawn (12\" wide, 17'-9\" long)",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1170,
+      1004.5,
+      1330,
+      1004.5
+     ]
+    },
+    {
+     "id": "SA-7",
+     "src": 3,
+     "sys": "SA",
+     "sys_from": "device",
+     "pts": [
+      [
+       147.78,
+       105.44
+      ],
+      [
+       147.78,
+       112
+      ]
+     ],
+     "sizes": [
+      [
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "cap",
+      "note": "B-2 on its end"
+     },
+     "note": "its unlabeled end at its B device's neck (the air device schedule)",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1330,
+      1000,
+      1330,
+      1059
+     ]
+    },
+    {
+     "id": "SA-2",
+     "src": 4,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       138.89,
+       83.22
+      ],
+      [
+       138.89,
+       105.44
+      ]
+     ],
+     "sizes": [
+      [
+       12,
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "tap",
+      "on": "SA-3"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1250,
+      800,
+      1250,
+      1000
+     ]
+    },
+    {
+     "id": "SA-8",
+     "src": 5,
+     "sys": "SA",
+     "sys_from": "device",
+     "pts": [
+      [
+       130,
+       105.44
+      ],
+      [
+       130,
+       112
+      ]
+     ],
+     "sizes": [
+      [
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "cap",
+      "note": "B-1 on its end"
+     },
+     "note": "its unlabeled end at its B device's neck (the air device schedule)",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1170,
+      1000,
+      1170,
+      1059
+     ]
+    },
+    {
+     "id": "SA-4",
+     "src": 6,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       111.11,
+       83.22
+      ],
+      [
+       111.11,
+       100.89
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap",
+      "note": "A-2 on its end"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1000,
+      800,
+      1000,
+      959
+     ]
+    },
+    {
+     "id": "SA-5",
+     "src": 7,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       66.67,
+       83.22
+      ],
+      [
+       66.67,
+       100.89
+      ]
+     ],
+     "sizes": [
+      [
+       10,
+       8
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "cap",
+      "note": "A-1 on its end"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      600,
+      800,
+      600,
+      959
+     ]
+    }
+   ],
+   "vavs": [
+    {
+     "tag": "VAV-1",
+     "src": 0,
+     "cfm": 1000,
+     "min": 400,
+     "inlet": 10,
+     "xy": [
+      43.89,
+      83.22
+     ],
+     "dir": [
+      1,
+      0
+     ],
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      372,
+      827.4,
+      408.1,
+      839.3
+     ]
+    }
+   ],
+   "terminals": [
+    {
+     "tag": "A-1",
+     "src": 0,
+     "type": "A",
+     "sys": "SA",
+     "cfm": 150,
+     "xy": [
+      66.67,
+      100.89
+     ],
+     "vav": "VAV-1",
+     "neck": 6,
+     "vd": false,
+     "room": "101",
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      591,
+      950,
+      609,
+      968
+     ],
+     "feed": {
+      "run": "SA-5",
+      "tap": [
+       66.67,
+       100.89
+      ],
+      "path": []
+     }
+    },
+    {
+     "tag": "A-2",
+     "src": 1,
+     "type": "A",
+     "sys": "SA",
+     "cfm": 150,
+     "xy": [
+      111.11,
+      100.89
+     ],
+     "vav": "VAV-1",
+     "neck": 6,
+     "vd": false,
+     "room": "102",
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      991,
+      950,
+      1009,
+      968
+     ],
+     "feed": {
+      "run": "SA-4",
+      "tap": [
+       111.11,
+       100.89
+      ],
+      "path": []
+     }
+    },
+    {
+     "tag": "B-1",
+     "src": 2,
+     "type": "B",
+     "sys": "SA",
+     "cfm": 250,
+     "xy": [
+      130,
+      112
+     ],
+     "vav": null,
+     "neck": 8,
+     "vd": false,
+     "room": "103",
+     "how": "near",
+     "flags": [],
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1161,
+      1050,
+      1179,
+      1068
+     ],
+     "feed": {
+      "run": "SA-8",
+      "tap": [
+       130,
+       112
+      ],
+      "path": []
+     }
+    },
+    {
+     "tag": "B-2",
+     "src": 3,
+     "type": "B",
+     "sys": "SA",
+     "cfm": 250,
+     "xy": [
+      147.78,
+      112
+     ],
+     "vav": null,
+     "neck": 8,
+     "vd": false,
+     "room": "103",
+     "how": "typ",
+     "flags": [],
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      1321,
+      1050,
+      1339,
+      1068
+     ],
+     "feed": {
+      "run": "SA-7",
+      "tap": [
+       147.78,
+       112
+      ],
+      "path": []
+     }
+    },
+    {
+     "tag": "R-1",
+     "src": 4,
+     "type": "R",
+     "sys": "RA",
+     "cfm": 400,
+     "xy": [
+      88.89,
+      74.33
+     ],
+     "vav": null,
+     "vd": false,
+     "how": "leader",
+     "flags": [],
+     "source_sheet": "M-101",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      791,
+      711,
+      809,
+      729
+     ]
+    }
+   ],
+   "collars": [],
+   "rooms": [
+    [
+     "101",
+     "OFFICE",
+     55.56,
+     116.84
+    ],
+    [
+     "102",
+     "OFFICE",
+     100,
+     116.84
+    ],
+    [
+     "103",
+     "CONFERENCE",
+     150,
+     116.84
+    ],
+    [
+     "104",
+     "CORRIDOR",
+     161.11,
+     76.84
+    ]
+   ],
+   "schedules": {
+    "vav": [
+     {
+      "tag": "VAV-1",
+      "space_served": "101 OFFICE",
+      "cooling_cfm_max": 1000,
+      "cooling_cfm_min": 400,
+      "inlet_dia_in": 10,
+      "notes": "1-3",
+      "source_sheet": "M-601",
+      "page": 3,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "VAV-2",
+      "space_served": "103 CONFERENCE",
+      "cooling_cfm_max": 600,
+      "cooling_cfm_min": 250,
+      "inlet_dia_in": 8,
+      "notes": "1-3",
+      "source_sheet": "M-601",
+      "page": 3,
+      "confidence": "confirmed"
+     }
+    ],
+    "rtu": [],
+    "fans": [
+     {
+      "tag": "EF-1",
+      "service": "EXHAUST",
+      "cfm": 250,
+      "esp_in_wg": 0.25,
+      "source_sheet": "M-601",
+      "page": 3,
+      "confidence": "confirmed"
+     }
+    ],
+    "air_devices": [
+     {
+      "symbol": "A",
+      "max_cfm": 190,
+      "service": "SUPPLY",
+      "type": "DIFFUSER",
+      "mfr": "ACME",
+      "model": "SQ-1",
+      "face_in": "24 x 24",
+      "neck_in": "6\" DIA",
+      "source_sheet": "M-601",
+      "page": 3,
+      "confidence": "confirmed"
+     },
+     {
+      "symbol": "B",
+      "max_cfm": 290,
+      "service": "SUPPLY",
+      "type": "DIFFUSER",
+      "mfr": "ACME",
+      "model": "SQ-1",
+      "face_in": "24 x 24",
+      "neck_in": "8\" DIA",
+      "source_sheet": "M-601",
+      "page": 3,
+      "confidence": "confirmed"
+     },
+     {
+      "symbol": "R",
+      "max_cfm": 800,
+      "service": "RETURN",
+      "type": "GRILLE",
+      "mfr": "ACME",
+      "model": "RG-2",
+      "face_in": "24 x 24",
+      "neck_in": "22 x 22",
+      "source_sheet": "M-601",
+      "page": 3,
+      "confidence": "confirmed"
+     }
+    ],
+    "heaters": [],
+    "coils": [],
+    "other": []
+   },
+   "flags": [
+    "1 duct run needs a look (a size not labeled, or carried from a neighbor)."
+   ],
+   "runouts": []
+  }
+ ],
+ "job": {
+  "job": {
+   "name": "sample-set-r90",
+   "source_files": [
+    "sample-set-r90.pdf"
+   ],
+   "created": "",
+   "engine_version": "1.22"
+  },
+  "sheets": [
+   {
+    "id": "M-001",
+    "page": 1,
+    "kind": "legend",
+    "title": "MECHANICAL - LEGEND",
+    "scale": "",
+    "text_gate_score": 0.88,
+    "lanes_used": [
+     "A",
+     "C"
+    ]
+   },
+   {
+    "id": "M-101",
+    "page": 2,
+    "kind": "plan",
+    "title": "HVAC - FLOOR PLAN",
+    "scale": "1/8\" = 1'-0\"",
+    "text_gate_score": 0.97,
+    "lanes_used": [
+     "A",
+     "C"
+    ]
+   },
+   {
+    "id": "M-601",
+    "page": 3,
+    "kind": "schedule",
+    "title": "MECHANICAL - SCHEDULES",
+    "scale": "",
+    "text_gate_score": 0.89,
+    "lanes_used": [
+     "A",
+     "C"
+    ]
+   }
+  ],
+  "equipment": [
+   {
+    "tag": "VAV-1",
+    "type": "VAV",
+    "serves": "101 OFFICE",
+    "supply_cfm": 1000,
+    "min_cfm": 400,
+    "inlet_in": 10,
+    "source_sheet": "M-601",
+    "lane": "A",
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "VAV-2",
+    "type": "VAV",
+    "serves": "103 CONFERENCE",
+    "supply_cfm": 600,
+    "min_cfm": 250,
+    "inlet_in": 8,
+    "source_sheet": "M-601",
+    "lane": "A",
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "EF-1",
+    "type": "EF",
+    "serves": "",
+    "supply_cfm": 250,
+    "source_sheet": "M-601",
+    "lane": "A",
+    "confidence": "confirmed"
+   }
+  ],
+  "rooms": [
+   {
+    "number": "101",
+    "name": "OFFICE",
+    "source_sheet": "M-101",
+    "lane": "A",
+    "confidence": "confirmed",
+    "bbox": [
+     481.6,
+     1097,
+     518.4,
+     1121
+    ]
+   },
+   {
+    "number": "102",
+    "name": "OFFICE",
+    "source_sheet": "M-101",
+    "lane": "A",
+    "confidence": "confirmed",
+    "bbox": [
+     881.6,
+     1097,
+     918.4,
+     1121
+    ]
+   },
+   {
+    "number": "103",
+    "name": "CONFERENCE",
+    "source_sheet": "M-101",
+    "lane": "A",
+    "confidence": "confirmed",
+    "bbox": [
+     1315.7,
+     1097,
+     1384.2,
+     1121
+    ]
+   },
+   {
+    "number": "104",
+    "name": "CORRIDOR",
+    "source_sheet": "M-101",
+    "lane": "A",
+    "confidence": "confirmed",
+    "bbox": [
+     1423.1,
+     737,
+     1476.9,
+     761
+    ]
+   }
+  ],
+  "terminals": [
+   {
+    "tag": "M-101:A-1",
+    "type": "DIFFUSER",
+    "symbol": "A",
+    "service": "SUPPLY",
+    "cfm": 150,
+    "room": "101",
+    "neck": 6,
+    "source_sheet": "M-101",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     591,
+     950,
+     609,
+     968
+    ]
+   },
+   {
+    "tag": "M-101:A-2",
+    "type": "DIFFUSER",
+    "symbol": "A",
+    "service": "SUPPLY",
+    "cfm": 150,
+    "room": "102",
+    "neck": 6,
+    "source_sheet": "M-101",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     991,
+     950,
+     1009,
+     968
+    ]
+   },
+   {
+    "tag": "M-101:B-1",
+    "type": "DIFFUSER",
+    "symbol": "B",
+    "service": "SUPPLY",
+    "cfm": 250,
+    "room": "103",
+    "neck": 8,
+    "source_sheet": "M-101",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     1161,
+     1050,
+     1179,
+     1068
+    ]
+   },
+   {
+    "tag": "M-101:B-2",
+    "type": "DIFFUSER",
+    "symbol": "B",
+    "service": "SUPPLY",
+    "cfm": 250,
+    "room": "103",
+    "neck": 8,
+    "source_sheet": "M-101",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     1321,
+     1050,
+     1339,
+     1068
+    ]
+   },
+   {
+    "tag": "M-101:R-1",
+    "type": "GRILLE",
+    "symbol": "R",
+    "service": "RETURN",
+    "cfm": 400,
+    "room": "",
+    "neck": null,
+    "source_sheet": "M-101",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     791,
+     711,
+     809,
+     729
+    ]
+   }
+  ],
+  "duct_runs": [
+   {
+    "id": "M-101:SA-6",
+    "service": "SA",
+    "shape": "round",
+    "size": "10",
+    "polyline_ft": [
+     [
+      27.78,
+      83.22
+     ],
+     [
+      42.22,
+      83.22
+     ]
+    ],
+    "from": "",
+    "to": "VAV-1",
+    "note": "",
+    "source_sheet": "M-101",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     250,
+     800,
+     380,
+     800
+    ]
+   },
+   {
+    "id": "M-101:SA-1",
+    "service": "SA",
+    "shape": "rect",
+    "size": "16x12",
+    "polyline_ft": [
+     [
+      45.56,
+      83.22
+     ],
+     [
+      154.67,
+      83.22
+     ],
+     [
+      154.67,
+      61
+     ]
+    ],
+    "from": "VAV-1",
+    "to": "",
+    "note": "",
+    "source_sheet": "M-101",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     410,
+     600,
+     1392,
+     800
+    ]
+   },
+   {
+    "id": "M-101:SA-3",
+    "service": "SA",
+    "shape": "rect",
+    "size": "12x12",
+    "polyline_ft": [
+     [
+      130,
+      105.94
+     ],
+     [
+      147.78,
+      105.94
+     ]
+    ],
+    "from": "",
+    "to": "",
+    "note": "size not labeled: taken as drawn (12\" wide, 17'-9\" long)",
+    "source_sheet": "M-101",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     1170,
+     1004.5,
+     1330,
+     1004.5
+    ]
+   },
+   {
+    "id": "M-101:SA-7",
+    "service": "SA",
+    "shape": "round",
+    "size": "8",
+    "polyline_ft": [
+     [
+      147.78,
+      105.44
+     ],
+     [
+      147.78,
+      112
+     ]
+    ],
+    "from": "",
+    "to": "",
+    "note": "its unlabeled end at its B device's neck (the air device schedule)",
+    "source_sheet": "M-101",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     1330,
+     1000,
+     1330,
+     1059
+    ]
+   },
+   {
+    "id": "M-101:SA-2",
+    "service": "SA",
+    "shape": "rect",
+    "size": "12x8",
+    "polyline_ft": [
+     [
+      138.89,
+      83.22
+     ],
+     [
+      138.89,
+      105.44
+     ]
+    ],
+    "from": "SA-1",
+    "to": "SA-3",
+    "note": "",
+    "source_sheet": "M-101",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     1250,
+     800,
+     1250,
+     1000
+    ]
+   },
+   {
+    "id": "M-101:SA-8",
+    "service": "SA",
+    "shape": "round",
+    "size": "8",
+    "polyline_ft": [
+     [
+      130,
+      105.44
+     ],
+     [
+      130,
+      112
+     ]
+    ],
+    "from": "",
+    "to": "",
+    "note": "its unlabeled end at its B device's neck (the air device schedule)",
+    "source_sheet": "M-101",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     1170,
+     1000,
+     1170,
+     1059
+    ]
+   },
+   {
+    "id": "M-101:SA-4",
+    "service": "SA",
+    "shape": "rect",
+    "size": "10x8",
+    "polyline_ft": [
+     [
+      111.11,
+      83.22
+     ],
+     [
+      111.11,
+      100.89
+     ]
+    ],
+    "from": "SA-1",
+    "to": "",
+    "note": "",
+    "source_sheet": "M-101",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     1000,
+     800,
+     1000,
+     959
+    ]
+   },
+   {
+    "id": "M-101:SA-5",
+    "service": "SA",
+    "shape": "rect",
+    "size": "10x8",
+    "polyline_ft": [
+     [
+      66.67,
+      83.22
+     ],
+     [
+      66.67,
+      100.89
+     ]
+    ],
+    "from": "SA-1",
+    "to": "",
+    "note": "",
+    "source_sheet": "M-101",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     600,
+     800,
+     600,
+     959
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "text": "3 sheets had text with no character map: read from the fonts' glyphs."
+   }
+  ]
+ },
+ "csv": "AlmostTakeoff 1.22,sample-set-r90.pdf\r\n\r\nSHEETS\r\nPage,Sheet,Title,Kind,Text\r\n1,M-001,MECHANICAL - LEGEND,legend,decoded from glyphs\r\n2,M-101,HVAC - FLOOR PLAN,plan,decoded from glyphs\r\n3,M-601,MECHANICAL - SCHEDULES,schedule,decoded from glyphs\r\n\r\nAIR DEVICE SCHEDULE (M-601)\r\nTAG,MAX CFM,SERVICE,TYPE,SIZE (INCHES) / FACE,SIZE (INCHES) / NECK,MANUF,MODEL\r\nA,190,SUPPLY,DIFFUSER,24 x 24,\"6\"\" DIA\",ACME,SQ-1\r\nB,290,SUPPLY,DIFFUSER,24 x 24,\"8\"\" DIA\",ACME,SQ-1\r\nR,800,RETURN,GRILLE,24 x 24,22 x 22,ACME,RG-2\r\n\r\nEXHAUST FAN SCHEDULE (M-601)\r\nTAG,SERVICE,CFM,E.S.P. IN. W.,GR .PM\r\nEF-1,EXHAUST,250,0.25,\"1,200\"\r\n\r\nVAV BOX SCHEDULE (M-601)\r\nTAG,SPACE SERVED,COOLING CFM / MAX,COOLING CFM / MIN,INLET SIZE,NOTES\r\nVAV-1,101 OFFICE,\"1,000\",400,10,1-3\r\nVAV-2,103 CONFERENCE,600,250,8,1-3\r\n\r\n\"M-101 HVAC - FLOOR PLAN (1/8\"\" = 1'-0\"\")\"\r\nAIR DEVICES,Type,Service,CFM,Room,VAV,Status,Note\r\nA-1,A,SA,150,101,VAV-1,confirmed,\r\nA-2,A,SA,150,102,VAV-1,confirmed,\r\nB-1,B,SA,250,103,,confirmed,\r\nB-2,B,SA,250,103,,confirmed,\r\nR-1,R,RA,400,,,confirmed,\r\nTotals,Type,CFM,Count\r\n,A,150,2\r\n,B,250,2\r\n,R,400,1\r\nDUCT RUNS,System,Size,Length (ft),From,To,Status\r\nSA-6,SA,10Ø,14.4,open,vav_in VAV-1,confirmed\r\nSA-1,SA,16×12,131.3,vav_out VAV-1,cap,confirmed\r\nSA-3,SA,12×12,17.8,open,open,review\r\nSA-7,SA,8Ø,6.6,open,drop B-2,confirmed\r\nSA-2,SA,12×8,22.2,tap SA-1,tap,confirmed\r\nSA-8,SA,8Ø,6.6,open,drop B-1,confirmed\r\nSA-4,SA,10×8,17.7,tap SA-1,drop A-2,confirmed\r\nSA-5,SA,10×8,17.7,tap SA-1,drop A-1,confirmed\r\nDuct by size,Size,Length (ft)\r\n,SA 10×8,35.3\r\n,SA 10Ø,14.4\r\n,SA 12×12,17.8\r\n,SA 12×8,22.2\r\n,SA 16×12,131.3\r\n,SA 8Ø,13.1\r\nFittings (as drawn),Kind,Count\r\n,Elbow 90°,1\r\n,Tap / tee,3\r\n,End cap,1\r\nVAV BOXES,Tag,Max CFM,Inlet\r\n,VAV-1,1000,10\r\nROOMS,Number,Name\r\n,101,OFFICE\r\n,102,OFFICE\r\n,103,CONFERENCE\r\n,104,CORRIDOR\r\n\r\nNOTES\r\n3 sheets had text with no character map: read from the fonts' glyphs.\r\n"
+}

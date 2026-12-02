@@ -1,0 +1,1 @@
+clipboard-win 3.0.1 as published on crates.io (version 5.4.3 ships no licence file)

@@ -1,0 +1,84 @@
+{
+ "set": "layered",
+ "file": "layered.pdf",
+ "takeoffSchedules": {
+  "vav": [],
+  "rtu": [],
+  "fans": [],
+  "air_devices": [],
+  "heaters": [],
+  "coils": [],
+  "other": []
+ },
+ "vdRunouts": false,
+ "spec": null,
+ "sheets": [
+  {
+   "n": 1,
+   "number": "",
+   "kind": "other",
+   "planWhy": "its title names no kind of sheet the takeoff knows, and no drawing on it has a scale read",
+   "turned": 0,
+   "w": 1000,
+   "h": 600,
+   "frame": {
+    "rotate": 0,
+    "shown": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "userView": [
+     0,
+     0,
+     1000,
+     600
+    ]
+   }
+  }
+ ],
+ "flags": [
+  "No air device schedule was found: devices are counted by their tags only."
+ ],
+ "designs": [],
+ "groups": [],
+ "sheetDesigns": [],
+ "forAlmostcad": [],
+ "job": {
+  "job": {
+   "name": "layered",
+   "source_files": [
+    "layered.pdf"
+   ],
+   "created": "",
+   "engine_version": "1.22"
+  },
+  "sheets": [
+   {
+    "id": "p1",
+    "page": 1,
+    "kind": "other",
+    "title": "",
+    "scale": "",
+    "text_gate_score": 0,
+    "lanes_used": [
+     "A",
+     "C"
+    ]
+   }
+  ],
+  "equipment": [],
+  "rooms": [],
+  "terminals": [],
+  "duct_runs": [],
+  "notes": [
+   {
+    "text": "No air device schedule was found: devices are counted by their tags only."
+   }
+  ]
+ },
+ "csv": "AlmostTakeoff 1.22,layered.pdf\r\n\r\nSHEETS\r\nPage,Sheet,Title,Kind,Text\r\n1,,,other,text layer\r\n\r\nNOTES\r\nNo air device schedule was found: devices are counted by their tags only.\r\n"
+}

@@ -1,0 +1,21 @@
+[package]
+name = "almosttakeoff-exports"
+description = "What AlmostTakeoff hands on (exports.js): each plan view as the design takeoff AlmostCAD TAKEOFF reads, a sheet's views as one takeoff with its air devices joined to its ducts, the takeoff engine's job.json and the CSV."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+almosttakeoff-model = { workspace = true }
+almosttakeoff-ducts = { workspace = true }
+almosttakeoff-planread = { workspace = true }
+almosttakeoff-systems = { workspace = true }
+almosttakeoff-pipeline = { workspace = true }
+regex = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+# (the browser's clock on the web, where std's panics)
+web-time = { workspace = true }
+
+[dev-dependencies]

@@ -1,0 +1,10 @@
+[package]
+name = "almosttakeoff-geom"
+description = "Geometry helpers for AlmostTakeoff's plan readers: a segment grid index, axis lines, coverage."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+almosttakeoff-model = { workspace = true }

@@ -1,0 +1,301 @@
+{
+ "set": "arch-rcp",
+ "sheets": [
+  {
+   "n": 1,
+   "number": "A-121",
+   "kindWord": "Plan",
+   "read": true,
+   "chars": {
+    "read": 178,
+    "total": 178
+   }
+  }
+ ],
+ "lists": [
+  {
+   "id": "runs",
+   "group": "plans",
+   "kind": "runs",
+   "label": "Duct runs",
+   "title": "DUCT RUNS ON THE PLANS",
+   "unit": "runs",
+   "sheets": [
+    "A-121"
+   ],
+   "columns": [
+    "id",
+    "sys",
+    "size",
+    "len",
+    "to",
+    "sheet"
+   ],
+   "rows": [
+    {
+     "id": "p0:r:0",
+     "label": "SA-1",
+     "page": 1,
+     "sheet": "A-121",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "size not labeled: taken as drawn (6\" wide, 143'-5\" long)"
+     ],
+     "cells": {
+      "id": "SA-1",
+      "sys": "SA",
+      "size": "6×6",
+      "len": "143'-5\"",
+      "from": "open end",
+      "to": "open end",
+      "sheet": "A-121 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      334.53000000000003,
+      900.24,
+      1625.4900000000002,
+      900.24
+     ]
+    },
+    {
+     "id": "p0:r:1",
+     "label": "SA-2",
+     "page": 1,
+     "sheet": "A-121",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "size not labeled: taken as drawn (6\" wide, 32'-10\" long)"
+     ],
+     "cells": {
+      "id": "SA-2",
+      "sys": "SA",
+      "size": "6×6",
+      "len": "32'-10\"",
+      "from": "open end",
+      "to": "open end",
+      "sheet": "A-121 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      1132.29,
+      897.99,
+      1132.29,
+      1193.46
+     ]
+    },
+    {
+     "id": "p0:r:2",
+     "label": "SA-3",
+     "page": 1,
+     "sheet": "A-121",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "size not labeled: taken as drawn (6\" wide, 32'-10\" long)"
+     ],
+     "cells": {
+      "id": "SA-3",
+      "sys": "SA",
+      "size": "6×6",
+      "len": "32'-10\"",
+      "from": "open end",
+      "to": "open end",
+      "sheet": "A-121 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      732.24,
+      897.99,
+      732.24,
+      1193.46
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rooms",
+   "group": "plans",
+   "kind": "rooms",
+   "label": "Rooms",
+   "title": "ROOMS ON THE PLANS",
+   "unit": "rooms",
+   "sheets": [
+    "A-121"
+   ],
+   "columns": [
+    "number",
+    "name",
+    "sheet"
+   ],
+   "rows": [
+    {
+     "id": "p0:rm:0",
+     "label": "101",
+     "page": 1,
+     "sheet": "A-121",
+     "plan": 0,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "number": "101",
+      "name": "OFFICE",
+      "sheet": "A-121 / 1"
+     },
+     "fields": [
+      {
+       "key": "number",
+       "type": "text",
+       "rule": null
+      },
+      {
+       "key": "name",
+       "type": "text",
+       "rule": null
+      }
+     ],
+     "box": [
+      511.583984375,
+      1125.005,
+      548.420484375,
+      1149.03
+     ]
+    },
+    {
+     "id": "p0:rm:1",
+     "label": "102",
+     "page": 1,
+     "sheet": "A-121",
+     "plan": 0,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "number": "102",
+      "name": "OFFICE",
+      "sheet": "A-121 / 1"
+     },
+     "fields": [
+      {
+       "key": "number",
+       "type": "text",
+       "rule": null
+      },
+      {
+       "key": "name",
+       "type": "text",
+       "rule": null
+      }
+     ],
+     "box": [
+      911.583984375,
+      1125.005,
+      948.420484375,
+      1149.03
+     ]
+    },
+    {
+     "id": "p0:rm:2",
+     "label": "103",
+     "page": 1,
+     "sheet": "A-121",
+     "plan": 0,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "number": "103",
+      "name": "CONFERENCE",
+      "sheet": "A-121 / 1"
+     },
+     "fields": [
+      {
+       "key": "number",
+       "type": "text",
+       "rule": null
+      },
+      {
+       "key": "name",
+       "type": "text",
+       "rule": null
+      }
+     ],
+     "box": [
+      1345.748046875,
+      1125.005,
+      1414.248046875,
+      1149.03
+     ]
+    },
+    {
+     "id": "p0:rm:3",
+     "label": "104",
+     "page": 1,
+     "sheet": "A-121",
+     "plan": 0,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "number": "104",
+      "name": "CORRIDOR",
+      "sheet": "A-121 / 1"
+     },
+     "fields": [
+      {
+       "key": "number",
+       "type": "text",
+       "rule": null
+      },
+      {
+       "key": "name",
+       "type": "text",
+       "rule": null
+      }
+     ],
+     "box": [
+      1453.1390380859375,
+      775.005,
+      1506.8570380859373,
+      799.03
+     ]
+    }
+   ]
+  }
+ ]
+}

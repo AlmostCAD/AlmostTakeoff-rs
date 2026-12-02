@@ -1,0 +1,1 @@
+the MIT standard text (no published version of block ships a licence file; the copyright holders are those of its Cargo.toml authors and repository http://github.com/SSheldon/rust-block)

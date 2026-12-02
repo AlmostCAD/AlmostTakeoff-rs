@@ -1,0 +1,1179 @@
+{
+ "set": "rules-tags",
+ "sheets": [
+  {
+   "n": 1,
+   "number": "M-102",
+   "kindWord": "Plan",
+   "read": true,
+   "chars": {
+    "read": 417,
+    "total": 417
+   }
+  },
+  {
+   "n": 2,
+   "number": "M-601",
+   "kindWord": "Schedules",
+   "read": true,
+   "chars": {
+    "read": 141,
+    "total": 141
+   }
+  }
+ ],
+ "lists": [
+  {
+   "id": "s0",
+   "group": "schedules",
+   "kind": "fan",
+   "label": "Fans",
+   "title": "FAN SCHEDULE",
+   "unit": "rows",
+   "sheets": [
+    "M-601"
+   ],
+   "columns": [
+    "tag",
+    "cfm",
+    "esp_in_wg",
+    "service",
+    "col5"
+   ],
+   "rows": [
+    {
+     "id": "s0:EF-1",
+     "label": "EF-1",
+     "page": 2,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "tag": "EF-1",
+      "service": "EXHAUST",
+      "cfm": "300",
+      "esp_in_wg": "0.25",
+      "col5": "1,200"
+     },
+     "fields": [
+      {
+       "key": "tag",
+       "type": "text",
+       "rule": "tag"
+      },
+      {
+       "key": "service",
+       "type": "text",
+       "rule": "service"
+      },
+      {
+       "key": "cfm",
+       "type": "num",
+       "rule": "cfm"
+      },
+      {
+       "key": "esp_in_wg",
+       "type": "num",
+       "rule": "esp_in_wg"
+      },
+      {
+       "key": "col5",
+       "type": "text",
+       "rule": "col5"
+      }
+     ],
+     "box": [
+      900,
+      1334,
+      1220,
+      1356
+     ]
+    },
+    {
+     "id": "s0:RF-1",
+     "label": "RF-1",
+     "page": 2,
+     "sheet": "M-601",
+     "plan": null,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "tag": "RF-1",
+      "service": "RETURN",
+      "cfm": "1,400",
+      "esp_in_wg": "0.50",
+      "col5": "1,100"
+     },
+     "fields": [
+      {
+       "key": "tag",
+       "type": "text",
+       "rule": "tag"
+      },
+      {
+       "key": "service",
+       "type": "text",
+       "rule": "service"
+      },
+      {
+       "key": "cfm",
+       "type": "num",
+       "rule": "cfm"
+      },
+      {
+       "key": "esp_in_wg",
+       "type": "num",
+       "rule": "esp_in_wg"
+      },
+      {
+       "key": "col5",
+       "type": "text",
+       "rule": "col5"
+      }
+     ],
+     "box": [
+      900,
+      1312,
+      1220,
+      1334
+     ]
+    }
+   ]
+  },
+  {
+   "id": "devices",
+   "group": "plans",
+   "kind": "devices",
+   "label": "Air devices",
+   "title": "AIR DEVICES ON THE PLANS",
+   "unit": "devices",
+   "sheets": [
+    "M-102"
+   ],
+   "columns": [
+    "tag",
+    "type",
+    "cfm",
+    "room",
+    "vav",
+    "sheet"
+   ],
+   "rows": [
+    {
+     "id": "p0:t:0",
+     "label": "S1-1-1",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "tag": "S1-1-1",
+      "type": "S1-1",
+      "cfm": "210",
+      "room": "",
+      "vav": "",
+      "sys": "SA",
+      "sheet": "M-102 / 1",
+      "neck": "",
+      "how": "leader"
+     },
+     "fields": [
+      {
+       "key": "type",
+       "type": "letter",
+       "rule": null
+      },
+      {
+       "key": "cfm",
+       "type": "num",
+       "rule": "cfm"
+      },
+      {
+       "key": "room",
+       "type": "text",
+       "rule": null
+      },
+      {
+       "key": "vav",
+       "type": "text",
+       "rule": null
+      }
+     ],
+     "box": [
+      491,
+      1031,
+      509,
+      1049
+     ]
+    },
+    {
+     "id": "p0:t:1",
+     "label": "S2-1",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "tag": "S2-1",
+      "type": "S2",
+      "cfm": "250",
+      "room": "",
+      "vav": "",
+      "sys": "SA",
+      "sheet": "M-102 / 1",
+      "neck": "",
+      "how": "leader"
+     },
+     "fields": [
+      {
+       "key": "type",
+       "type": "letter",
+       "rule": null
+      },
+      {
+       "key": "cfm",
+       "type": "num",
+       "rule": "cfm"
+      },
+      {
+       "key": "room",
+       "type": "text",
+       "rule": null
+      },
+      {
+       "key": "vav",
+       "type": "text",
+       "rule": null
+      }
+     ],
+     "box": [
+      691,
+      1031,
+      709,
+      1049
+     ]
+    },
+    {
+     "id": "p0:t:2",
+     "label": "S1-3-1",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "tag": "S1-3-1",
+      "type": "S1-3",
+      "cfm": "180",
+      "room": "",
+      "vav": "",
+      "sys": "SA",
+      "sheet": "M-102 / 1",
+      "neck": "",
+      "how": "leader"
+     },
+     "fields": [
+      {
+       "key": "type",
+       "type": "letter",
+       "rule": null
+      },
+      {
+       "key": "cfm",
+       "type": "num",
+       "rule": "cfm"
+      },
+      {
+       "key": "room",
+       "type": "text",
+       "rule": null
+      },
+      {
+       "key": "vav",
+       "type": "text",
+       "rule": null
+      }
+     ],
+     "box": [
+      1091,
+      1031,
+      1109,
+      1049
+     ]
+    },
+    {
+     "id": "p0:t:3",
+     "label": "R1-1-1",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "tag": "R1-1-1",
+      "type": "R1-1",
+      "cfm": "400",
+      "room": "",
+      "vav": "",
+      "sys": "RA",
+      "sheet": "M-102 / 1",
+      "neck": "",
+      "how": "leader"
+     },
+     "fields": [
+      {
+       "key": "type",
+       "type": "letter",
+       "rule": null
+      },
+      {
+       "key": "cfm",
+       "type": "num",
+       "rule": "cfm"
+      },
+      {
+       "key": "room",
+       "type": "text",
+       "rule": null
+      },
+      {
+       "key": "vav",
+       "type": "text",
+       "rule": null
+      }
+     ],
+     "box": [
+      591,
+      622,
+      609,
+      640
+     ]
+    },
+    {
+     "id": "p0:t:tag4.0",
+     "label": "U-1",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "cells": {
+      "tag": "U-1",
+      "type": "",
+      "cfm": "150",
+      "room": "",
+      "vav": "",
+      "sys": "SA",
+      "sheet": "M-102 / 1",
+      "neck": "",
+      "how": "tag"
+     },
+     "fields": [
+      {
+       "key": "type",
+       "type": "letter",
+       "rule": null
+      },
+      {
+       "key": "cfm",
+       "type": "num",
+       "rule": "cfm"
+      },
+      {
+       "key": "room",
+       "type": "text",
+       "rule": null
+      },
+      {
+       "key": "vav",
+       "type": "text",
+       "rule": null
+      }
+     ],
+     "box": [
+      918,
+      1048.3,
+      939.7,
+      1070
+     ]
+    },
+    {
+     "id": "p0:t:tag5.0",
+     "label": "SR-1",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "cells": {
+      "tag": "SR-1",
+      "type": "SR",
+      "cfm": "1750",
+      "room": "",
+      "vav": "",
+      "sys": "SA",
+      "sheet": "M-102 / 1",
+      "neck": "",
+      "how": "tag"
+     },
+     "fields": [
+      {
+       "key": "type",
+       "type": "letter",
+       "rule": null
+      },
+      {
+       "key": "cfm",
+       "type": "num",
+       "rule": "cfm"
+      },
+      {
+       "key": "room",
+       "type": "text",
+       "rule": null
+      },
+      {
+       "key": "vav",
+       "type": "text",
+       "rule": null
+      }
+     ],
+     "box": [
+      1390,
+      933.8,
+      1436.7,
+      980.5
+     ]
+    },
+    {
+     "id": "p0:t:tag5.1",
+     "label": "SR-2",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "cells": {
+      "tag": "SR-2",
+      "type": "SR",
+      "cfm": "1750",
+      "room": "",
+      "vav": "",
+      "sys": "SA",
+      "sheet": "M-102 / 1",
+      "neck": "",
+      "how": "tag"
+     },
+     "fields": [
+      {
+       "key": "type",
+       "type": "letter",
+       "rule": null
+      },
+      {
+       "key": "cfm",
+       "type": "num",
+       "rule": "cfm"
+      },
+      {
+       "key": "room",
+       "type": "text",
+       "rule": null
+      },
+      {
+       "key": "vav",
+       "type": "text",
+       "rule": null
+      }
+     ],
+     "box": [
+      1390,
+      933.8,
+      1436.7,
+      980.5
+     ]
+    },
+    {
+     "id": "p0:t:tag5.2",
+     "label": "SR-3",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "cells": {
+      "tag": "SR-3",
+      "type": "SR",
+      "cfm": "1750",
+      "room": "",
+      "vav": "",
+      "sys": "SA",
+      "sheet": "M-102 / 1",
+      "neck": "",
+      "how": "tag"
+     },
+     "fields": [
+      {
+       "key": "type",
+       "type": "letter",
+       "rule": null
+      },
+      {
+       "key": "cfm",
+       "type": "num",
+       "rule": "cfm"
+      },
+      {
+       "key": "room",
+       "type": "text",
+       "rule": null
+      },
+      {
+       "key": "vav",
+       "type": "text",
+       "rule": null
+      }
+     ],
+     "box": [
+      1390,
+      933.8,
+      1436.7,
+      980.5
+     ]
+    },
+    {
+     "id": "p0:t:tag5.3",
+     "label": "SR-4",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "cells": {
+      "tag": "SR-4",
+      "type": "SR",
+      "cfm": "1750",
+      "room": "",
+      "vav": "",
+      "sys": "SA",
+      "sheet": "M-102 / 1",
+      "neck": "",
+      "how": "tag"
+     },
+     "fields": [
+      {
+       "key": "type",
+       "type": "letter",
+       "rule": null
+      },
+      {
+       "key": "cfm",
+       "type": "num",
+       "rule": "cfm"
+      },
+      {
+       "key": "room",
+       "type": "text",
+       "rule": null
+      },
+      {
+       "key": "vav",
+       "type": "text",
+       "rule": null
+      }
+     ],
+     "box": [
+      1390,
+      933.8,
+      1436.7,
+      980.5
+     ]
+    },
+    {
+     "id": "p0:t:tag6.0",
+     "label": "U-2",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "counted from its tag: the symbol was not found"
+     ],
+     "cells": {
+      "tag": "U-2",
+      "type": "",
+      "cfm": "545",
+      "room": "",
+      "vav": "",
+      "sys": "SA",
+      "sheet": "M-102 / 1",
+      "neck": "",
+      "how": "tag"
+     },
+     "fields": [
+      {
+       "key": "type",
+       "type": "letter",
+       "rule": null
+      },
+      {
+       "key": "cfm",
+       "type": "num",
+       "rule": "cfm"
+      },
+      {
+       "key": "room",
+       "type": "text",
+       "rule": null
+      },
+      {
+       "key": "vav",
+       "type": "text",
+       "rule": null
+      }
+     ],
+     "box": [
+      1030,
+      602.1,
+      1071.1,
+      643.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "runs",
+   "group": "plans",
+   "kind": "runs",
+   "label": "Duct runs",
+   "title": "DUCT RUNS ON THE PLANS",
+   "unit": "runs",
+   "sheets": [
+    "M-102"
+   ],
+   "columns": [
+    "id",
+    "sys",
+    "size",
+    "len",
+    "to",
+    "sheet"
+   ],
+   "rows": [
+    {
+     "id": "p0:r:0",
+     "label": "RA-1",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "id": "RA-1",
+      "sys": "RA",
+      "size": "16×10",
+      "len": "133'-4\"",
+      "from": "on RF-1",
+      "to": "end cap",
+      "sheet": "M-102 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      299.96999999999997,
+      699.97,
+      1500.03,
+      699.97
+     ]
+    },
+    {
+     "id": "p0:r:1",
+     "label": "RA-4",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "size not labeled: taken as drawn (16\" wide, 12'-3\" long); system: return, by the fan it ends at"
+     ],
+     "cells": {
+      "id": "RA-4",
+      "sys": "RA",
+      "size": "16×16",
+      "len": "12'-3\"",
+      "from": "on RF-1",
+      "to": "end cap",
+      "sheet": "M-102 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      1539.9900000000002,
+      699.97,
+      1649.97,
+      699.97
+     ]
+    },
+    {
+     "id": "p0:r:2",
+     "label": "SA-1",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "id": "SA-1",
+      "sys": "SA",
+      "size": "20×12",
+      "len": "133'-4\"",
+      "from": "end cap",
+      "to": "end cap",
+      "sheet": "M-102 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      299.96999999999997,
+      900.04,
+      1500.03,
+      900.04
+     ]
+    },
+    {
+     "id": "p0:r:3",
+     "label": "SA-5",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "size not labeled: taken as drawn (10\" wide, 14'-7\" long)"
+     ],
+     "cells": {
+      "id": "SA-5",
+      "sys": "SA",
+      "size": "10×10",
+      "len": "14'-7\"",
+      "from": "tap on SA-1",
+      "to": "end cap",
+      "sheet": "M-102 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      1299.96,
+      900.04,
+      1299.96,
+      1030.99
+     ]
+    },
+    {
+     "id": "p0:r:4",
+     "label": "SA-2",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "size not labeled: taken as drawn (10\" wide, 15'-7\" long)"
+     ],
+     "cells": {
+      "id": "SA-2",
+      "sys": "SA",
+      "size": "10×10",
+      "len": "15'-7\"",
+      "from": "tap on SA-1",
+      "to": "to S1-3-1",
+      "sheet": "M-102 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      1099.98,
+      900.04,
+      1099.98,
+      1039.99
+     ]
+    },
+    {
+     "id": "p0:r:5",
+     "label": "RA-3",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "size not labeled: taken as drawn (10\" wide, 6'-8\" long)"
+     ],
+     "cells": {
+      "id": "RA-3",
+      "sys": "RA",
+      "size": "10×10",
+      "len": "6'-8\"",
+      "from": "tap on RA-1",
+      "to": "meets existing duct",
+      "sheet": "M-102 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      999.99,
+      640.03,
+      999.99,
+      699.97
+     ]
+    },
+    {
+     "id": "p0:r:6",
+     "label": "SA-6",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "size not labeled: taken as drawn (10\" wide, 14'-7\" long)"
+     ],
+     "cells": {
+      "id": "SA-6",
+      "sys": "SA",
+      "size": "10×10",
+      "len": "14'-7\"",
+      "from": "tap on SA-1",
+      "to": "end cap",
+      "sheet": "M-102 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      900,
+      900.04,
+      900,
+      1030.99
+     ]
+    },
+    {
+     "id": "p0:r:7",
+     "label": "SA-3",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "size not labeled: taken as drawn (10\" wide, 15'-7\" long)"
+     ],
+     "cells": {
+      "id": "SA-3",
+      "sys": "SA",
+      "size": "10×10",
+      "len": "15'-7\"",
+      "from": "tap on SA-1",
+      "to": "to S2-1",
+      "sheet": "M-102 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      700.02,
+      900.04,
+      700.02,
+      1039.99
+     ]
+    },
+    {
+     "id": "p0:r:8",
+     "label": "RA-2",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "size not labeled: taken as drawn (10\" wide, 7'-8\" long)"
+     ],
+     "cells": {
+      "id": "RA-2",
+      "sys": "RA",
+      "size": "10×10",
+      "len": "7'-8\"",
+      "from": "tap on RA-1",
+      "to": "to R1-1-1",
+      "sheet": "M-102 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      600.03,
+      631.03,
+      600.03,
+      699.97
+     ]
+    },
+    {
+     "id": "p0:r:9",
+     "label": "SA-4",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "check",
+     "why": [
+      "size not labeled: taken as drawn (10\" wide, 15'-7\" long)"
+     ],
+     "cells": {
+      "id": "SA-4",
+      "sys": "SA",
+      "size": "10×10",
+      "len": "15'-7\"",
+      "from": "tap on SA-1",
+      "to": "to S1-1-1",
+      "sheet": "M-102 / 1",
+      "made": ""
+     },
+     "fields": [
+      {
+       "key": "sys",
+       "type": "sys",
+       "rule": null
+      },
+      {
+       "key": "size",
+       "type": "sizes",
+       "rule": null
+      }
+     ],
+     "box": [
+      500.04,
+      900.04,
+      500.04,
+      1039.99
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rooms",
+   "group": "plans",
+   "kind": "rooms",
+   "label": "Rooms",
+   "title": "ROOMS ON THE PLANS",
+   "unit": "rooms",
+   "sheets": [
+    "M-102"
+   ],
+   "columns": [
+    "number",
+    "name",
+    "sheet"
+   ],
+   "rows": [
+    {
+     "id": "p0:rm:0",
+     "label": "201",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "number": "201",
+      "name": "CLASSROOM",
+      "sheet": "M-102 / 1"
+     },
+     "fields": [
+      {
+       "key": "number",
+       "type": "text",
+       "rule": null
+      },
+      {
+       "key": "name",
+       "type": "text",
+       "rule": null
+      }
+     ],
+     "box": [
+      573.44,
+      1237.32,
+      626.5600000000001,
+      1257.92
+     ]
+    },
+    {
+     "id": "p0:rm:1",
+     "label": "202",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "number": "202",
+      "name": "CLASSROOM",
+      "sheet": "M-102 / 1"
+     },
+     "fields": [
+      {
+       "key": "number",
+       "type": "text",
+       "rule": null
+      },
+      {
+       "key": "name",
+       "type": "text",
+       "rule": null
+      }
+     ],
+     "box": [
+      1173.44,
+      1237.32,
+      1226.56,
+      1257.92
+     ]
+    },
+    {
+     "id": "p0:rm:2",
+     "label": "203",
+     "page": 1,
+     "sheet": "M-102",
+     "plan": 0,
+     "status0": "read",
+     "why": [],
+     "cells": {
+      "number": "203",
+      "name": "CORRIDOR",
+      "sheet": "M-102 / 1"
+     },
+     "fields": [
+      {
+       "key": "number",
+       "type": "text",
+       "rule": null
+      },
+      {
+       "key": "name",
+       "type": "text",
+       "rule": null
+      }
+     ],
+     "box": [
+      877.224,
+      597.32,
+      922.776,
+      617.92
+     ]
+    }
+   ]
+  }
+ ]
+}

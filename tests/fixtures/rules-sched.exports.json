@@ -1,0 +1,1501 @@
+{
+ "set": "rules-sched",
+ "file": "rules-sched.pdf",
+ "takeoffSchedules": {
+  "vav": [
+   {
+    "tag": "VAV-1",
+    "space_served": "101 OFFICE",
+    "cooling_cfm_max": 800,
+    "cooling_cfm_min": 250,
+    "inlet_dia_in": 8,
+    "source_sheet": "M-601",
+    "page": 1,
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "VAV-2",
+    "space_served": "102 OFFICE",
+    "cooling_cfm_max": 1000,
+    "cooling_cfm_min": 300,
+    "inlet_dia_in": 10,
+    "source_sheet": "M-601",
+    "page": 1,
+    "confidence": "confirmed"
+   }
+  ],
+  "rtu": [
+   {
+    "tag": "RTU-1",
+    "area_served": "GYM",
+    "max_supply_cfm": 6000,
+    "min_oa_cfm": 1500,
+    "tons": 15,
+    "source_sheet": "M-601",
+    "page": 1,
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "RTU-3",
+    "area_served": "CLASSROOMS",
+    "max_supply_cfm": 2400,
+    "min_oa_cfm": 600,
+    "tons": 6,
+    "source_sheet": "M-601",
+    "page": 1,
+    "confidence": "review"
+   },
+   {
+    "tag": "RTU-4",
+    "area_served": "CLASSROOMS",
+    "max_supply_cfm": 2400,
+    "min_oa_cfm": 600,
+    "tons": 6,
+    "source_sheet": "M-601",
+    "page": 1,
+    "confidence": "review"
+   },
+   {
+    "tag": "FCU-1",
+    "kind": "fcu",
+    "max_supply_cfm": 400,
+    "area_served": "LOBBY",
+    "source_sheet": "M-601",
+    "page": 1,
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "FCU-2",
+    "kind": "fcu",
+    "max_supply_cfm": 600,
+    "area_served": "OFFICE",
+    "source_sheet": "M-601",
+    "page": 1,
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "PU-1",
+    "max_supply_cfm": 3000,
+    "source_sheet": "M-601",
+    "page": 1,
+    "confidence": "confirmed"
+   }
+  ],
+  "fans": [],
+  "air_devices": [
+   {
+    "symbol": "S1",
+    "max_cfm": 150,
+    "type": "LOUVERED",
+    "face_in": "24x24",
+    "neck_in": "8\"",
+    "source_sheet": "M-601",
+    "page": 1,
+    "confidence": "confirmed"
+   },
+   {
+    "symbol": "S2",
+    "max_cfm": 250,
+    "type": "LOUVERED",
+    "face_in": "24x24",
+    "neck_in": "10\"",
+    "source_sheet": "M-601",
+    "page": 1,
+    "confidence": "confirmed"
+   },
+   {
+    "symbol": "R1",
+    "max_cfm": 400,
+    "type": "PERFORATED",
+    "face_in": "24x24",
+    "neck_in": "22x22",
+    "source_sheet": "M-601",
+    "page": 1,
+    "confidence": "confirmed"
+   },
+   {
+    "symbol": "R2",
+    "max_cfm": 600,
+    "type": "EGG CRATE",
+    "face_in": "24x12",
+    "neck_in": "22x10",
+    "source_sheet": "M-601",
+    "page": 1,
+    "confidence": "confirmed"
+   },
+   {
+    "symbol": "E1",
+    "max_cfm": 100,
+    "type": "GRILLE",
+    "face_in": "12x8",
+    "neck_in": "10x6",
+    "source_sheet": "M-601",
+    "page": 1,
+    "confidence": "confirmed"
+   }
+  ],
+  "heaters": [
+   {
+    "tag": "UH-1",
+    "cfm": 400,
+    "mbh": 20,
+    "source_sheet": "M-601",
+    "page": 1,
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "UH-2",
+    "cfm": 600,
+    "mbh": 30,
+    "source_sheet": "M-601",
+    "page": 1,
+    "confidence": "confirmed"
+   }
+  ],
+  "coils": [],
+  "other": [
+   {
+    "tag": "DDT-1",
+    "schedule": "DUAL DUCT TERMINAL SCHEDULE",
+    "cfm": "900",
+    "col3": "10",
+    "col4": "8",
+    "notes": "1",
+    "source_sheet": "M-601",
+    "page": 1,
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "GS-DW",
+    "schedule": "DUCT ACCESSORY SCHEDULE",
+    "col2": "GREASE DUCT",
+    "col3": "12x12",
+    "source_sheet": "M-601",
+    "page": 1,
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "FD-1",
+    "schedule": "DUCT ACCESSORY SCHEDULE",
+    "col2": "FIRE DAMPER",
+    "col3": "24x12",
+    "source_sheet": "M-601",
+    "page": 1,
+    "confidence": "confirmed"
+   }
+  ]
+ },
+ "vdRunouts": false,
+ "spec": null,
+ "sheets": [
+  {
+   "n": 1,
+   "number": "M-601",
+   "kind": "schedule",
+   "planWhy": "",
+   "turned": 0,
+   "w": 2448,
+   "h": 1584,
+   "frame": {
+    "rotate": 0,
+    "shown": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "userView": [
+     0,
+     0,
+     2448,
+     1584
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "number": "M-102",
+   "kind": "plan",
+   "planWhy": "",
+   "turned": 0,
+   "w": 2448,
+   "h": 1584,
+   "frame": {
+    "rotate": 0,
+    "shown": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "userView": [
+     0,
+     0,
+     2448,
+     1584
+    ]
+   }
+  }
+ ],
+ "flags": [],
+ "designs": [
+  {
+   "job": "M-102 MECHANICAL DUCTWORK PLAN - LEVEL 2",
+   "job_no": "",
+   "rev": "",
+   "engine": "AlmostTakeoff 1.22",
+   "source": "rules-sched.pdf M-102 (MECHANICAL DUCTWORK PLAN - LEVEL 2)",
+   "ref": "",
+   "sheet": {
+    "name": "M-102",
+    "file": "rules-sched.pdf",
+    "page": 2,
+    "scale": "1/4\" = 1'-0\"",
+    "origin_pt": [
+     0,
+     149
+    ],
+    "pt_per_ft": 18,
+    "view_pt": [
+     0,
+     149.3,
+     1130,
+     1554
+    ]
+   },
+   "scope": {
+    "drawing": "M-102"
+   },
+   "air_types": {
+    "S1": {
+     "service": "SUPPLY",
+     "type": "LOUVERED",
+     "face_in": "24 x 24",
+     "neck_in": "8\" DIA",
+     "max_cfm": 150,
+     "mfr": "",
+     "model": ""
+    },
+    "S2": {
+     "service": "SUPPLY",
+     "type": "LOUVERED",
+     "face_in": "24 x 24",
+     "neck_in": "10\" DIA",
+     "max_cfm": 250,
+     "mfr": "",
+     "model": ""
+    },
+    "R1": {
+     "service": "RETURN",
+     "type": "PERFORATED",
+     "face_in": "24 x 24",
+     "neck_in": "22 x 22",
+     "max_cfm": 400,
+     "mfr": "",
+     "model": ""
+    },
+    "R2": {
+     "service": "RETURN",
+     "type": "EGG CRATE",
+     "face_in": "24 x 12",
+     "neck_in": "22 x 10",
+     "max_cfm": 600,
+     "mfr": "",
+     "model": ""
+    },
+    "E1": {
+     "service": "EXHAUST",
+     "type": "GRILLE",
+     "face_in": "12 x 8",
+     "neck_in": "10 x 6",
+     "max_cfm": 100,
+     "mfr": "",
+     "model": ""
+    }
+   },
+   "runs": [
+    {
+     "id": "SA-1",
+     "src": 0,
+     "sys": "SA",
+     "sys_from": "label",
+     "pts": [
+      [
+       61.11,
+       41.72
+      ],
+      [
+       22.22,
+       41.72
+      ]
+     ],
+     "sizes": [
+      [
+       28,
+       14
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      400,
+      900,
+      1100,
+      900
+     ]
+    },
+    {
+     "id": "SA-2",
+     "src": 1,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       55.56,
+       41.72
+      ],
+      [
+       55.56,
+       55.61
+      ]
+     ],
+     "sizes": [
+      [
+       16,
+       16
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "open"
+     },
+     "note": "size not labeled: taken as drawn (16\" wide, 13'-11\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1000,
+      900,
+      1000,
+      1150
+     ]
+    }
+   ],
+   "vavs": [],
+   "terminals": [],
+   "collars": [],
+   "rooms": [],
+   "schedules": {
+    "vav": [
+     {
+      "tag": "VAV-1",
+      "space_served": "101 OFFICE",
+      "cooling_cfm_max": 800,
+      "cooling_cfm_min": 250,
+      "inlet_dia_in": 8,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "VAV-2",
+      "space_served": "102 OFFICE",
+      "cooling_cfm_max": 1000,
+      "cooling_cfm_min": 300,
+      "inlet_dia_in": 10,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     }
+    ],
+    "rtu": [
+     {
+      "tag": "RTU-1",
+      "area_served": "GYM",
+      "max_supply_cfm": 6000,
+      "min_oa_cfm": 1500,
+      "tons": 15,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "RTU-3",
+      "area_served": "CLASSROOMS",
+      "max_supply_cfm": 2400,
+      "min_oa_cfm": 600,
+      "tons": 6,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "review"
+     },
+     {
+      "tag": "RTU-4",
+      "area_served": "CLASSROOMS",
+      "max_supply_cfm": 2400,
+      "min_oa_cfm": 600,
+      "tons": 6,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "review"
+     },
+     {
+      "tag": "FCU-1",
+      "kind": "fcu",
+      "max_supply_cfm": 400,
+      "area_served": "LOBBY",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "FCU-2",
+      "kind": "fcu",
+      "max_supply_cfm": 600,
+      "area_served": "OFFICE",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "PU-1",
+      "max_supply_cfm": 3000,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     }
+    ],
+    "fans": [],
+    "air_devices": [
+     {
+      "symbol": "S1",
+      "max_cfm": 150,
+      "type": "LOUVERED",
+      "face_in": "24x24",
+      "neck_in": "8\"",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "symbol": "S2",
+      "max_cfm": 250,
+      "type": "LOUVERED",
+      "face_in": "24x24",
+      "neck_in": "10\"",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "symbol": "R1",
+      "max_cfm": 400,
+      "type": "PERFORATED",
+      "face_in": "24x24",
+      "neck_in": "22x22",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "symbol": "R2",
+      "max_cfm": 600,
+      "type": "EGG CRATE",
+      "face_in": "24x12",
+      "neck_in": "22x10",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "symbol": "E1",
+      "max_cfm": 100,
+      "type": "GRILLE",
+      "face_in": "12x8",
+      "neck_in": "10x6",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     }
+    ],
+    "heaters": [
+     {
+      "tag": "UH-1",
+      "cfm": 400,
+      "mbh": 20,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "UH-2",
+      "cfm": 600,
+      "mbh": 30,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     }
+    ],
+    "coils": [],
+    "other": [
+     {
+      "tag": "DDT-1",
+      "schedule": "DUAL DUCT TERMINAL SCHEDULE",
+      "cfm": "900",
+      "col3": "10",
+      "col4": "8",
+      "notes": "1",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "GS-DW",
+      "schedule": "DUCT ACCESSORY SCHEDULE",
+      "col2": "GREASE DUCT",
+      "col3": "12x12",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "FD-1",
+      "schedule": "DUCT ACCESSORY SCHEDULE",
+      "col2": "FIRE DAMPER",
+      "col3": "24x12",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     }
+    ]
+   },
+   "flags": [
+    "1 duct run needs a look (a size not labeled, or carried from a neighbor)."
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "page": 2,
+   "sheet": "M-102",
+   "title": "MECHANICAL PLAN - SECOND FLOOR",
+   "ppf": 18,
+   "plans": [
+    0
+   ]
+  }
+ ],
+ "sheetDesigns": [
+  {
+   "job": "M-102 MECHANICAL DUCTWORK PLAN - LEVEL 2",
+   "job_no": "",
+   "rev": "",
+   "engine": "AlmostTakeoff 1.22",
+   "source": "rules-sched.pdf M-102 (MECHANICAL DUCTWORK PLAN - LEVEL 2)",
+   "ref": "",
+   "sheet": {
+    "name": "M-102",
+    "file": "rules-sched.pdf",
+    "page": 2,
+    "scale": "1/4\" = 1'-0\"",
+    "origin_pt": [
+     0,
+     149
+    ],
+    "pt_per_ft": 18
+   },
+   "scope": {
+    "drawing": "M-102"
+   },
+   "air_types": {
+    "S1": {
+     "service": "SUPPLY",
+     "type": "LOUVERED",
+     "face_in": "24 x 24",
+     "neck_in": "8\" DIA",
+     "max_cfm": 150,
+     "mfr": "",
+     "model": ""
+    },
+    "S2": {
+     "service": "SUPPLY",
+     "type": "LOUVERED",
+     "face_in": "24 x 24",
+     "neck_in": "10\" DIA",
+     "max_cfm": 250,
+     "mfr": "",
+     "model": ""
+    },
+    "R1": {
+     "service": "RETURN",
+     "type": "PERFORATED",
+     "face_in": "24 x 24",
+     "neck_in": "22 x 22",
+     "max_cfm": 400,
+     "mfr": "",
+     "model": ""
+    },
+    "R2": {
+     "service": "RETURN",
+     "type": "EGG CRATE",
+     "face_in": "24 x 12",
+     "neck_in": "22 x 10",
+     "max_cfm": 600,
+     "mfr": "",
+     "model": ""
+    },
+    "E1": {
+     "service": "EXHAUST",
+     "type": "GRILLE",
+     "face_in": "12 x 8",
+     "neck_in": "10 x 6",
+     "max_cfm": 100,
+     "mfr": "",
+     "model": ""
+    }
+   },
+   "runs": [
+    {
+     "id": "SA-1",
+     "src": 0,
+     "sys": "SA",
+     "sys_from": "label",
+     "pts": [
+      [
+       61.11,
+       41.72
+      ],
+      [
+       22.22,
+       41.72
+      ]
+     ],
+     "sizes": [
+      [
+       28,
+       14
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      400,
+      900,
+      1100,
+      900
+     ]
+    },
+    {
+     "id": "SA-2",
+     "src": 1,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       55.56,
+       41.72
+      ],
+      [
+       55.56,
+       55.61
+      ]
+     ],
+     "sizes": [
+      [
+       16,
+       16
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "open"
+     },
+     "note": "size not labeled: taken as drawn (16\" wide, 13'-11\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1000,
+      900,
+      1000,
+      1150
+     ]
+    }
+   ],
+   "vavs": [],
+   "terminals": [],
+   "collars": [],
+   "rooms": [],
+   "schedules": {
+    "vav": [
+     {
+      "tag": "VAV-1",
+      "space_served": "101 OFFICE",
+      "cooling_cfm_max": 800,
+      "cooling_cfm_min": 250,
+      "inlet_dia_in": 8,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "VAV-2",
+      "space_served": "102 OFFICE",
+      "cooling_cfm_max": 1000,
+      "cooling_cfm_min": 300,
+      "inlet_dia_in": 10,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     }
+    ],
+    "rtu": [
+     {
+      "tag": "RTU-1",
+      "area_served": "GYM",
+      "max_supply_cfm": 6000,
+      "min_oa_cfm": 1500,
+      "tons": 15,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "RTU-3",
+      "area_served": "CLASSROOMS",
+      "max_supply_cfm": 2400,
+      "min_oa_cfm": 600,
+      "tons": 6,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "review"
+     },
+     {
+      "tag": "RTU-4",
+      "area_served": "CLASSROOMS",
+      "max_supply_cfm": 2400,
+      "min_oa_cfm": 600,
+      "tons": 6,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "review"
+     },
+     {
+      "tag": "FCU-1",
+      "kind": "fcu",
+      "max_supply_cfm": 400,
+      "area_served": "LOBBY",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "FCU-2",
+      "kind": "fcu",
+      "max_supply_cfm": 600,
+      "area_served": "OFFICE",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "PU-1",
+      "max_supply_cfm": 3000,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     }
+    ],
+    "fans": [],
+    "air_devices": [
+     {
+      "symbol": "S1",
+      "max_cfm": 150,
+      "type": "LOUVERED",
+      "face_in": "24x24",
+      "neck_in": "8\"",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "symbol": "S2",
+      "max_cfm": 250,
+      "type": "LOUVERED",
+      "face_in": "24x24",
+      "neck_in": "10\"",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "symbol": "R1",
+      "max_cfm": 400,
+      "type": "PERFORATED",
+      "face_in": "24x24",
+      "neck_in": "22x22",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "symbol": "R2",
+      "max_cfm": 600,
+      "type": "EGG CRATE",
+      "face_in": "24x12",
+      "neck_in": "22x10",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "symbol": "E1",
+      "max_cfm": 100,
+      "type": "GRILLE",
+      "face_in": "12x8",
+      "neck_in": "10x6",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     }
+    ],
+    "heaters": [
+     {
+      "tag": "UH-1",
+      "cfm": 400,
+      "mbh": 20,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "UH-2",
+      "cfm": 600,
+      "mbh": 30,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     }
+    ],
+    "coils": [],
+    "other": [
+     {
+      "tag": "DDT-1",
+      "schedule": "DUAL DUCT TERMINAL SCHEDULE",
+      "cfm": "900",
+      "col3": "10",
+      "col4": "8",
+      "notes": "1",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "GS-DW",
+      "schedule": "DUCT ACCESSORY SCHEDULE",
+      "col2": "GREASE DUCT",
+      "col3": "12x12",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "FD-1",
+      "schedule": "DUCT ACCESSORY SCHEDULE",
+      "col2": "FIRE DAMPER",
+      "col3": "24x12",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     }
+    ]
+   },
+   "flags": [
+    "1 duct run needs a look (a size not labeled, or carried from a neighbor)."
+   ]
+  }
+ ],
+ "forAlmostcad": [
+  {
+   "job": "M-102 MECHANICAL DUCTWORK PLAN - LEVEL 2",
+   "job_no": "",
+   "rev": "",
+   "engine": "AlmostTakeoff 1.22",
+   "source": "rules-sched.pdf M-102 (MECHANICAL DUCTWORK PLAN - LEVEL 2)",
+   "ref": "",
+   "sheet": {
+    "name": "M-102",
+    "file": "rules-sched.pdf",
+    "page": 2,
+    "scale": "1/4\" = 1'-0\"",
+    "origin_pt": [
+     0,
+     149
+    ],
+    "pt_per_ft": 18
+   },
+   "scope": {
+    "drawing": "M-102"
+   },
+   "air_types": {
+    "S1": {
+     "service": "SUPPLY",
+     "type": "LOUVERED",
+     "face_in": "24 x 24",
+     "neck_in": "8\" DIA",
+     "max_cfm": 150,
+     "mfr": "",
+     "model": ""
+    },
+    "S2": {
+     "service": "SUPPLY",
+     "type": "LOUVERED",
+     "face_in": "24 x 24",
+     "neck_in": "10\" DIA",
+     "max_cfm": 250,
+     "mfr": "",
+     "model": ""
+    },
+    "R1": {
+     "service": "RETURN",
+     "type": "PERFORATED",
+     "face_in": "24 x 24",
+     "neck_in": "22 x 22",
+     "max_cfm": 400,
+     "mfr": "",
+     "model": ""
+    },
+    "R2": {
+     "service": "RETURN",
+     "type": "EGG CRATE",
+     "face_in": "24 x 12",
+     "neck_in": "22 x 10",
+     "max_cfm": 600,
+     "mfr": "",
+     "model": ""
+    },
+    "E1": {
+     "service": "EXHAUST",
+     "type": "GRILLE",
+     "face_in": "12 x 8",
+     "neck_in": "10 x 6",
+     "max_cfm": 100,
+     "mfr": "",
+     "model": ""
+    }
+   },
+   "runs": [
+    {
+     "id": "SA-1",
+     "src": 0,
+     "sys": "SA",
+     "sys_from": "label",
+     "pts": [
+      [
+       61.11,
+       41.72
+      ],
+      [
+       22.22,
+       41.72
+      ]
+     ],
+     "sizes": [
+      [
+       28,
+       14
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "open"
+     },
+     "end": {
+      "k": "cap"
+     },
+     "note": "",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "confirmed",
+     "bbox": [
+      400,
+      900,
+      1100,
+      900
+     ]
+    },
+    {
+     "id": "SA-2",
+     "src": 1,
+     "sys": "SA",
+     "sys_from": "main",
+     "sys_main": "SA-1",
+     "pts": [
+      [
+       55.56,
+       41.72
+      ],
+      [
+       55.56,
+       55.61
+      ]
+     ],
+     "sizes": [
+      [
+       16,
+       16
+      ]
+     ],
+     "zs": [],
+     "start": {
+      "k": "tap",
+      "on": "SA-1"
+     },
+     "end": {
+      "k": "open"
+     },
+     "note": "size not labeled: taken as drawn (16\" wide, 13'-11\" long)",
+     "dtype": null,
+     "source_sheet": "M-102",
+     "lane": "C",
+     "confidence": "review",
+     "bbox": [
+      1000,
+      900,
+      1000,
+      1150
+     ]
+    }
+   ],
+   "vavs": [],
+   "terminals": [],
+   "collars": [],
+   "rooms": [],
+   "schedules": {
+    "vav": [
+     {
+      "tag": "VAV-1",
+      "space_served": "101 OFFICE",
+      "cooling_cfm_max": 800,
+      "cooling_cfm_min": 250,
+      "inlet_dia_in": 8,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "VAV-2",
+      "space_served": "102 OFFICE",
+      "cooling_cfm_max": 1000,
+      "cooling_cfm_min": 300,
+      "inlet_dia_in": 10,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     }
+    ],
+    "rtu": [
+     {
+      "tag": "RTU-1",
+      "area_served": "GYM",
+      "max_supply_cfm": 6000,
+      "min_oa_cfm": 1500,
+      "tons": 15,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "RTU-3",
+      "area_served": "CLASSROOMS",
+      "max_supply_cfm": 2400,
+      "min_oa_cfm": 600,
+      "tons": 6,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "review"
+     },
+     {
+      "tag": "RTU-4",
+      "area_served": "CLASSROOMS",
+      "max_supply_cfm": 2400,
+      "min_oa_cfm": 600,
+      "tons": 6,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "review"
+     },
+     {
+      "tag": "FCU-1",
+      "kind": "fcu",
+      "max_supply_cfm": 400,
+      "area_served": "LOBBY",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "FCU-2",
+      "kind": "fcu",
+      "max_supply_cfm": 600,
+      "area_served": "OFFICE",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "PU-1",
+      "max_supply_cfm": 3000,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     }
+    ],
+    "fans": [],
+    "air_devices": [
+     {
+      "symbol": "S1",
+      "max_cfm": 150,
+      "type": "LOUVERED",
+      "face_in": "24x24",
+      "neck_in": "8\"",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "symbol": "S2",
+      "max_cfm": 250,
+      "type": "LOUVERED",
+      "face_in": "24x24",
+      "neck_in": "10\"",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "symbol": "R1",
+      "max_cfm": 400,
+      "type": "PERFORATED",
+      "face_in": "24x24",
+      "neck_in": "22x22",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "symbol": "R2",
+      "max_cfm": 600,
+      "type": "EGG CRATE",
+      "face_in": "24x12",
+      "neck_in": "22x10",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "symbol": "E1",
+      "max_cfm": 100,
+      "type": "GRILLE",
+      "face_in": "12x8",
+      "neck_in": "10x6",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     }
+    ],
+    "heaters": [
+     {
+      "tag": "UH-1",
+      "cfm": 400,
+      "mbh": 20,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "UH-2",
+      "cfm": 600,
+      "mbh": 30,
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     }
+    ],
+    "coils": [],
+    "other": [
+     {
+      "tag": "DDT-1",
+      "schedule": "DUAL DUCT TERMINAL SCHEDULE",
+      "cfm": "900",
+      "col3": "10",
+      "col4": "8",
+      "notes": "1",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "GS-DW",
+      "schedule": "DUCT ACCESSORY SCHEDULE",
+      "col2": "GREASE DUCT",
+      "col3": "12x12",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     },
+     {
+      "tag": "FD-1",
+      "schedule": "DUCT ACCESSORY SCHEDULE",
+      "col2": "FIRE DAMPER",
+      "col3": "24x12",
+      "source_sheet": "M-601",
+      "page": 1,
+      "confidence": "confirmed"
+     }
+    ]
+   },
+   "flags": [
+    "1 duct run needs a look (a size not labeled, or carried from a neighbor)."
+   ],
+   "runouts": []
+  }
+ ],
+ "job": {
+  "job": {
+   "name": "rules-sched",
+   "source_files": [
+    "rules-sched.pdf"
+   ],
+   "created": "",
+   "engine_version": "1.22"
+  },
+  "sheets": [
+   {
+    "id": "M-601",
+    "page": 1,
+    "kind": "schedule",
+    "title": "MECHANICAL - SCHEDULES",
+    "scale": "",
+    "text_gate_score": 0.91,
+    "lanes_used": [
+     "A",
+     "C"
+    ]
+   },
+   {
+    "id": "M-102",
+    "page": 2,
+    "kind": "plan",
+    "title": "MECHANICAL PLAN - SECOND FLOOR",
+    "scale": "1/4\" = 1'-0\"",
+    "text_gate_score": 0.9,
+    "lanes_used": [
+     "A",
+     "C"
+    ]
+   }
+  ],
+  "equipment": [
+   {
+    "tag": "VAV-1",
+    "type": "VAV",
+    "serves": "101 OFFICE",
+    "supply_cfm": 800,
+    "min_cfm": 250,
+    "inlet_in": 8,
+    "source_sheet": "M-601",
+    "lane": "A",
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "VAV-2",
+    "type": "VAV",
+    "serves": "102 OFFICE",
+    "supply_cfm": 1000,
+    "min_cfm": 300,
+    "inlet_in": 10,
+    "source_sheet": "M-601",
+    "lane": "A",
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "RTU-1",
+    "type": "RTU",
+    "serves": "GYM",
+    "supply_cfm": 6000,
+    "oa_cfm": 1500,
+    "source_sheet": "M-601",
+    "lane": "A",
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "RTU-3",
+    "type": "RTU",
+    "serves": "CLASSROOMS",
+    "supply_cfm": 2400,
+    "oa_cfm": 600,
+    "source_sheet": "M-601",
+    "lane": "A",
+    "confidence": "review"
+   },
+   {
+    "tag": "RTU-4",
+    "type": "RTU",
+    "serves": "CLASSROOMS",
+    "supply_cfm": 2400,
+    "oa_cfm": 600,
+    "source_sheet": "M-601",
+    "lane": "A",
+    "confidence": "review"
+   },
+   {
+    "tag": "FCU-1",
+    "type": "FCU",
+    "serves": "LOBBY",
+    "supply_cfm": 400,
+    "oa_cfm": null,
+    "source_sheet": "M-601",
+    "lane": "A",
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "FCU-2",
+    "type": "FCU",
+    "serves": "OFFICE",
+    "supply_cfm": 600,
+    "oa_cfm": null,
+    "source_sheet": "M-601",
+    "lane": "A",
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "PU-1",
+    "type": "RTU",
+    "serves": "",
+    "supply_cfm": 3000,
+    "oa_cfm": null,
+    "source_sheet": "M-601",
+    "lane": "A",
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "UH-1",
+    "type": "UH",
+    "serves": "",
+    "supply_cfm": 400,
+    "source_sheet": "M-601",
+    "lane": "A",
+    "confidence": "confirmed"
+   },
+   {
+    "tag": "UH-2",
+    "type": "UH",
+    "serves": "",
+    "supply_cfm": 600,
+    "source_sheet": "M-601",
+    "lane": "A",
+    "confidence": "confirmed"
+   }
+  ],
+  "rooms": [],
+  "terminals": [],
+  "duct_runs": [
+   {
+    "id": "M-102:SA-1",
+    "service": "SA",
+    "shape": "rect",
+    "size": "28x14",
+    "polyline_ft": [
+     [
+      61.11,
+      41.72
+     ],
+     [
+      22.22,
+      41.72
+     ]
+    ],
+    "from": "",
+    "to": "",
+    "note": "",
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "confirmed",
+    "bbox": [
+     400,
+     900,
+     1100,
+     900
+    ]
+   },
+   {
+    "id": "M-102:SA-2",
+    "service": "SA",
+    "shape": "rect",
+    "size": "16x16",
+    "polyline_ft": [
+     [
+      55.56,
+      41.72
+     ],
+     [
+      55.56,
+      55.61
+     ]
+    ],
+    "from": "SA-1",
+    "to": "",
+    "note": "size not labeled: taken as drawn (16\" wide, 13'-11\" long)",
+    "source_sheet": "M-102",
+    "lane": "C",
+    "confidence": "review",
+    "bbox": [
+     1000,
+     900,
+     1000,
+     1150
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "csv": "AlmostTakeoff 1.22,rules-sched.pdf\r\n\r\nSHEETS\r\nPage,Sheet,Title,Kind,Text\r\n1,M-601,MECHANICAL - SCHEDULES,schedule,text layer\r\n2,M-102,MECHANICAL PLAN - SECOND FLOOR,plan,text layer\r\n\r\nROOFTOP UNIT SCHEDULE (M-601)\r\nTAG,AREA SERVED,SUPPLY CFM,OA CFM,TONS\r\nRTU-1,GYM,\"6,000\",\"1,500\",15\r\nRTU-3,CLASSROOMS,\"2,400\",600,6\r\nRTU-4,CLASSROOMS,\"2,400\",600,6\r\n\r\nFAN COIL UNIT SCHEDULE (M-601)\r\nTAG,AREA SERVED,CFM,MOTOR HP,VOLTS\r\nFCU-1,LOBBY,400,1/4,120\r\nFCU-2,OFFICE,600,1/3,120\r\n\r\nAIR DEVICE SCHEDULE - SUPPLY AIR DEVICE (M-601)\r\nNo.,CFM,NECK SIZE,FACE SIZE,TYPE\r\nS1,150,\"8\"\"\",24x24,LOUVERED\r\nS2,250,\"10\"\"\",24x24,LOUVERED\r\n\r\nAIR DEVICE SCHEDULE - RETURN AIR DEVICE (M-601)\r\nNo.,CFM,NECK SIZE,FACE SIZE,TYPE\r\nR1,400,22x22,24x24,PERFORATED\r\nR2,600,22x10,24x12,EGG CRATE\r\n\r\nVAV BOX SCHEDULE (M-601)\r\nITEM NO.,SPACE SERVED,MAX CFM,MIN CFM,INLET SIZE\r\nVAV-1,101 OFFICE,800,250,8\r\nVAV-2,102 OFFICE,\"1,000\",300,10\r\n\r\nUNIT HEATER SCHEDULE (M-601)\r\nNo. UH-X,AREA SERVED,CFM,MBH\r\n1,STORAGE,400,20\r\n2,MECH ROOM,600,30\r\n\r\nAIR DEVICE SCHEDULE - EXHAUST AIR DEVICE (M-601)\r\nNo.,CFM,NECK SIZE,FACE SIZE,TYPE\r\nE1,100,10x6,12x8,GRILLE\r\n\r\nDUAL DUCT TERMINAL SCHEDULE (M-601)\r\nTAG,MAX CFM,COLD INLET,HOT INLET,NOTES\r\nDDT-1,900,10,8,1\r\n\r\nSTAIR PRESSURIZATION UNIT SCHEDULE (M-601)\r\nTAG,SERVICE,CFM\r\nPU-1,STAIR,\"3,000\"\r\n\r\nDUCT ACCESSORY SCHEDULE (M-601)\r\nMARK,DESCRIPTION,SIZE\r\nGS-DW,GREASE DUCT,12x12\r\nFD-1,FIRE DAMPER,24x12\r\n\r\n\"M-102 MECHANICAL DUCTWORK PLAN - LEVEL 2 (1/4\"\" = 1'-0\"\")\"\r\nAIR DEVICES,Type,Service,CFM,Room,VAV,Status,Note\r\nTotals,Type,CFM,Count\r\nDUCT RUNS,System,Size,Length (ft),From,To,Status\r\nSA-1,SA,28×14,38.9,open,cap,confirmed\r\nSA-2,SA,16×16,13.9,tap SA-1,open,review\r\nDuct by size,Size,Length (ft)\r\n,SA 16×16,13.9\r\n,SA 28×14,38.9\r\nFittings (as drawn),Kind,Count\r\n,Tap / tee,1\r\n,End cap,1\r\nVAV BOXES,Tag,Max CFM,Inlet\r\nROOMS,Number,Name\r\n"
+}

@@ -1,0 +1,16 @@
+[package]
+name = "almosttakeoff-dxf"
+description = "DXF drawings read (dxf.js), plotted sheet by sheet (dxfpage.js) and written as a PDF set with a layer per drawing layer (dxfpdf.js), for the set reader to read as any PDF."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+almosttakeoff-fonts = { workspace = true }
+almosttakeoff-model = { workspace = true }
+encoding_rs = { workspace = true }
+regex = { workspace = true }
+
+[dev-dependencies]
+serde_json = { workspace = true }
